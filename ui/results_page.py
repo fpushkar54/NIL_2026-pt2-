@@ -69,22 +69,32 @@ def render_results():
             <div style="font-size:11px; font-weight:700; letter-spacing:0.14em;
                         text-transform:uppercase; color:{color}; margin-bottom:8px;">
                 {position} · Player Valuation Report
+            </div>
             <h2 style="font-size:32px; font-weight:800; color:#0d0d0d;
-                       margin:0 0 10px 0; letter-spacing:-0.02em;">{name}</h2>
+                       margin:0 0 10px 0; letter-spacing:-0.02em; text-transform:none;">{name}</h2>
             <div style="margin-bottom:14px;">
                 {tier_badge(tier, "md")}
-            <div style="font-size:14px; color:{nil_color}; font-weight:600;">
+            </div>
+            <div style="font-size:14px; color:{nil_color}; font-weight:600; text-transform:none;">
                 {nil_display}
+            </div>
+        </div>
         <div style="text-align:right;">
             <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
                         text-transform:uppercase; color:#8b7f72; margin-bottom:6px;">
                 PVM Score
+            </div>
             <div style="font-size:52px; font-weight:800; color:#0d0d0d;
                         letter-spacing:-0.03em; line-height:1.0;">
                 {pvm:.3f}
-            <div style="font-size:13px; color:#8b7f72; margin-top:4px;">
+            </div>
+            <div style="font-size:13px; color:#8b7f72; margin-top:4px; text-transform:none;">
                 out of 1.000
+            </div>
             {sched_html}
+        </div>
+    </div>
+</div>
 """, unsafe_allow_html=True)
 
     # ── Charts ───────────────────────────────
@@ -95,28 +105,26 @@ def render_results():
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Performance Gauge
+</div>
 """, unsafe_allow_html=True)
-        with st.container():
-            st.markdown('<div class="nil-card" style="padding:16px;">', unsafe_allow_html=True)
-            st.plotly_chart(
-                pvm_gauge(pvm, tier, position),
-                use_container_width=True,
-                config={"displayModeBar": False},
-            )
+        st.plotly_chart(
+            pvm_gauge(pvm, tier, position),
+            use_container_width=True,
+            config={"displayModeBar": False},
+        )
 
     with col_radar:
         st.markdown("""
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Stat Profile
+</div>
 """, unsafe_allow_html=True)
-        with st.container():
-            st.markdown('<div class="nil-card" style="padding:16px;">', unsafe_allow_html=True)
-            st.plotly_chart(
-                radar_chart(norms, position),
-                use_container_width=True,
-                config={"displayModeBar": False},
-            )
+        st.plotly_chart(
+            radar_chart(norms, position),
+            use_container_width=True,
+            config={"displayModeBar": False},
+        )
 
     # ── Stat Breakdown ───────────────────────
     st.markdown("<div style='height:8px;'>", unsafe_allow_html=True)
