@@ -35,7 +35,7 @@ def render_results():
         st.session_state.page = position.lower()
         st.rerun()
 
-    st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
+    st.markdown("<div style='height:8px;'>", unsafe_allow_html=True)
 
     # ── Player Profile Card ──────────────────
     # Line under the score explaining any schedule adjustment
@@ -45,7 +45,7 @@ def render_results():
         sched_html = (
             '<div style="font-size:12px; color:#8b7f72; margin-top:6px;">'
             f'Schedule adjustment: {sign}{abs(sched["shift"]):.3f} '
-            f'({sched["team"]}, {sched["season"]})</div>'
+            f'({sched["team"]}, {sched["season"]})'
         )
     else:
         sched_html = ""
@@ -69,32 +69,22 @@ def render_results():
             <div style="font-size:11px; font-weight:700; letter-spacing:0.14em;
                         text-transform:uppercase; color:{color}; margin-bottom:8px;">
                 {position} · Player Valuation Report
-            </div>
             <h2 style="font-size:32px; font-weight:800; color:#0d0d0d;
                        margin:0 0 10px 0; letter-spacing:-0.02em;">{name}</h2>
             <div style="margin-bottom:14px;">
                 {tier_badge(tier, "md")}
-            </div>
             <div style="font-size:14px; color:{nil_color}; font-weight:600;">
                 {nil_display}
-            </div>
-        </div>
         <div style="text-align:right;">
             <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
                         text-transform:uppercase; color:#8b7f72; margin-bottom:6px;">
                 PVM Score
-            </div>
             <div style="font-size:52px; font-weight:800; color:#0d0d0d;
                         letter-spacing:-0.03em; line-height:1.0;">
                 {pvm:.3f}
-            </div>
             <div style="font-size:13px; color:#8b7f72; margin-top:4px;">
                 out of 1.000
-            </div>
             {sched_html}
-        </div>
-    </div>
-</div>
 """, unsafe_allow_html=True)
 
     # ── Charts ───────────────────────────────
@@ -105,7 +95,6 @@ def render_results():
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Performance Gauge
-</div>
 """, unsafe_allow_html=True)
         with st.container():
             st.markdown('<div class="nil-card" style="padding:16px;">', unsafe_allow_html=True)
@@ -120,7 +109,6 @@ def render_results():
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Stat Profile
-</div>
 """, unsafe_allow_html=True)
         with st.container():
             st.markdown('<div class="nil-card" style="padding:16px;">', unsafe_allow_html=True)
@@ -131,12 +119,11 @@ def render_results():
             )
 
     # ── Stat Breakdown ───────────────────────
-    st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
+    st.markdown("<div style='height:8px;'>", unsafe_allow_html=True)
     st.markdown("""
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:14px;">
     Statistical Breakdown
-</div>
 """, unsafe_allow_html=True)
 
     label_map = {
@@ -179,7 +166,7 @@ def render_results():
                 stat_row(label, raw, norm_val, position)
 
     # ── Tier + NIL Section ───────────────────
-    st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
+    st.markdown("<div style='height:8px;'>", unsafe_allow_html=True)
     col_tier, col_nil = st.columns([1, 1], gap="large")
 
     with col_tier:
@@ -187,17 +174,14 @@ def render_results():
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Tier Classification
-</div>
 """, unsafe_allow_html=True)
         st.markdown(f"""
 <div class="nil-card">
-    <div style="margin-bottom:10px;">{tier_badge(tier, "lg")}</div>
+    <div style="margin-bottom:10px;">{tier_badge(tier, "lg")}
     <div style="font-size:22px; font-weight:800; color:#0d0d0d;
-                letter-spacing:-0.01em; margin-bottom:6px;">{tier}</div>
+                letter-spacing:-0.01em; margin-bottom:6px;">{tier}
     <div style="font-size:13px; color:#8b7f72;">
         PVM Score: <b style="color:#0d0d0d;">{pvm:.4f}</b>
-    </div>
-</div>
 """, unsafe_allow_html=True)
 
     with col_nil:
@@ -205,7 +189,6 @@ def render_results():
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     NIL Recommendation
-</div>
 """, unsafe_allow_html=True)
         if eligible:
             range_display = nil_rec.get("range_display", "—")
@@ -215,72 +198,57 @@ def render_results():
     <div style="font-size:11px; font-weight:700; letter-spacing:0.10em;
                 text-transform:uppercase; color:#8b7f72; margin-bottom:6px;">
         Estimated Annual Value
-    </div>
     <div style="font-size:28px; font-weight:800; color:{color};
                 letter-spacing:-0.02em; margin-bottom:6px;">
         ${estimated:,.0f}
-    </div>
     <div style="font-size:13px; color:#8b7f72; margin-bottom:12px;">
         Range: {range_display}
-    </div>
     <div style="font-size:13px; color:#4a4035; line-height:1.6;">
         {nil_rec.get('description', '')}
-    </div>
-</div>
 """, unsafe_allow_html=True)
         else:
             st.markdown(f"""
 <div class="nil-card" style="border-color:#fecaca;">
     <div style="font-size:14px; font-weight:700; color:#dc2626; margin-bottom:8px;">
         No Recommended NIL Allocation
-    </div>
     <div style="font-size:13px; color:#4a4035; line-height:1.6;">
         {nil_rec.get('description', '')}
-    </div>
-</div>
 """, unsafe_allow_html=True)
 
     # ── Closest comparable seasons ───────────
     comps = find_comps(position, norms, name)
     if comps:
-        st.markdown("<div style='height:16px;'></div>", unsafe_allow_html=True)
+        st.markdown("<div style='height:16px;'>", unsafe_allow_html=True)
         st.markdown("""
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Closest Comparable Seasons
-</div>
 """, unsafe_allow_html=True)
         comp_cols = st.columns(len(comps), gap="medium")
         for col, comp in zip(comp_cols, comps):
             with col:
                 st.markdown(f"""
 <div class="nil-card" style="padding:18px;">
-    <div style="font-size:15px; font-weight:800; color:#0d0d0d;">{comp['player']}</div>
+    <div style="font-size:15px; font-weight:800; color:#0d0d0d;">{comp['player']}
     <div style="font-size:12px; color:#8b7f72; margin:2px 0 10px 0;">
         {comp['team']} · {comp['season']}
-    </div>
     <div style="font-size:13px; color:#4a4035; line-height:1.5; margin-bottom:12px;">
         {comp['summary']}
-    </div>
     <div style="font-size:12px; color:#0d0d0d;">
         <b>{comp['similarity']:.0%}</b> similar · score <b>{comp['score']:.3f}</b>
-    </div>
-</div>
 """, unsafe_allow_html=True)
         st.markdown("""
 <div style="font-size:12px; color:#8b7f72; margin-top:8px; line-height:1.5;">
     Matched on era-adjusted stat percentiles, so players from different seasons compare fairly.
     100% would be an identical profile.
-</div>
 """, unsafe_allow_html=True)
 
     # ── Full Report + Download ───────────────
-    st.markdown("<div style='height:16px;'></div>", unsafe_allow_html=True)
+    st.markdown("<div style='height:16px;'>", unsafe_allow_html=True)
     st.markdown("""
 <div style="font-size:11px; font-weight:700; letter-spacing:0.12em;
             text-transform:uppercase; color:#8b7f72; margin-bottom:10px;">
     Valuation Report
-</div>
 """, unsafe_allow_html=True)
 
     report_pdf = generate_pdf_report(result)
@@ -307,4 +275,4 @@ def render_results():
             use_container_width=True,
         )
 
-    st.markdown("<div style='height:48px;'></div>", unsafe_allow_html=True)
+    st.markdown("<div style='height:48px;'>", unsafe_allow_html=True)
