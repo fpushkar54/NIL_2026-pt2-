@@ -74,6 +74,14 @@ def render_rb():
                 help="Season rushing touchdowns (range: 0 – 25)",
                 key="rb_tds",
             )
+            receiving_tds = st.number_input(
+                "Receiving TDs",
+                min_value=0,
+                max_value=20,
+                value=0,
+                step=1,
+                key="rb_rec_tds",
+            )
             receptions = st.number_input(
                 "Receptions",
                 min_value=0, max_value=120, value=25, step=1,
@@ -132,7 +140,7 @@ def render_rb():
             return
 
         raw_score, norms = calculate_rb_pvm(
-            rushing_yards, rushing_tds, ypc,
+            rushing_yards, rushing_tds, ypc, receiving_tds=receiving_tds,
             receiving_yards=receiving_yards, receptions=receptions,
             season=season_choice,
         )

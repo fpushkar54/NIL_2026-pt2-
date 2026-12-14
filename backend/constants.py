@@ -47,13 +47,15 @@ RB_RANGES = {
     "ypc":             {"min": 2.0,  "max": 8.0},
     "receiving_yards": {"min": 0,    "max": 800},
     "receptions":      {"min": 0,    "max": 70},
+    "receiving_tds":   {"min": 0,    "max": 12},
 }
 
 RB_WEIGHTS = {
-    "rushing_yards":   0.28,
-    "rushing_tds":     0.24,
-    "ypc":             0.26,
-    "receiving_yards": 0.12,
+    "rushing_yards":   0.26,
+    "rushing_tds":     0.22,
+    "ypc":             0.20,
+    "receiving_yards": 0.14,
+    "receiving_tds":   0.08,
     "receptions":      0.10,
 }
 
