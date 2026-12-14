@@ -38,7 +38,7 @@ SPECS = {
         "file": "rb_stats.csv", "volume": "carries", "k": 75,
         "stats": [
             "rushing_yards", "rushing_tds", "ypc",
-            "receiving_yards", "receptions",
+            "receiving_yards", "receiving_tds", "receptions",
         ],
         "rates": ["ypc"],
         "invert": set(),

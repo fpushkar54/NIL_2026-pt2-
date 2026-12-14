@@ -44,7 +44,8 @@ def calculate_qb_pvm(passing_yards: float, passing_tds: float,
 
 
 def calculate_rb_pvm(rushing_yards: float, rushing_tds: float, ypc: float,
-                     receiving_yards: float = 0.0, receptions: float = 0.0,
+                     receiving_yards: float = 0.0, receiving_tds: float = 0.0,
+                     receptions: float = 0.0,
                      weights: dict | None = None,
                      volume: float | None = None,
                      season: int | None = None) -> tuple[float, dict]:
@@ -55,13 +56,14 @@ def calculate_rb_pvm(rushing_yards: float, rushing_tds: float, ypc: float,
             "rushing_tds": rushing_tds,
             "ypc": ypc,
             "receiving_yards": receiving_yards,
+            "receiving_tds": receiving_tds,
             "receptions": receptions,
         },
         volume,
         season=season,
     ) or normalize_rb(
         rushing_yards, rushing_tds, ypc,
-        receiving_yards=receiving_yards, receptions=receptions,
+        receiving_yards=receiving_yards, receiving_tds=receiving_tds, receptions=receptions,
     )
     return _weighted(norms, weights or RB_WEIGHTS), norms
 
