@@ -155,14 +155,27 @@ def render_results():
         "ypr":             "Yards Per Reception",
     }
 
-    raw_vals = list(inputs.values())
-    norm_keys = list(norms.keys())
+    keyed_inputs = {}
+    for k, v in (inputs or {}).items():
+        keyed_inputs[str(k)] = v
+        keyed_inputs[str(k).strip().lower().replace(' ', '_').replace('%', 'pct')] = v
+    raw_vals = list((inputs or {}).values())
 
     with st.container():
         st.markdown('<div class="nil-card">', unsafe_allow_html=True)
         cols = st.columns(2, gap="large")
         for i, (norm_key, norm_val) in enumerate(norms.items()):
-            raw = raw_vals[i] if i < len(raw_vals) else "—"
+            canon_k = str(norm_key).strip().lower().replace(' ', '_')
+            if norm_key in keyed_inputs:
+                raw = keyed_inputs[norm_key]
+            elif canon_k in keyed_inputs:
+                raw = keyed_inputs[canon_k]
+            elif i < len(raw_vals):
+                raw = raw_vals[i]
+            else:
+                raw = 0
+            if raw is None or str(raw).strip() in ('', '-', '—'):
+                raw = 0
             label = label_map.get(norm_key, norm_key)
             with cols[i % 2]:
                 stat_row(label, raw, norm_val, position)
