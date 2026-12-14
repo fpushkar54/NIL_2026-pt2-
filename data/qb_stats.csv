@@ -1,0 +1,2210 @@
+season,player,team,conference,attempts,passing_yards,passing_tds,completion_pct,int_pct
+2013,Connor Halliday,Washington State,Pac-12,714.0,4597.0,34.0,62.89,3.08
+2013,Derek Carr,Fresno State,Mountain West,659.0,5082.0,50.0,68.74,1.21
+2013,Sean Mannion,Oregon State,Pac-12,603.0,4662.0,37.0,66.33,2.49
+2013,Shane Carden,East Carolina,Conference USA,549.0,4139.0,33.0,70.49,1.82
+2013,Jared Goff,California,Pac-12,531.0,3508.0,18.0,60.26,1.88
+2013,Garrett Gilbert,SMU,American Athletic,504.0,3528.0,21.0,66.47,1.39
+2013,Rakeem Cato,Marshall,Conference USA,499.0,3916.0,39.0,59.72,1.8
+2013,Keith Wenning,Ball State,Mid-American,498.0,4148.0,35.0,64.06,1.41
+2013,David Fales,San José State,Mountain West,487.0,4189.0,33.0,64.07,2.67
+2013,Taylor Kelly,Arizona State,Pac-12,484.0,3635.0,28.0,62.4,2.48
+2013,Garrett Grayson,Colorado State,Mountain West,478.0,3696.0,23.0,62.13,2.3
+2013,Brett Smith,Wyoming,Mountain West,467.0,3375.0,29.0,62.74,2.36
+2013,John O'Korn,Houston,American Athletic,446.0,3117.0,28.0,58.07,2.24
+2013,Taysom Hill,BYU,FBS Independents,438.0,2938.0,19.0,53.88,3.2
+2013,Bo Wallace,Ole Miss,SEC,437.0,3346.0,18.0,64.76,2.29
+2013,Nathan Scheelhaase,Illinois,Big Ten,430.0,3272.0,21.0,66.74,3.02
+2013,Johnny Manziel,Texas A&M,SEC,429.0,4114.0,37.0,69.93,3.03
+2013,David Watford,Virginia,ACC,427.0,2202.0,8.0,57.14,3.51
+2013,Teddy Bridgewater,Louisville,American Athletic,427.0,3970.0,31.0,70.96,0.94
+2013,Corey Robinson,Troy,Sun Belt,421.0,3219.0,20.0,67.7,2.14
+2013,Tajh Boyd,Clemson,ACC,413.0,3851.0,34.0,68.52,2.66
+2013,Caleb Herring,UNLV,Mountain West,405.0,2718.0,24.0,63.21,1.23
+2013,Jordan Lynch,Northern Illinois,Mid-American,404.0,2892.0,24.0,62.62,1.98
+2013,Bryce Petty,Baylor,Big 12,403.0,4200.0,32.0,62.03,0.74
+2013,Kyle Pohl,Akron,Mid-American,402.0,2438.0,14.0,55.97,2.49
+2013,Logan Thomas,Virginia Tech,ACC,402.0,2907.0,16.0,56.47,3.23
+2013,Joe Licata,Buffalo,Mid-American,402.0,2824.0,24.0,57.96,1.99
+2013,Brendon Kay,Cincinnati,American Athletic,395.0,3302.0,22.0,66.33,3.04
+2013,Christian Hackenberg,Penn State,Big Ten,392.0,2955.0,20.0,58.93,2.55
+2013,Derek Thompson,North Texas,Conference USA,390.0,2896.0,16.0,64.36,3.33
+2013,Quinn Kaehler,San Diego State,Mountain West,389.0,3007.0,19.0,59.64,2.31
+2013,Tom Savage,Pittsburgh,ACC,389.0,2958.0,21.0,61.18,2.31
+2013,Marcus Mariota,Oregon,Pac-12,386.0,3665.0,31.0,63.47,1.04
+2013,Jameis Winston,Florida State,ACC,384.0,4057.0,40.0,66.93,2.6
+2013,Blake Bortles,UCF,American Athletic,382.0,3581.0,25.0,67.8,2.36
+2013,B.J. Denker,Arizona,Pac-12,381.0,2516.0,16.0,61.15,1.84
+2013,Connor Cook,Michigan State,Big Ten,380.0,2755.0,22.0,58.68,1.58
+2013,Tanner Price,Wake Forest,ACC,378.0,2233.0,13.0,54.5,2.65
+2013,Eric Soza,UTSA,Conference USA,377.0,2719.0,12.0,62.6,2.92
+2013,Sean Schroeder,Hawai'i,Mountain West,376.0,2960.0,28.0,61.97,3.72
+2013,Ronnie Bell,Georgia State,Sun Belt,375.0,2573.0,15.0,50.13,2.93
+2013,Brandon Doughty,Western Kentucky,Sun Belt,374.0,2857.0,14.0,65.78,3.74
+2013,Tyler Tettleton,Ohio,Mid-American,371.0,2851.0,21.0,61.99,3.23
+2013,Brett Hundley,UCLA,Pac-12,369.0,3071.0,24.0,67.21,2.44
+2013,Davis Webb,Texas Tech,Big 12,361.0,2718.0,20.0,62.6,2.49
+2013,Cody Kessler,USC,Pac-12,361.0,2968.0,20.0,65.37,1.94
+2013,Cody Fajardo,Nevada,Mountain West,358.0,2668.0,13.0,67.88,0.84
+2013,Logan Kilgore,Middle Tennessee,Conference USA,355.0,2507.0,16.0,60.85,3.66
+2013,Kolton Browning,UL Monroe,Sun Belt,352.0,2179.0,21.0,56.82,2.27
+2013,Keith Price,Washington,Pac-12,352.0,2966.0,21.0,66.19,1.7
+2013,Andrew McDonald,New Mexico State,FBS Independents,350.0,2497.0,15.0,66.57,3.14
+2013,Paxton Lynch,Memphis,American Athletic,349.0,2056.0,9.0,58.17,2.87
+2013,Aaron Murray,Georgia,SEC,347.0,3075.0,26.0,64.84,2.59
+2013,Jake Rudock,Iowa,Big Ten,346.0,2383.0,18.0,58.96,3.76
+2013,Devin Gardner,Michigan,Big Ten,345.0,2960.0,21.0,60.29,3.19
+2013,Stephen Morris,Miami,ACC,344.0,3028.0,21.0,57.56,3.49
+2013,Baker Mayfield,Texas Tech,Big 12,340.0,2315.0,12.0,64.12,2.65
+2013,Joel Stave,Wisconsin,Big Ten,336.0,2494.0,22.0,61.9,3.87
+2013,AJ McCarron,Alabama,SEC,336.0,3063.0,28.0,67.26,2.08
+2013,Case McCoy,Texas,Big 12,329.0,1933.0,11.0,56.84,3.95
+2013,Ross Metheny,South Alabama,Sun Belt,324.0,2622.0,15.0,62.04,2.16
+2013,Taylor McHargue,Rice,Conference USA,324.0,2345.0,17.0,52.16,2.47
+2013,Nate Sudfeld,Indiana,Big Ten,322.0,2523.0,21.0,60.25,2.8
+2013,Anthony Boone,Duke,ACC,322.0,2260.0,13.0,63.98,4.04
+2013,James Franklin,Missouri,SEC,319.0,2429.0,19.0,62.07,1.88
+2013,Adam Kennedy,Arkansas State,Sun Belt,315.0,2363.0,11.0,69.21,1.9
+2013,Cooper Rush,Central Michigan,Mid-American,312.0,2349.0,15.0,56.73,4.81
+2013,Gary Nova,Rutgers,American Athletic,303.0,2159.0,18.0,54.46,4.62
+2013,Trevor Siemian,Northwestern,Big Ten,298.0,2149.0,11.0,59.73,3.02
+2013,Nick Montana,Tulane,Conference USA,296.0,1717.0,14.0,53.38,3.38
+2013,Zach Mettenberger,LSU,SEC,296.0,3082.0,22.0,64.86,2.7
+2013,Kevin Hogan,Stanford,Pac-12,295.0,2630.0,20.0,61.02,3.39
+2013,Clint Chelf,Oklahoma State,Big 12,291.0,2169.0,17.0,56.36,2.75
+2013,Connor Shaw,South Carolina,SEC,284.0,2447.0,24.0,63.38,0.35
+2013,C.J. Brown,Maryland,ACC,282.0,2242.0,13.0,58.87,2.48
+2013,Austyn Carta-Samuels,Vanderbilt,SEC,281.0,2268.0,11.0,68.68,3.2
+2013,Ryan Higgins,Louisiana Tech,Conference USA,281.0,1715.0,6.0,59.07,4.63
+2013,Nick Mullens,Southern Miss,Conference USA,276.0,1776.0,13.0,49.28,5.07
+2013,Terrel Hunt,Syracuse,ACC,273.0,1638.0,10.0,61.17,2.93
+2013,Dak Prescott,Mississippi State,SEC,267.0,1940.0,10.0,58.43,2.62
+2013,Danny Etling,Purdue,Big Ten,267.0,1690.0,10.0,55.81,2.62
+2013,Terrance Broadway,Louisiana,Sun Belt,266.0,2419.0,19.0,62.41,4.51
+2013,Chase Rettig,Boston College,ACC,264.0,1995.0,17.0,61.74,3.03
+2013,Jake Heaps,Kansas,Big 12,261.0,1414.0,8.0,49.04,3.83
+2013,Jake Waters,Kansas State,Big 12,260.0,2469.0,18.0,61.15,3.46
+2013,Brandon Allen,Arkansas,SEC,258.0,1552.0,13.0,49.61,3.88
+2013,Jaquez Johnson,Florida Atlantic,Conference USA,256.0,1866.0,12.0,58.2,3.12
+2013,Braxton Miller,Ohio State,Big Ten,255.0,2094.0,24.0,63.53,2.75
+2013,Sefo Liufau,Colorado,Pac-12,251.0,1779.0,12.0,59.36,3.19
+2013,Zach Terrell,Western Michigan,Mid-American,251.0,1602.0,8.0,52.99,3.19
+2013,P.J. Walker,Temple,American Athletic,250.0,2084.0,20.0,60.8,3.2
+2013,Pete Thomas,NC State,ACC,247.0,1667.0,4.0,60.32,3.64
+2013,Grant Hedrick,Boise State,Mountain West,242.0,1825.0,16.0,69.01,2.07
+2013,Nick Marshall,Auburn,SEC,239.0,1976.0,14.0,59.41,2.51
+2013,Travis Wilson,Utah,Pac-12,237.0,1827.0,16.0,56.12,6.75
+2013,Casey Pachall,TCU,Big 12,236.0,1468.0,6.0,56.36,4.24
+2013,Clint Trickett,West Virginia,Big 12,233.0,1605.0,7.0,52.79,3.0
+2013,Bryn Renner,North Carolina,ACC,231.0,1765.0,10.0,65.8,2.16
+2013,Sam B. Richardson,Iowa State,Big 12,219.0,1397.0,11.0,55.25,2.74
+2013,Marquise Williams,North Carolina,ACC,217.0,1698.0,15.0,58.06,2.76
+2013,Tyler Benz,Eastern Michigan,Mid-American,217.0,1497.0,10.0,59.45,4.15
+2013,Taylor Davis,Idaho,FBS Independents,212.0,1324.0,8.0,46.23,3.3
+2013,Cody Green,Tulsa,Conference USA,211.0,1339.0,7.0,55.45,3.79
+2013,Darell Garretson,Utah State,Mountain West,209.0,1446.0,10.0,60.29,3.35
+2013,Joe Southwick,Boise State,Mountain West,208.0,1654.0,12.0,72.6,2.4
+2013,Allan Bridgford,Southern Miss,Conference USA,207.0,1133.0,6.0,54.11,5.31
+2013,Chuckie Keeton,Utah State,Mountain West,196.0,1388.0,18.0,69.39,1.02
+2013,Justin Worley,Tennessee,SEC,196.0,1239.0,10.0,55.61,4.08
+2013,Dane Evans,Tulsa,Conference USA,195.0,898.0,4.0,43.08,5.13
+2013,Grant Rohach,Iowa State,Big 12,191.0,1208.0,8.0,57.59,3.66
+2013,J.W. Walsh,Oklahoma State,Big 12,190.0,1333.0,9.0,59.47,2.63
+2013,Jameill Showers,UTEP,Conference USA,188.0,1263.0,11.0,56.91,2.13
+2013,Philip Nelson,Minnesota,Big Ten,186.0,1306.0,9.0,50.54,3.23
+2013,Tyler Murphy,Florida,SEC,185.0,1216.0,6.0,60.54,2.7
+2013,Chad Chalich,Idaho,FBS Independents,184.0,1224.0,5.0,61.41,1.63
+2013,Austin Boucher,Miami (OH),Mid-American,184.0,1036.0,7.0,48.37,4.35
+2013,Tyler Van Tubbergen,Western Michigan,Mid-American,183.0,930.0,4.0,44.81,5.46
+2013,Maxwell Smith,Kentucky,SEC,183.0,1276.0,9.0,57.38,0.55
+2013,Vad Lee,Georgia Tech,ACC,180.0,1561.0,11.0,45.56,5.56
+2013,Austin Brown,UAB,Conference USA,178.0,1199.0,9.0,52.25,1.69
+2013,Trevone Boykin,TCU,Big 12,176.0,1198.0,7.0,59.66,3.98
+2013,Mike White,South Florida,American Athletic,175.0,1083.0,3.0,53.14,5.14
+2013,Casey Cochran,UConn,American Athletic,175.0,1293.0,11.0,63.43,2.29
+2013,Jonathan Perry,UAB,Conference USA,174.0,1379.0,10.0,52.87,3.45
+2013,Paul Millard,West Virginia,Big 12,167.0,1119.0,6.0,55.09,3.59
+2013,Scotty Young,Louisiana Tech,Conference USA,165.0,733.0,4.0,52.73,1.21
+2013,Tyler Jones,Texas State,Sun Belt,160.0,1130.0,8.0,62.5,3.12
+2013,Jake Medlock,Florida International,Conference USA,159.0,922.0,4.0,47.17,3.77
+2013,Jalen Whitlow,Kentucky,SEC,159.0,1033.0,5.0,61.64,3.14
+2013,Connor Wood,Colorado,Pac-12,157.0,1103.0,8.0,53.5,4.46
+2013,Adam Schulz,Utah,Pac-12,154.0,1008.0,6.0,48.7,3.25
+2013,Rob Henry,Purdue,Big Ten,152.0,832.0,4.0,53.29,3.95
+2013,Brandon Mitchell,NC State,ACC,151.0,1011.0,7.0,56.95,3.97
+2013,Connor Reilly,Temple,American Athletic,148.0,771.0,2.0,51.35,1.35
+2013,Brandon Connette,Duke,ACC,145.0,1212.0,13.0,62.07,4.14
+2013,Tre Roberson,Indiana,Big Ten,138.0,1128.0,15.0,60.14,2.9
+2013,Trevor Knight,Oklahoma,Big 12,134.0,819.0,9.0,58.96,3.73
+2013,Ron Kellogg III,Nebraska,Big Ten,134.0,919.0,6.0,59.7,2.24
+2013,Tim Boyle,UConn,American Athletic,133.0,621.0,0.0,44.36,6.02
+2013,Chas Dodd,Rutgers,American Athletic,133.0,868.0,3.0,54.89,4.51
+2013,Maty Mauk,Missouri,SEC,133.0,1071.0,11.0,51.13,1.5
+2013,E.J. Hilliard,Florida International,Conference USA,132.0,775.0,3.0,58.33,3.03
+2013,Caleb Rowe,Maryland,ACC,131.0,989.0,5.0,48.85,2.29
+2013,Tommy Armstrong Jr.,Nebraska,Big Ten,131.0,966.0,9.0,51.91,6.11
+2013,Chandler Whitmer,UConn,American Athletic,129.0,896.0,5.0,55.04,4.65
+2013,Keenan Reynolds,Navy,FBS Independents,128.0,1057.0,8.0,53.12,1.56
+2013,Drew Allen,Syracuse,ACC,122.0,666.0,2.0,55.74,7.38
+2013,Joshua Dobbs,Tennessee,SEC,121.0,695.0,2.0,59.5,4.96
+2013,Brayle Brown,UL Monroe,Sun Belt,117.0,645.0,1.0,52.14,5.13
+2013,Brogan Roback,Eastern Michigan,Mid-American,116.0,640.0,4.0,42.24,4.31
+2013,Devin Powell,Tulane,Conference USA,110.0,681.0,5.0,54.55,4.55
+2013,Taylor Martinez,Nebraska,Big Ten,110.0,667.0,10.0,62.73,1.82
+2013,Hutson Mason,Georgia,SEC,110.0,968.0,5.0,60.91,2.73
+2013,Kenny Guiton,Ohio State,Big Ten,109.0,749.0,14.0,68.81,1.83
+2013,Neal Burcham,SMU,American Athletic,109.0,556.0,2.0,58.72,3.67
+2013,Tyler Russell,Mississippi State,SEC,109.0,875.0,5.0,65.14,2.75
+2013,Mike Wegzyn,Massachusetts,Mid-American,101.0,603.0,3.0,48.51,6.93
+2013,Taylor Graham,Hawai'i,Mountain West,100.0,462.0,2.0,46.0,5.0
+2014,Shane Carden,East Carolina,American Athletic,617.0,4736.0,30.0,63.53,1.62
+2014,Brandon Doughty,Western Kentucky,Conference USA,552.0,4830.0,49.0,67.93,1.81
+2014,Anu Solomon,Arizona,Pac-12,540.0,3793.0,28.0,57.96,1.67
+2014,Connor Halliday,Washington State,Pac-12,526.0,3873.0,32.0,67.3,2.09
+2014,Jared Goff,California,Pac-12,509.0,3973.0,35.0,62.08,1.38
+2014,Pete Thomas,UL Monroe,Sun Belt,501.0,3181.0,14.0,60.08,1.2
+2014,Sefo Liufau,Colorado,Pac-12,498.0,3200.0,28.0,65.26,3.01
+2014,Trevone Boykin,TCU,Big 12,492.0,3901.0,33.0,61.18,2.03
+2014,Christian Hackenberg,Penn State,Big Ten,484.0,2977.0,12.0,55.79,3.1
+2014,James Knapke,Bowling Green,Mid-American,483.0,3173.0,15.0,57.97,2.48
+2014,Jameis Winston,Florida State,ACC,467.0,3907.0,25.0,65.31,3.85
+2014,Dane Evans,Tulsa,American Athletic,462.0,3102.0,23.0,55.41,3.68
+2014,Andrew Hendrix,Miami (OH),Mid-American,458.0,3280.0,23.0,48.47,1.97
+2014,Taylor Heinicke,Old Dominion,Conference USA,457.0,3476.0,30.0,63.24,3.5
+2014,Anthony Boone,Duke,ACC,453.0,2700.0,19.0,56.29,1.77
+2014,Sean Mannion,Oregon State,Pac-12,453.0,3164.0,15.0,62.25,1.77
+2014,Cody Kessler,USC,Pac-12,452.0,3826.0,39.0,69.69,1.11
+2014,Rakeem Cato,Marshall,Conference USA,451.0,3903.0,40.0,59.2,2.88
+2014,Dylan Thompson,South Carolina,SEC,451.0,3564.0,26.0,59.87,2.44
+2014,Sam B. Richardson,Iowa State,Big 12,451.0,2669.0,18.0,56.32,2.0
+2014,Cody Sokol,Louisiana Tech,Conference USA,448.0,3436.0,30.0,58.04,2.9
+2014,Marcus Mariota,Oregon,Pac-12,445.0,4454.0,42.0,68.31,0.9
+2014,Michael Brewer,Virginia Tech,ACC,441.0,2692.0,18.0,59.41,3.4
+2014,Blake Frohnapfel,Massachusetts,Mid-American,437.0,3345.0,23.0,55.15,2.29
+2014,Tyler Rogers,New Mexico State,Sun Belt,436.0,2779.0,19.0,61.47,5.28
+2014,Fredi Knighten,Arkansas State,Sun Belt,432.0,3277.0,24.0,62.27,1.62
+2014,Brian Burrell,Fresno State,Mountain West,432.0,2620.0,22.0,58.33,4.17
+2014,Nick Arbuckle,Georgia State,Sun Belt,429.0,3283.0,23.0,60.37,3.96
+2014,Bryce Petty,Baylor,Big 12,428.0,3855.0,29.0,63.08,1.64
+2014,Marquise Williams,North Carolina,ACC,428.0,3068.0,21.0,63.08,2.1
+2014,Everett Golson,Notre Dame,FBS Independents,427.0,3445.0,29.0,59.95,3.28
+2014,Garrett Grayson,Colorado State,Mountain West,420.0,4006.0,32.0,64.29,1.67
+2014,Clint Trickett,West Virginia,Big 12,419.0,3285.0,18.0,67.06,2.39
+2014,Ikaika Woolsey,Hawai'i,Mountain West,416.0,2538.0,13.0,50.48,3.12
+2014,Grant Hedrick,Boise State,Mountain West,415.0,3696.0,23.0,70.84,3.37
+2014,Maty Mauk,Missouri,SEC,414.0,2648.0,25.0,53.38,3.14
+2014,Paxton Lynch,Memphis,American Athletic,413.0,3031.0,22.0,62.71,2.18
+2014,Cody Fajardo,Nevada,Mountain West,405.0,2498.0,18.0,59.01,2.72
+2014,Blake Decker,UNLV,Mountain West,401.0,2886.0,15.0,57.61,4.49
+2014,Jake Waters,Kansas State,Big 12,397.0,3501.0,22.0,65.99,1.76
+2014,Dak Prescott,Mississippi State,SEC,396.0,3449.0,27.0,61.62,2.78
+2014,Justin Holman,UCF,American Athletic,392.0,2952.0,23.0,56.89,3.57
+2014,Trevor Siemian,Northwestern,Big Ten,392.0,2214.0,7.0,58.16,2.81
+2014,Patrick Towles,Kentucky,SEC,392.0,2718.0,14.0,57.4,2.3
+2014,Brett Hundley,UCLA,Pac-12,392.0,3155.0,22.0,69.13,1.28
+2014,Blake Sims,Alabama,SEC,391.0,3487.0,28.0,64.45,2.56
+2014,Gunner Kiel,Cincinnati,American Athletic,390.0,3254.0,31.0,59.74,3.33
+2014,Tyrone Swoopes,Texas,Big 12,384.0,2409.0,13.0,58.33,2.86
+2014,Kyle Pohl,Akron,Mid-American,382.0,2189.0,9.0,54.45,2.09
+2014,Cooper Rush,Central Michigan,Mid-American,382.0,3157.0,27.0,63.61,3.4
+2014,P.J. Walker,Temple,American Athletic,381.0,2317.0,13.0,53.28,3.94
+2014,Bo Wallace,Ole Miss,SEC,381.0,3194.0,22.0,60.1,3.67
+2014,Brad Kaaya,Miami,ACC,378.0,3198.0,26.0,58.47,3.17
+2014,Matt Linehan,Idaho,Sun Belt,378.0,2527.0,11.0,58.47,4.76
+2014,Tyler Jones,Texas State,Sun Belt,376.0,2670.0,22.0,65.43,1.86
+2014,Jacoby Brissett,NC State,ACC,370.0,2606.0,23.0,59.73,1.35
+2014,Zach Terrell,Western Michigan,Mid-American,368.0,3443.0,26.0,67.93,2.72
+2014,John Wolford,Wake Forest,ACC,367.0,2037.0,12.0,58.31,3.81
+2014,Connor Cook,Michigan State,Big Ten,365.0,3214.0,24.0,58.08,2.19
+2014,Nick Mullens,Southern Miss,Conference USA,365.0,2470.0,12.0,59.73,2.47
+2014,Colby Kirkegaard,Wyoming,Mountain West,359.0,2660.0,12.0,57.38,2.51
+2014,C.J. Brown,Maryland,Big Ten,354.0,2288.0,13.0,53.39,2.82
+2014,Kevin Hogan,Stanford,Pac-12,352.0,2792.0,19.0,65.91,2.27
+2014,Christian Stewart,BYU,FBS Independents,348.0,2621.0,25.0,57.18,2.59
+2014,Davis Webb,Texas Tech,Big 12,345.0,2539.0,24.0,61.16,3.77
+2014,Joe Licata,Buffalo,Mid-American,345.0,2647.0,29.0,64.93,3.19
+2014,Jake Rudock,Iowa,Big Ten,345.0,2436.0,16.0,61.74,1.45
+2014,Tommy Armstrong Jr.,Nebraska,Big Ten,345.0,2695.0,22.0,53.33,3.48
+2014,Terrance Broadway,Louisiana,Sun Belt,342.0,2300.0,13.0,63.16,2.63
+2014,Brandon Allen,Arkansas,SEC,339.0,2285.0,20.0,56.05,1.47
+2014,Austin Grammer,Middle Tennessee,Conference USA,338.0,2557.0,17.0,65.38,3.55
+2014,Tanner Lee,Tulane,American Athletic,336.0,1962.0,12.0,55.06,4.17
+2014,Driphus Jackson,Rice,Conference USA,331.0,2842.0,24.0,57.7,2.42
+2014,Cyler Miles,Washington,Pac-12,329.0,2397.0,17.0,66.57,1.22
+2014,Joe Gray,San José State,Mountain West,329.0,2305.0,11.0,63.83,2.74
+2014,Gary Nova,Rutgers,Big Ten,327.0,2851.0,22.0,57.19,3.67
+2014,Drew Hare,Northern Illinois,Mid-American,326.0,2322.0,18.0,59.51,0.61
+2014,Kenny Hill,Texas A&M,SEC,321.0,2649.0,23.0,66.67,2.49
+2014,Trevor Knight,Oklahoma,Big 12,316.0,2300.0,14.0,56.65,3.8
+2014,Jaquez Johnson,Florida Atlantic,Conference USA,315.0,2215.0,17.0,57.78,1.59
+2014,J.T. Barrett,Ohio State,Big Ten,314.0,2834.0,34.0,64.65,3.18
+2014,Travis Wilson,Utah,Pac-12,313.0,2170.0,18.0,60.7,1.6
+2014,Brandon Bridge,South Alabama,Sun Belt,307.0,1927.0,15.0,52.12,2.61
+2014,Quinn Kaehler,San Diego State,Mountain West,307.0,2157.0,9.0,55.05,3.91
+2014,Cole Stoudt,Clemson,ACC,302.0,1892.0,9.0,63.25,3.31
+2014,Logan Woodside,Toledo,Mid-American,297.0,2272.0,19.0,62.63,2.69
+2014,Taylor Lamb,App State,Sun Belt,295.0,2381.0,17.0,61.36,3.05
+2014,Nick Marshall,Auburn,SEC,293.0,2532.0,20.0,60.75,2.39
+2014,Chad Voytik,Pittsburgh,ACC,287.0,2233.0,16.0,61.32,2.44
+2014,Jameill Showers,UTEP,Conference USA,286.0,1858.0,12.0,55.59,2.1
+2014,Devin Gardner,Michigan,Big Ten,283.0,1896.0,10.0,61.48,5.3
+2014,Taylor Kelly,Arizona State,Pac-12,278.0,2114.0,22.0,59.35,1.8
+2014,Hutson Mason,Georgia,SEC,277.0,2168.0,21.0,67.87,1.44
+2014,Daxx Garman,Oklahoma State,Big 12,277.0,2041.0,12.0,54.87,4.33
+2014,Cody Clements,UAB,Conference USA,275.0,2227.0,14.0,66.55,2.91
+2014,Alex McGough,Florida International,Conference USA,274.0,1680.0,14.0,50.36,3.65
+2014,Austin Appleby,Purdue,Big Ten,272.0,1449.0,10.0,52.94,4.04
+2014,Brandon Silvers,Troy,Sun Belt,271.0,1832.0,11.0,70.48,1.11
+2014,Greg Ward Jr.,Houston,American Athletic,263.0,2010.0,12.0,67.3,2.66
+2014,Greyson Lambert,Virginia,ACC,261.0,1632.0,10.0,59.0,4.21
+2014,Justin Worley,Tennessee,SEC,252.0,1579.0,12.0,62.3,3.17
+2014,Michael Cummings,Kansas,Big 12,244.0,1715.0,9.0,56.15,2.46
+2014,Luke Falk,Washington State,Pac-12,243.0,1859.0,13.0,64.2,2.88
+2014,Mike White,South Florida,American Athletic,242.0,1639.0,8.0,50.41,2.89
+2014,Wes Lunt,Illinois,Big Ten,241.0,1763.0,14.0,63.49,1.24
+2014,Mitch Leidner,Minnesota,Big Ten,237.0,1798.0,11.0,51.48,3.38
+2014,Tyler Murphy,Boston College,ACC,230.0,1623.0,13.0,56.96,4.35
+2014,Anthony Jennings,LSU,SEC,227.0,1611.0,11.0,48.9,3.08
+2014,Chandler Whitmer,UConn,American Athletic,223.0,1522.0,11.0,55.61,3.59
+2014,Will Gardner,Louisville,ACC,221.0,1669.0,12.0,57.47,1.36
+2014,Jeff Driskel,Florida,SEC,212.0,1140.0,9.0,53.77,4.72
+2014,Jack Milas,Ball State,Mid-American,209.0,1302.0,9.0,55.02,2.39
+2014,Joel Stave,Wisconsin,Big Ten,206.0,1350.0,9.0,53.4,4.85
+2014,Reilly O'Toole,Illinois,Big Ten,206.0,1344.0,10.0,59.22,3.88
+2014,Andrew McNulty,North Texas,Conference USA,203.0,1301.0,6.0,54.68,3.45
+2014,JD Sprague,Ohio,Mid-American,202.0,1236.0,3.0,48.51,2.48
+2014,Ozzie Mann,Ball State,Mid-American,197.0,1281.0,10.0,58.88,1.02
+2014,Kyle Allen,Texas A&M,SEC,192.0,1322.0,16.0,61.46,3.65
+2014,Justin Thomas,Georgia Tech,ACC,187.0,1719.0,18.0,51.34,3.21
+2014,Mike Bercovici,Arizona State,Pac-12,186.0,1445.0,12.0,61.83,2.15
+2014,Patrick Mahomes,Texas Tech,Big 12,185.0,1547.0,16.0,56.76,2.16
+2014,Garrett Krstich,SMU,American Athletic,181.0,855.0,2.0,54.7,3.87
+2014,Joshua Dobbs,Tennessee,SEC,177.0,1206.0,9.0,63.28,3.39
+2014,John O'Korn,Houston,American Athletic,173.0,951.0,6.0,52.02,4.62
+2014,Kale Pearson,Air Force,Mountain West,171.0,1590.0,14.0,59.06,1.75
+2014,Reginald Bell,Eastern Michigan,Mid-American,168.0,1238.0,9.0,55.95,3.57
+2014,Tucker Carter,UTSA,Conference USA,167.0,1083.0,4.0,57.49,2.99
+2014,Nate Sudfeld,Indiana,Big Ten,167.0,1151.0,6.0,60.48,1.8
+2014,AJ Long,Syracuse,ACC,165.0,935.0,4.0,53.94,4.85
+2014,Matt Davis,SMU,American Athletic,164.0,855.0,3.0,54.27,3.05
+2014,Matt Johns,Virginia,ACC,162.0,1109.0,8.0,54.94,3.09
+2014,Danny Etling,Purdue,Big Ten,162.0,800.0,6.0,54.94,3.09
+2014,Derrius Vick,Ohio,Mid-American,160.0,1156.0,8.0,58.75,2.5
+2014,Johnny McCrary,Vanderbilt,SEC,152.0,985.0,9.0,51.32,5.26
+2014,Terrel Hunt,Syracuse,ACC,145.0,983.0,1.0,57.24,2.76
+2014,Deshaun Watson,Clemson,ACC,137.0,1466.0,14.0,67.88,1.46
+2014,Darell Garretson,Utah State,Mountain West,135.0,1140.0,8.0,67.41,2.22
+2014,Taysom Hill,BYU,FBS Independents,132.0,975.0,7.0,66.67,2.27
+2014,Zander Diamont,Indiana,Big Ten,132.0,515.0,1.0,48.48,3.03
+2014,Montell Cozart,Kansas,Big 12,128.0,701.0,5.0,50.0,5.47
+2014,Kevin Ellison,Georgia Southern,Sun Belt,128.0,1001.0,5.0,55.47,2.34
+2014,Kent Myers,Utah State,Mountain West,119.0,866.0,5.0,66.39,2.52
+2014,Cole Weeks,Southern Miss,Conference USA,112.0,761.0,2.0,52.68,4.46
+2014,Lamar Jordan,New Mexico,Mountain West,112.0,895.0,6.0,52.68,4.46
+2014,Keenan Reynolds,Navy,FBS Independents,111.0,843.0,6.0,46.85,2.7
+2014,Treon Harris,Florida,SEC,111.0,1019.0,9.0,49.55,3.6
+2014,Skyler Howard,West Virginia,Big 12,110.0,829.0,8.0,50.91,0.0
+2014,Steven Bench,South Florida,American Athletic,100.0,611.0,3.0,49.0,2.0
+2015,Luke Falk,Washington State,Pac-12,645.0,4566.0,38.0,69.46,1.24
+2015,Patrick Mahomes,Texas Tech,Big 12,573.0,4653.0,36.0,63.53,2.62
+2015,Brandon Doughty,Western Kentucky,Conference USA,540.0,5055.0,48.0,71.85,1.67
+2015,Mike Bercovici,Arizona State,Pac-12,532.0,3860.0,30.0,59.96,1.69
+2015,Jared Goff,California,Pac-12,529.0,4719.0,43.0,64.46,2.46
+2015,Nick Mullens,Southern Miss,Conference USA,521.0,4476.0,38.0,63.53,2.3
+2015,Deshaun Watson,Clemson,ACC,491.0,4104.0,35.0,67.82,2.65
+2015,Brent Stockstill,Middle Tennessee,Conference USA,490.0,4005.0,30.0,66.73,1.84
+2015,Cooper Rush,Central Michigan,Mid-American,489.0,3848.0,25.0,66.26,2.25
+2015,Josh Rosen,UCLA,Pac-12,487.0,3670.0,23.0,59.96,2.26
+2015,Nick Arbuckle,Georgia State,Sun Belt,486.0,4368.0,28.0,63.17,2.47
+2015,Dane Evans,Tulsa,American Athletic,485.0,4332.0,25.0,62.89,1.65
+2015,Wes Lunt,Illinois,Big Ten,481.0,2761.0,14.0,56.13,1.25
+2015,Dak Prescott,Mississippi State,SEC,477.0,3793.0,29.0,66.25,1.05
+2015,Blake Frohnapfel,Massachusetts,Mid-American,472.0,2919.0,16.0,56.36,2.75
+2015,Chad Kelly,Ole Miss,SEC,458.0,4042.0,31.0,65.07,2.84
+2015,Jeff Driskel,Louisiana Tech,Conference USA,450.0,4033.0,27.0,62.44,1.78
+2015,Joe Licata,Buffalo,Mid-American,449.0,2969.0,16.0,62.36,3.34
+2015,Cody Kessler,USC,Pac-12,446.0,3536.0,29.0,66.82,1.57
+2015,Tanner Mangum,BYU,FBS Independents,446.0,3377.0,23.0,59.87,2.24
+2015,Paxton Lynch,Memphis,American Athletic,443.0,3776.0,28.0,66.82,0.9
+2015,P.J. Walker,Temple,American Athletic,433.0,2973.0,19.0,56.81,1.85
+2015,Brett Rypien,Boise State,Mountain West,430.0,3353.0,20.0,63.49,1.86
+2015,Thomas Sirk,Duke,ACC,427.0,2625.0,16.0,58.78,1.87
+2015,Mason Rudolph,Oklahoma State,Big 12,424.0,3770.0,21.0,62.26,2.12
+2015,Alex McGough,Florida International,Conference USA,420.0,2722.0,21.0,64.05,1.9
+2015,Nate Sudfeld,Indiana,Big Ten,412.0,3573.0,27.0,59.95,1.7
+2015,Connor Cook,Michigan State,Big Ten,408.0,3131.0,24.0,56.13,1.72
+2015,Mitch Leidner,Minnesota,Big Ten,407.0,2701.0,14.0,59.46,2.7
+2015,Phillip Ely,Toledo,Mid-American,403.0,2965.0,23.0,56.08,2.48
+2015,Skyler Howard,West Virginia,Big 12,403.0,3145.0,26.0,54.84,3.47
+2015,Matt Johns,Virginia,ACC,403.0,2810.0,20.0,61.29,4.22
+2015,Tommy Armstrong Jr.,Nebraska,Big Ten,402.0,3030.0,22.0,55.22,3.98
+2015,Trevone Boykin,TCU,Big 12,396.0,3575.0,31.0,64.9,2.53
+2015,Jacoby Brissett,NC State,ACC,395.0,2662.0,20.0,60.0,1.52
+2015,Baker Mayfield,Oklahoma,Big 12,395.0,3700.0,36.0,68.1,1.77
+2015,Jake Coker,Alabama,SEC,393.0,3110.0,21.0,66.92,2.04
+2015,Matt Linehan,Idaho,Sun Belt,391.0,2989.0,16.0,63.43,2.81
+2015,Zach Terrell,Western Michigan,Mid-American,391.0,3522.0,29.0,67.01,2.3
+2015,Riley Neal,Ball State,Mid-American,391.0,2276.0,16.0,58.31,1.53
+2015,Brad Kaaya,Miami,ACC,390.0,3242.0,16.0,61.28,1.28
+2015,Jake Rudock,Michigan,Big Ten,389.0,3017.0,20.0,64.01,2.31
+2015,Chase Litton,Marshall,Conference USA,383.0,2605.0,23.0,60.05,2.09
+2015,Tyler Jones,Texas State,Sun Belt,382.0,2494.0,14.0,58.38,2.62
+2015,Blake Kemp,East Carolina,American Athletic,375.0,2658.0,16.0,69.33,2.67
+2015,Joel Stave,Wisconsin,Big Ten,370.0,2687.0,11.0,60.81,2.97
+2015,Brandon Allen,Arkansas,SEC,370.0,3440.0,30.0,65.95,2.16
+2015,Jake Browning,Washington,Pac-12,368.0,2955.0,16.0,63.32,2.72
+2015,C.J. Beathard,Iowa,Big Ten,362.0,2809.0,17.0,61.6,1.38
+2015,Christian Hackenberg,Penn State,Big Ten,359.0,2525.0,16.0,53.48,1.67
+2015,Marquise Williams,North Carolina,ACC,357.0,3072.0,24.0,61.34,2.8
+2015,Nick Stevens,Colorado State,Mountain West,347.0,2679.0,21.0,60.81,3.46
+2015,Brogan Roback,Eastern Michigan,Mid-American,346.0,2304.0,16.0,60.98,3.18
+2015,Greg Ward Jr.,Houston,American Athletic,345.0,2828.0,17.0,67.25,1.74
+2015,Joshua Dobbs,Tennessee,SEC,344.0,2291.0,15.0,59.59,1.45
+2015,Sefo Liufau,Colorado,Pac-12,344.0,2420.0,9.0,62.21,1.74
+2015,Matt Davis,SMU,American Athletic,336.0,2263.0,16.0,54.46,2.08
+2015,DeShone Kizer,Notre Dame,FBS Independents,335.0,2884.0,21.0,62.99,2.99
+2015,Garrett Smith,UL Monroe,Sun Belt,333.0,2033.0,17.0,57.36,3.3
+2015,Brandon Silvers,Troy,Sun Belt,330.0,2378.0,20.0,61.21,2.12
+2015,Anu Solomon,Arizona,Pac-12,330.0,2667.0,20.0,62.12,1.52
+2015,Patrick Towles,Kentucky,SEC,326.0,2148.0,9.0,56.13,4.29
+2015,Tyler Stewart,Nevada,Mountain West,326.0,2139.0,15.0,57.06,2.15
+2015,Cody Clements,South Alabama,Sun Belt,324.0,2272.0,13.0,52.78,4.63
+2015,Gunner Kiel,Cincinnati,American Athletic,316.0,2777.0,19.0,65.19,3.48
+2015,Driphus Jackson,Rice,Conference USA,316.0,2348.0,18.0,58.54,2.22
+2015,Ryan Willis,Kansas,Big 12,315.0,1719.0,9.0,52.06,3.17
+2015,Travis Wilson,Utah,Pac-12,314.0,2095.0,13.0,62.1,3.18
+2015,Nathan Peterman,Pittsburgh,ACC,314.0,2287.0,20.0,61.46,2.55
+2015,Chris Laviano,Rutgers,Big Ten,307.0,2247.0,16.0,60.91,3.91
+2015,Thomas Woodson,Akron,Mid-American,307.0,2202.0,16.0,52.77,3.58
+2015,Kevin Hogan,Stanford,Pac-12,304.0,2867.0,27.0,67.76,2.63
+2015,Clayton Thorson,Northwestern,Big Ten,295.0,1522.0,7.0,50.85,3.05
+2015,David Blough,Purdue,Big Ten,293.0,1574.0,10.0,57.68,2.73
+2015,Taylor Lamb,App State,Sun Belt,283.0,2387.0,31.0,60.07,3.18
+2015,Kyle Allen,Texas A&M,SEC,283.0,2210.0,17.0,56.54,2.47
+2015,Bryant Shirreffs,UConn,American Athletic,279.0,2078.0,9.0,60.22,2.87
+2015,Brandon Harris,LSU,SEC,277.0,2165.0,13.0,53.79,2.17
+2015,Quinton Flowers,South Florida,American Athletic,276.0,2296.0,22.0,59.06,2.9
+2015,Tanner Lee,Tulane,American Athletic,276.0,1639.0,11.0,51.81,2.54
+2015,Joe Hubener,Kansas State,Big 12,275.0,1837.0,9.0,47.64,3.64
+2015,Max Wittek,Hawai'i,Mountain West,271.0,1542.0,7.0,47.23,5.54
+2015,Kenny Potter,San José State,Mountain West,270.0,1984.0,15.0,67.41,2.59
+2015,Shuler Bentley,Old Dominion,Conference USA,269.0,1432.0,12.0,52.04,2.23
+2015,Johnny McCrary,Vanderbilt,SEC,267.0,1533.0,6.0,54.68,4.49
+2015,Drew Lock,Missouri,SEC,263.0,1332.0,4.0,49.05,3.04
+2015,Perry Orth,South Carolina,SEC,261.0,1929.0,12.0,54.79,3.45
+2015,Vernon Adams Jr.,Oregon,Pac-12,259.0,2643.0,26.0,64.86,2.32
+2015,Drew Hare,Northern Illinois,Mid-American,257.0,1962.0,14.0,63.81,1.56
+2015,Greyson Lambert,Georgia,SEC,256.0,1959.0,12.0,63.28,0.78
+2015,Fredi Knighten,Arkansas State,Sun Belt,251.0,1835.0,19.0,54.18,3.59
+2015,Justin Holman,UCF,American Athletic,250.0,1379.0,7.0,50.8,5.6
+2015,Lamar Jackson,Louisville,ACC,247.0,1840.0,12.0,54.66,3.24
+2015,Derrius Vick,Ohio,Mid-American,247.0,1809.0,10.0,63.97,2.43
+2015,Cameron Coffman,Wyoming,Mountain West,241.0,1951.0,18.0,63.07,4.15
+2015,Jaquez Johnson,Florida Atlantic,Conference USA,239.0,1592.0,9.0,53.97,2.93
+2015,Treon Harris,Florida,SEC,235.0,1676.0,9.0,50.64,2.55
+2015,John Wolford,Wake Forest,ACC,233.0,1791.0,9.0,60.94,4.72
+2015,Hayden Moore,Cincinnati,American Athletic,225.0,1885.0,9.0,59.11,4.89
+2015,Billy Bahl,Miami (OH),Mid-American,221.0,1416.0,8.0,44.8,5.88
+2015,Everett Golson,Florida State,ACC,219.0,1778.0,11.0,67.12,1.37
+2015,Michael Brewer,Virginia Tech,ACC,216.0,1703.0,13.0,58.33,3.24
+2015,Sam B. Richardson,Iowa State,Big 12,213.0,1443.0,8.0,60.09,3.76
+2015,Dalton Sturm,UTSA,Conference USA,212.0,1354.0,13.0,58.96,3.3
+2015,DaMarcus Smith,North Texas,Conference USA,212.0,1010.0,8.0,46.7,2.36
+2015,Blake Decker,UNLV,Mountain West,209.0,1713.0,12.0,57.42,3.83
+2015,Austin Appleby,Purdue,Big Ten,207.0,1260.0,8.0,57.49,3.86
+2015,Brooks Haack,Louisiana,Sun Belt,201.0,1407.0,5.0,61.19,3.48
+2015,Maxwell Smith,San Diego State,Mountain West,200.0,1529.0,13.0,55.0,1.0
+2015,Seth Russell,Baylor,Big 12,200.0,2104.0,29.0,59.5,3.0
+2015,Kent Myers,Utah State,Mountain West,199.0,1593.0,16.0,60.8,1.51
+2015,Chuckie Keeton,Utah State,Mountain West,199.0,1006.0,4.0,52.26,3.52
+2015,Mack Leftwich,UTEP,Conference USA,192.0,1228.0,9.0,54.69,1.56
+2015,Lee McNeill,Charlotte,Conference USA,189.0,878.0,1.0,52.91,5.29
+2015,Sean Maguire,Florida State,ACC,189.0,1520.0,11.0,59.26,3.17
+2015,Perry Hills,Maryland,Big Ten,180.0,1001.0,8.0,50.0,7.22
+2015,Justin Thomas,Georgia Tech,ACC,180.0,1345.0,13.0,41.67,4.44
+2015,Cardale Jones,Ohio State,Big Ten,176.0,1460.0,8.0,62.5,2.84
+2015,Eric Dungey,Syracuse,ACC,176.0,1298.0,11.0,59.66,2.84
+2015,Andrew McNulty,North Texas,Conference USA,170.0,820.0,3.0,47.65,2.35
+2015,George Bollas,Kent State,Mid-American,167.0,756.0,2.0,56.29,3.59
+2015,Caleb Rowe,Maryland,Big Ten,164.0,894.0,6.0,46.34,9.15
+2015,Brenden Motley,Virginia Tech,ACC,164.0,1155.0,11.0,56.1,4.27
+2015,David Washington,Old Dominion,Conference USA,161.0,1155.0,8.0,58.39,1.86
+2015,Will Grier,Florida,SEC,161.0,1204.0,10.0,65.84,1.86
+2015,Jeremy Johnson,Auburn,SEC,157.0,1054.0,10.0,60.51,4.46
+2015,Kilton Anderson,Fresno State,Mountain West,157.0,817.0,2.0,49.68,3.18
+2015,Zack Greenlee,Fresno State,Mountain West,156.0,866.0,13.0,47.44,3.85
+2015,Kurt Palandech,UNLV,Mountain West,152.0,794.0,9.0,49.34,3.29
+2015,Jason Driskel,Florida Atlantic,Conference USA,151.0,965.0,3.0,50.99,2.65
+2015,Ikaika Woolsey,Hawai'i,Mountain West,149.0,908.0,5.0,48.99,4.03
+2015,Karson Roberts,Air Force,Mountain West,148.0,1595.0,11.0,52.03,7.43
+2015,J.T. Barrett,Ohio State,Big Ten,147.0,992.0,11.0,63.27,2.72
+2015,Sean White,Auburn,SEC,143.0,1166.0,1.0,58.04,2.8
+2015,Jalen Nixon,Louisiana,Sun Belt,142.0,828.0,7.0,53.52,3.52
+2015,Ryan Metz,UTEP,Conference USA,139.0,900.0,6.0,58.99,5.04
+2015,Blake Bogenschutz,UTSA,Conference USA,137.0,897.0,4.0,59.12,2.92
+2015,Kyle Bolin,Louisville,ACC,137.0,1154.0,7.0,56.93,4.38
+2015,Tyler Rogers,New Mexico State,Sun Belt,135.0,974.0,7.0,53.33,2.22
+2015,Drew Kummer,Miami (OH),Mid-American,122.0,890.0,7.0,47.54,4.92
+2015,Kyler Murray,Texas A&M,SEC,121.0,686.0,5.0,59.5,5.79
+2015,Earnest Carrington,UL Monroe,Sun Belt,119.0,539.0,5.0,47.06,5.88
+2015,Lamar Jordan,New Mexico,Mountain West,118.0,1045.0,5.0,51.69,6.78
+2015,Zack Mahoney,Syracuse,ACC,117.0,535.0,7.0,46.15,1.71
+2015,Keenan Reynolds,Navy,American Athletic,115.0,1203.0,8.0,53.04,0.87
+2015,JD Sprague,Ohio,Mid-American,115.0,917.0,7.0,54.78,2.61
+2015,Nick Mitchell,Oregon State,Pac-12,113.0,571.0,3.0,45.13,3.54
+2015,Maty Mauk,Missouri,SEC,110.0,654.0,6.0,51.82,3.64
+2015,Jarrett Stidham,Baylor,Big 12,109.0,1265.0,12.0,68.81,1.83
+2015,Austin Apodaca,New Mexico,Mountain West,109.0,723.0,1.0,52.29,5.5
+2015,Joe Gray,San José State,Mountain West,105.0,839.0,6.0,69.52,3.81
+2015,James Tabary,Arkansas State,Sun Belt,105.0,788.0,4.0,61.9,5.71
+2015,Montell Cozart,Kansas,Big 12,105.0,752.0,2.0,62.86,0.95
+2015,Bo Schneider,UCF,American Athletic,105.0,534.0,2.0,51.43,6.67
+2015,Kyle Shurmur,Vanderbilt,SEC,103.0,503.0,5.0,42.72,2.91
+2015,Ryan Graham,Northern Illinois,Mid-American,102.0,691.0,6.0,53.92,2.94
+2015,Nick Jeanty,New Mexico State,Sun Belt,101.0,531.0,3.0,53.47,1.98
+2016,Luke Falk,Washington State,Pac-12,633.0,4468.0,38.0,69.98,1.74
+2016,Davis Webb,California,Pac-12,620.0,4295.0,37.0,61.61,1.94
+2016,Patrick Mahomes,Texas Tech,Big 12,591.0,5052.0,41.0,65.65,1.69
+2016,Deshaun Watson,Clemson,ACC,578.0,4593.0,41.0,66.96,2.94
+2016,David Blough,Purdue,Big Ten,518.0,3352.0,25.0,56.95,4.05
+2016,Ryan Higgins,Louisiana Tech,Conference USA,496.0,4617.0,41.0,66.33,1.61
+2016,Clayton Thorson,Northwestern,Big Ten,478.0,3182.0,22.0,58.58,1.88
+2016,Greg Ward Jr.,Houston,American Athletic,469.0,3557.0,22.0,68.02,2.77
+2016,Cooper Rush,Central Michigan,Mid-American,465.0,3540.0,23.0,59.78,3.44
+2016,Brandon Silvers,Troy,Sun Belt,460.0,3180.0,23.0,63.7,2.39
+2016,Mason Rudolph,Oklahoma State,Big 12,448.0,4091.0,28.0,63.39,0.89
+2016,Mitch Trubisky,North Carolina,ACC,446.0,3748.0,30.0,68.16,1.35
+2016,Riley Ferguson,Memphis,American Athletic,443.0,3698.0,32.0,63.21,2.26
+2016,Kenny Hill,TCU,Big 12,440.0,3208.0,17.0,61.14,2.95
+2016,Richard Lagow,Indiana,Big Ten,438.0,3362.0,19.0,57.76,3.88
+2016,Dane Evans,Tulsa,American Athletic,435.0,3348.0,32.0,59.54,2.76
+2016,Drew Lock,Missouri,SEC,434.0,3399.0,23.0,54.61,2.3
+2016,Jerod Evans,Virginia Tech,ACC,422.0,3552.0,29.0,63.51,1.9
+2016,Ben Hicks,SMU,American Athletic,422.0,2930.0,19.0,55.45,3.55
+2016,Brad Kaaya,Miami,ACC,421.0,3532.0,27.0,62.0,1.66
+2016,Logan Woodside,Toledo,Mid-American,418.0,4129.0,45.0,69.14,2.15
+2016,Mike White,Western Kentucky,Conference USA,416.0,4363.0,37.0,67.31,1.68
+2016,Matt Linehan,Idaho,Sun Belt,415.0,3184.0,19.0,61.93,2.41
+2016,Daniel Jones,Duke,ACC,415.0,2795.0,15.0,63.37,2.17
+2016,Brent Stockstill,Middle Tennessee,Conference USA,414.0,3233.0,31.0,63.29,1.69
+2016,Lamar Jackson,Louisville,ACC,409.0,3543.0,30.0,56.23,2.2
+2016,Kurt Benkert,Virginia,ACC,406.0,2552.0,21.0,56.16,2.71
+2016,Skyler Howard,West Virginia,Big 12,404.0,3328.0,26.0,61.14,2.48
+2016,Ryan Finley,NC State,ACC,402.0,3055.0,18.0,60.45,1.99
+2016,Tyler Rogers,New Mexico State,Sun Belt,402.0,2589.0,16.0,55.72,2.99
+2016,Austin Allen,Arkansas,SEC,401.0,3430.0,25.0,61.1,3.74
+2016,Deondre Francois,Florida State,ACC,400.0,3350.0,20.0,58.75,1.75
+2016,P.J. Walker,Temple,American Athletic,395.0,3295.0,22.0,58.23,3.29
+2016,Brett Rypien,Boise State,Mountain West,394.0,3646.0,24.0,61.93,2.03
+2016,Riley Neal,Ball State,Mid-American,394.0,2541.0,13.0,61.42,3.05
+2016,Jake Browning,Washington,Pac-12,391.0,3430.0,43.0,62.15,2.3
+2016,Shane Buechele,Texas,Big 12,391.0,2958.0,21.0,60.36,2.81
+2016,Troy Williams,Utah,Pac-12,390.0,2757.0,15.0,53.08,2.05
+2016,Trace McSorley,Penn State,Big Ten,387.0,3614.0,29.0,57.88,2.07
+2016,Nick Mullens,Southern Miss,Conference USA,384.0,3272.0,24.0,63.28,2.86
+2016,Jalen Hurts,Alabama,SEC,382.0,2780.0,23.0,62.83,2.36
+2016,J.T. Barrett,Ohio State,Big Ten,379.0,2555.0,24.0,61.48,1.85
+2016,Zach Terrell,Western Michigan,Mid-American,377.0,3533.0,33.0,69.76,1.06
+2016,Kyle Shurmur,Vanderbilt,SEC,375.0,2409.0,9.0,54.4,2.67
+2016,Taysom Hill,BYU,FBS Independents,374.0,2323.0,12.0,59.36,2.94
+2016,Josh Allen,Wyoming,Mountain West,373.0,3203.0,28.0,56.03,4.02
+2016,Conner Manning,Georgia State,Sun Belt,373.0,2684.0,16.0,55.5,3.49
+2016,Brogan Roback,Eastern Michigan,Mid-American,372.0,2694.0,18.0,58.87,1.88
+2016,Chase Litton,Marshall,Conference USA,371.0,2612.0,24.0,62.26,2.43
+2016,Jacob Eason,Georgia,SEC,370.0,2430.0,16.0,55.14,2.16
+2016,Sam Darnold,USC,Pac-12,366.0,3086.0,31.0,67.21,2.46
+2016,Andrew Ford,Massachusetts,FBS Independents,365.0,2665.0,26.0,60.82,3.84
+2016,Trevor Knight,Texas A&M,SEC,362.0,2432.0,19.0,53.31,1.93
+2016,Kent Myers,Utah State,Mountain West,362.0,2394.0,10.0,58.56,2.21
+2016,DeShone Kizer,Notre Dame,FBS Independents,361.0,2925.0,26.0,58.73,2.49
+2016,Nick Fitzgerald,Mississippi State,SEC,361.0,2423.0,21.0,54.29,2.77
+2016,Baker Mayfield,Oklahoma,Big 12,358.0,3965.0,40.0,70.95,2.23
+2016,Joshua Dobbs,Tennessee,SEC,357.0,2946.0,27.0,63.03,3.36
+2016,Eric Dungey,Syracuse,ACC,355.0,2679.0,15.0,64.79,1.97
+2016,Dallas Davis,South Alabama,Sun Belt,350.0,2735.0,11.0,57.14,3.43
+2016,Philip Nelson,East Carolina,American Athletic,347.0,2603.0,16.0,67.44,2.31
+2016,Tyler Jones,Texas State,Sun Belt,343.0,2186.0,11.0,64.43,4.08
+2016,David Washington,Old Dominion,Conference USA,340.0,2836.0,31.0,59.41,1.47
+2016,Justice Hansen,Arkansas State,Sun Belt,340.0,2719.0,19.0,57.94,2.35
+2016,McKenzie Milton,UCF,American Athletic,336.0,1983.0,10.0,57.74,2.08
+2016,Dru Brown,Hawai'i,Mountain West,335.0,2488.0,19.0,62.39,2.09
+2016,Wilton Speight,Michigan,Big Ten,331.0,2538.0,18.0,61.63,2.11
+2016,Quinton Flowers,South Florida,American Athletic,331.0,2812.0,24.0,62.54,2.11
+2016,Chad Kelly,Ole Miss,SEC,328.0,2758.0,19.0,62.5,2.44
+2016,Jason Driskel,Florida Atlantic,Conference USA,327.0,2420.0,9.0,61.16,3.36
+2016,James Morgan,Bowling Green,Mid-American,326.0,2082.0,16.0,56.13,4.6
+2016,Taylor Lamb,App State,Sun Belt,325.0,2281.0,15.0,60.62,2.46
+2016,Anthony Jennings,Louisiana,Sun Belt,322.0,2169.0,11.0,59.63,4.04
+2016,Chason Virgil,Fresno State,Mountain West,322.0,2021.0,13.0,51.55,3.11
+2016,Sefo Liufau,Colorado,Pac-12,319.0,2366.0,11.0,62.7,1.88
+2016,Tyler Stehling,Rice,Conference USA,316.0,2049.0,12.0,61.39,2.22
+2016,Tyree Jackson,Buffalo,Mid-American,311.0,1772.0,9.0,53.05,2.89
+2016,Manny Wilkins,Arizona State,Pac-12,311.0,2329.0,12.0,63.34,2.89
+2016,Kenny Potter,San José State,Mountain West,308.0,2273.0,16.0,59.42,3.25
+2016,Mitch Leidner,Minnesota,Big Ten,307.0,2169.0,8.0,56.35,3.91
+2016,Nathan Peterman,Pittsburgh,ACC,306.0,2855.0,27.0,60.46,2.29
+2016,C.J. Beathard,Iowa,Big Ten,301.0,1929.0,17.0,56.48,3.32
+2016,Dalton Sturm,UTSA,Conference USA,299.0,2170.0,20.0,56.52,2.01
+2016,John Wolford,Wake Forest,ACC,299.0,1774.0,9.0,55.52,3.34
+2016,Greg Windham,Ohio,Mid-American,296.0,1882.0,14.0,54.05,2.7
+2016,Tommy Armstrong Jr.,Nebraska,Big Ten,294.0,2180.0,14.0,51.36,2.72
+2016,Alex McGough,Florida International,Conference USA,286.0,1891.0,13.0,58.39,3.85
+2016,Bryant Shirreffs,UConn,American Athletic,283.0,2010.0,7.0,58.66,2.12
+2016,Seth Russell,Baylor,Big 12,278.0,2126.0,20.0,54.68,2.88
+2016,Patrick Towles,Boston College,ACC,273.0,1730.0,12.0,50.55,2.56
+2016,Danny Etling,LSU,SEC,269.0,2123.0,11.0,59.48,1.86
+2016,Stephen Johnson,Kentucky,SEC,265.0,2037.0,13.0,54.72,2.26
+2016,Jesse Ertz,Kansas State,Big 12,264.0,1755.0,9.0,57.58,1.52
+2016,Tyler O'Connor,Michigan State,Big Ten,262.0,1970.0,16.0,58.78,3.44
+2016,Mason Fine,North Texas,Conference USA,261.0,1572.0,6.0,59.39,1.92
+2016,Mike Fafaul,UCLA,Pac-12,259.0,1602.0,12.0,52.12,4.25
+2016,Hayden Moore,Cincinnati,American Athletic,255.0,1744.0,11.0,57.25,2.75
+2016,Justin Herbert,Oregon,Pac-12,255.0,1936.0,19.0,63.53,1.57
+2016,Christian Chapman,San Diego State,Mountain West,251.0,1994.0,20.0,60.96,2.39
+2016,Thomas Woodson,Akron,Mid-American,242.0,2079.0,18.0,60.33,2.48
+2016,Glen Cuiellette,Tulane,American Athletic,237.0,1309.0,10.0,42.62,3.38
+2016,Wes Lunt,Illinois,Big Ten,232.0,1376.0,8.0,54.74,1.29
+2016,Josh Rosen,UCLA,Pac-12,231.0,1915.0,10.0,59.31,2.16
+2016,Jacob Park,Iowa State,Big 12,226.0,1791.0,12.0,58.85,2.21
+2016,Hasaan Klugh,Charlotte,Conference USA,224.0,1356.0,10.0,53.57,1.34
+2016,Austin Appleby,Florida,SEC,209.0,1447.0,10.0,60.77,3.35
+2016,Sean White,Auburn,SEC,208.0,1679.0,9.0,63.94,1.44
+2016,Gardner Minshew,East Carolina,American Athletic,202.0,1347.0,8.0,58.91,1.98
+2016,Luke Del Rio,Florida,SEC,201.0,1358.0,8.0,56.72,3.98
+2016,Ryan Metz,UTEP,Conference USA,201.0,1375.0,14.0,64.68,1.99
+2016,Nick Stevens,Colorado State,Mountain West,201.0,1936.0,19.0,64.18,2.49
+2016,Perry Hills,Maryland,Big Ten,197.0,1464.0,12.0,61.93,2.03
+2016,Zach Smith,Baylor,Big 12,196.0,1526.0,13.0,59.18,3.57
+2016,Montell Cozart,Kansas,Big 12,190.0,1075.0,7.0,58.95,4.74
+2016,Jake Bentley,South Carolina,SEC,190.0,1420.0,9.0,65.79,2.11
+2016,Alec Morris,North Texas,Conference USA,185.0,1126.0,9.0,56.76,3.78
+2016,Brandon Dawkins,Arizona,Pac-12,182.0,1348.0,8.0,53.85,3.3
+2016,Alex Hornibrook,Wisconsin,Big Ten,181.0,1262.0,9.0,58.56,3.87
+2016,Gus Ragland,Miami (OH),Mid-American,179.0,1537.0,17.0,64.25,0.56
+2016,Garrett Smith,UL Monroe,Sun Belt,179.0,1237.0,9.0,57.54,3.91
+2016,Anthony Maddie,Northern Illinois,Mid-American,176.0,1213.0,8.0,59.66,2.84
+2016,Kevin Olsen,Charlotte,Conference USA,175.0,842.0,6.0,49.71,1.71
+2016,Tyler Stewart,Nevada,Mountain West,174.0,1161.0,9.0,63.22,1.72
+2016,Ty Gangi,Nevada,Mountain West,172.0,1301.0,8.0,57.56,3.49
+2016,Marcus McMaryion,Oregon State,Pac-12,170.0,1286.0,10.0,59.41,2.94
+2016,Ryan Burns,Stanford,Pac-12,167.0,1158.0,5.0,61.68,4.19
+2016,Giovanni Rescigno,Rutgers,Big Ten,163.0,889.0,5.0,52.76,3.07
+2016,Quinton Maxwell,Ohio,Mid-American,162.0,1252.0,8.0,55.56,2.47
+2016,Carter Stanley,Kansas,Big 12,156.0,959.0,6.0,59.62,3.85
+2016,Justin Thomas,Georgia Tech,ACC,148.0,1559.0,8.0,53.38,1.35
+2016,Darell Garretson,Oregon State,Pac-12,146.0,617.0,3.0,50.0,2.74
+2016,Nick Holley,Kent State,Mid-American,146.0,868.0,4.0,49.32,2.05
+2016,Chris Laviano,Rutgers,Big Ten,145.0,748.0,5.0,48.28,1.38
+2016,Caleb Evans,UL Monroe,Sun Belt,144.0,834.0,4.0,52.78,4.17
+2016,Dakota Prukop,Oregon,Pac-12,143.0,1214.0,8.0,65.73,1.4
+2016,Todd Porter,Eastern Michigan,Mid-American,142.0,1064.0,7.0,61.27,6.34
+2016,Bart Houston,Wisconsin,Big Ten,141.0,1245.0,5.0,68.09,2.13
+2016,Steven Montez,Colorado,Pac-12,140.0,1078.0,9.0,59.29,3.57
+2016,Keller Chryst,Stanford,Pac-12,136.0,905.0,10.0,56.62,1.47
+2016,Zack Mahoney,Syracuse,ACC,135.0,943.0,8.0,60.74,2.96
+2016,Shea Patterson,Ole Miss,SEC,132.0,880.0,6.0,54.55,2.27
+2016,John Urzua,Middle Tennessee,Conference USA,131.0,816.0,8.0,59.54,6.11
+2016,Collin Hill,Colorado State,Mountain West,129.0,1096.0,8.0,58.14,1.55
+2016,Ryan Graham,Northern Illinois,Mid-American,128.0,688.0,8.0,56.25,4.69
+2016,Gunner Kiel,Cincinnati,American Athletic,127.0,804.0,6.0,51.97,1.57
+2016,Billy Bahl,Miami (OH),Mid-American,125.0,1154.0,8.0,55.2,3.2
+2016,James Knapke,Bowling Green,Mid-American,119.0,636.0,3.0,49.58,7.56
+2016,Brandon McIlwain,South Carolina,SEC,118.0,600.0,2.0,52.54,0.85
+2016,Will Worth,Navy,American Athletic,117.0,1397.0,8.0,61.54,2.56
+2016,Tra'Von Chapman,Akron,Mid-American,117.0,700.0,5.0,46.15,4.27
+2016,Ryan Willis,Kansas,Big 12,117.0,811.0,3.0,61.54,5.98
+2016,Nate Romine,Air Force,Mountain West,108.0,1206.0,10.0,41.67,3.7
+2016,Johnny Stanton,UNLV,Mountain West,107.0,676.0,6.0,46.73,5.61
+2016,Kevin Ellison,Georgia Southern,Sun Belt,106.0,871.0,8.0,62.26,2.83
+2016,Jake Hubenak,Texas A&M,SEC,104.0,884.0,6.0,58.65,1.92
+2016,Zack Greenlee,UTEP,Conference USA,103.0,695.0,5.0,50.49,2.91
+2017,Tyler Rogers,New Mexico State,Sun Belt,566.0,4016.0,27.0,61.48,3.18
+2017,Mike White,Western Kentucky,Conference USA,560.0,4177.0,26.0,65.71,1.43
+2017,Luke Falk,Washington State,Pac-12,534.0,3593.0,30.0,66.85,2.43
+2017,Mason Fine,North Texas,Conference USA,510.0,4044.0,31.0,63.33,2.94
+2017,Kurt Benkert,Virginia,ACC,509.0,3207.0,25.0,58.55,1.77
+2017,Nic Shimonek,Texas Tech,Big 12,493.0,3963.0,33.0,66.53,2.03
+2017,Mason Rudolph,Oklahoma State,Big 12,489.0,4904.0,37.0,65.03,1.84
+2017,Justice Hansen,Arkansas State,Sun Belt,487.0,3967.0,37.0,62.63,3.29
+2017,Sam Darnold,USC,Pac-12,480.0,4143.0,26.0,63.12,2.71
+2017,Ryan Finley,NC State,ACC,478.0,3514.0,17.0,65.06,1.26
+2017,Riley Ferguson,Memphis,American Athletic,474.0,4257.0,38.0,63.08,1.9
+2017,Ben Hicks,SMU,American Athletic,472.0,3569.0,33.0,58.47,2.54
+2017,Ross Bowers,California,Pac-12,461.0,3039.0,18.0,59.0,2.6
+2017,Nick Stevens,Colorado State,Mountain West,459.0,3799.0,29.0,61.87,2.18
+2017,Daniel Jones,Duke,ACC,453.0,2691.0,14.0,56.73,2.43
+2017,Josh Rosen,UCLA,Pac-12,451.0,3717.0,26.0,62.53,2.22
+2017,Shane Morris,Central Michigan,Mid-American,446.0,3237.0,27.0,55.83,3.81
+2017,Chase Litton,Marshall,Conference USA,443.0,3115.0,25.0,60.05,3.16
+2017,Brandon Silvers,Troy,Sun Belt,443.0,3290.0,17.0,63.88,1.58
+2017,Clayton Thorson,Northwestern,Big Ten,434.0,2844.0,15.0,60.37,2.76
+2017,Lamar Jackson,Louisville,ACC,430.0,3660.0,27.0,59.07,2.33
+2017,Tanner Lee,Nebraska,Big Ten,428.0,3143.0,23.0,57.48,3.74
+2017,Trace McSorley,Penn State,Big Ten,427.0,3570.0,28.0,66.51,2.34
+2017,Hayden Moore,Cincinnati,American Athletic,424.0,2562.0,20.0,56.37,2.12
+2017,Drew Lock,Missouri,SEC,419.0,3964.0,44.0,57.76,3.1
+2017,Brian Lewerke,Michigan State,Big Ten,417.0,2793.0,20.0,58.99,1.68
+2017,Malik Rosier,Miami,ACC,414.0,3111.0,26.0,53.86,3.38
+2017,Dru Brown,Hawai'i,Mountain West,412.0,2785.0,18.0,61.65,1.94
+2017,Logan Woodside,Toledo,Mid-American,411.0,3882.0,28.0,64.23,1.95
+2017,Manny Wilkins,Arizona State,Pac-12,410.0,3270.0,20.0,63.41,1.95
+2017,Brogan Roback,Eastern Michigan,Mid-American,409.0,2890.0,19.0,59.9,3.67
+2017,J'Mar Smith,Louisiana Tech,Conference USA,409.0,2974.0,16.0,55.99,1.22
+2017,Baker Mayfield,Oklahoma,Big 12,404.0,4627.0,43.0,70.54,1.49
+2017,Conner Manning,Georgia State,Sun Belt,403.0,3146.0,14.0,64.27,1.74
+2017,Kenny Hill,TCU,Big 12,400.0,3152.0,23.0,67.25,2.0
+2017,Kelly Bryant,Clemson,ACC,398.0,2802.0,13.0,65.83,2.01
+2017,Josh Jackson,Virginia Tech,ACC,396.0,2991.0,20.0,59.6,2.27
+2017,McKenzie Milton,UCF,American Athletic,395.0,4037.0,37.0,67.09,2.28
+2017,Jake Bentley,South Carolina,SEC,394.0,2794.0,18.0,62.18,3.05
+2017,Will Grier,West Virginia,Big 12,388.0,3490.0,34.0,64.43,3.09
+2017,Kyle Shurmur,Vanderbilt,SEC,380.0,2823.0,26.0,57.89,2.63
+2017,Eric Dungey,Syracuse,ACC,377.0,2495.0,14.0,59.68,2.39
+2017,Steven Montez,Colorado,Pac-12,377.0,2975.0,18.0,60.48,2.39
+2017,Ty Gangi,Nevada,Mountain West,374.0,2746.0,25.0,60.96,2.94
+2017,John Wolford,Wake Forest,ACC,374.0,3192.0,29.0,63.9,1.6
+2017,J.T. Barrett,Ohio State,Big Ten,371.0,3053.0,35.0,64.69,2.43
+2017,Jarrett Stidham,Auburn,SEC,370.0,3158.0,18.0,66.49,1.62
+2017,Alex McGough,Florida International,Conference USA,355.0,2798.0,17.0,65.35,2.25
+2017,Quinton Flowers,South Florida,American Athletic,354.0,2911.0,25.0,53.11,1.69
+2017,Andrew Ford,Massachusetts,FBS Independents,353.0,2924.0,22.0,63.17,1.13
+2017,Nathan Stanley,Iowa,Big Ten,351.0,2437.0,26.0,55.84,1.71
+2017,Marcus McMaryion,Fresno State,Mountain West,351.0,2726.0,14.0,62.11,1.42
+2017,Brett Rypien,Boise State,Mountain West,348.0,2877.0,16.0,62.64,1.72
+2017,Caleb Evans,UL Monroe,Sun Belt,344.0,2868.0,17.0,61.34,1.74
+2017,A.J. Erdely,UAB,Conference USA,338.0,2331.0,16.0,60.65,1.18
+2017,Taylor Lamb,App State,Sun Belt,337.0,2737.0,27.0,61.13,1.78
+2017,Jake Browning,Washington,Pac-12,334.0,2711.0,19.0,68.56,1.5
+2017,Damian Williams,Texas State,Sun Belt,333.0,2061.0,12.0,58.26,2.7
+2017,Elijah Sindelar,Purdue,Big Ten,329.0,2099.0,18.0,56.84,2.13
+2017,Alex Hornibrook,Wisconsin,Big Ten,318.0,2644.0,25.0,62.26,4.72
+2017,Stephen Johnson,Kentucky,SEC,316.0,2305.0,10.0,59.81,1.9
+2017,Tyler Huntley,Utah,Pac-12,312.0,2411.0,15.0,63.78,3.21
+2017,Gardner Minshew,East Carolina,American Athletic,304.0,2140.0,16.0,57.24,2.3
+2017,Dalton Sturm,UTSA,Conference USA,297.0,2185.0,15.0,62.29,1.68
+2017,James Blackman,Florida State,ACC,297.0,2230.0,19.0,58.25,3.7
+2017,Richard Lagow,Indiana,Big Ten,295.0,1936.0,15.0,58.31,2.71
+2017,Nathan Rourke,Ohio,Mid-American,292.0,2203.0,17.0,55.14,2.4
+2017,Jake Fromm,Georgia,SEC,291.0,2615.0,24.0,62.2,2.41
+2017,Nick Fitzgerald,Mississippi State,SEC,286.0,1782.0,15.0,55.59,3.85
+2017,Matt Linehan,Idaho,Sun Belt,281.0,2056.0,16.0,61.57,1.42
+2017,Hasaan Klugh,Charlotte,Conference USA,279.0,1524.0,10.0,47.67,4.66
+2017,Thomas Woodson,Akron,Mid-American,278.0,1777.0,14.0,57.19,3.24
+2017,Jason Driskel,Florida Atlantic,Conference USA,278.0,2247.0,15.0,66.55,1.44
+2017,Sam Ehlinger,Texas,Big 12,275.0,1915.0,11.0,57.45,2.55
+2017,Danny Etling,LSU,SEC,275.0,2463.0,16.0,60.0,0.73
+2017,Brandon Wimbush,Notre Dame,FBS Independents,274.0,1871.0,16.0,49.27,2.19
+2017,Peyton Bender,Kansas,Big 12,273.0,1609.0,10.0,54.21,3.66
+2017,Gus Ragland,Miami (OH),Mid-American,270.0,2041.0,19.0,56.3,2.59
+2017,Josh Allen,Wyoming,Mountain West,270.0,1812.0,16.0,56.3,2.22
+2017,Marcus Childers,Northern Illinois,Mid-American,265.0,1674.0,16.0,57.36,1.89
+2017,Kwadra Griggs,Southern Miss,Conference USA,264.0,1879.0,16.0,56.06,0.76
+2017,Shea Patterson,Ole Miss,SEC,260.0,2259.0,17.0,63.85,3.46
+2017,Bryant Shirreffs,UConn,American Athletic,260.0,2287.0,14.0,65.77,1.92
+2017,Anthony Brown,Boston College,ACC,258.0,1367.0,11.0,51.94,3.49
+2017,Tanner Mangum,BYU,FBS Independents,257.0,1540.0,8.0,57.2,3.5
+2017,Jalen Hurts,Alabama,SEC,254.0,2081.0,17.0,60.63,0.39
+2017,Logan Marchi,Temple,American Athletic,245.0,1658.0,9.0,55.51,3.27
+2017,Kyle Kempt,Iowa State,Big 12,243.0,1787.0,15.0,66.26,1.23
+2017,Christian Chapman,San Diego State,Mountain West,243.0,1873.0,13.0,60.08,1.65
+2017,Brent Stockstill,Middle Tennessee,Conference USA,239.0,1672.0,16.0,57.74,3.35
+2017,Tyree Jackson,Buffalo,Mid-American,237.0,2096.0,12.0,60.34,1.27
+2017,Thomas Sirk,East Carolina,American Athletic,236.0,1655.0,9.0,55.93,3.81
+2017,Jordan Love,Utah State,Mountain West,235.0,1631.0,8.0,54.89,2.55
+2017,Max Bortenschlager,Maryland,Big Ten,233.0,1313.0,10.0,51.93,2.15
+2017,Cole Garvin,South Alabama,Sun Belt,232.0,1490.0,7.0,52.59,3.02
+2017,Feleipe Franks,Florida,SEC,229.0,1438.0,9.0,54.59,3.49
+2017,Kellen Mond,Texas A&M,SEC,227.0,1375.0,8.0,51.54,2.64
+2017,Montel Aaron,San José State,Mountain West,225.0,1531.0,8.0,56.0,4.44
+2017,Darell Garretson,Oregon State,Pac-12,221.0,1465.0,6.0,57.92,3.62
+2017,John Urzua,Middle Tennessee,Conference USA,220.0,1522.0,7.0,61.82,4.09
+2017,Jonathan Banks,Tulane,American Athletic,219.0,1797.0,12.0,56.62,2.28
+2017,Jordan Davis,Louisiana,Sun Belt,215.0,1386.0,10.0,56.74,3.72
+2017,Shane Buechele,Texas,Big 12,213.0,1405.0,7.0,64.32,1.88
+2017,James Morgan,Bowling Green,Mid-American,212.0,1260.0,9.0,45.28,3.3
+2017,K.J. Costello,Stanford,Pac-12,211.0,1573.0,14.0,58.77,1.9
+2017,Jack Milas,Ball State,Mid-American,207.0,970.0,2.0,53.14,3.86
+2017,Justin Herbert,Oregon,Pac-12,206.0,1983.0,15.0,67.48,2.43
+2017,Peyton Ramsey,Indiana,Big Ten,205.0,1252.0,10.0,65.37,2.44
+2017,Nick Starkel,Texas A&M,SEC,205.0,1793.0,14.0,60.0,2.93
+2017,Charlie Brewer,Baylor,Big 12,204.0,1562.0,11.0,68.14,1.96
+2017,Zach Smith,Baylor,Big 12,201.0,1471.0,8.0,52.24,3.98
+2017,Frank Nutile,Temple,American Athletic,199.0,1600.0,12.0,61.31,3.52
+2017,Kent Myers,Utah State,Mountain West,197.0,1278.0,8.0,62.94,3.55
+2017,Jon Wassink,Western Michigan,Mid-American,193.0,1391.0,14.0,64.25,2.07
+2017,Armani Rogers,UNLV,Mountain West,189.0,1471.0,6.0,52.38,2.65
+2017,Jarret Doege,Bowling Green,Mid-American,188.0,1381.0,12.0,63.83,1.6
+2017,Austin Allen,Arkansas,SEC,187.0,1427.0,10.0,56.15,2.67
+2017,Carter Stanley,Kansas,Big 12,185.0,1108.0,4.0,54.59,3.78
+2017,George Bollas,Kent State,Mid-American,182.0,1133.0,4.0,48.35,6.59
+2017,Jeff George Jr.,Illinois,Big Ten,181.0,1273.0,7.0,51.93,5.52
+2017,Tyler Hilinski,Washington State,Pac-12,179.0,1176.0,7.0,72.63,3.91
+2017,Khalil Tate,Arizona,Pac-12,179.0,1591.0,14.0,62.01,5.03
+2017,Dallas Davis,South Alabama,Sun Belt,175.0,1355.0,8.0,57.14,4.0
+2017,Jordan Ta'amu,Ole Miss,SEC,173.0,1682.0,11.0,66.47,2.31
+2017,Keon Howard,Southern Miss,Conference USA,170.0,1199.0,8.0,56.47,2.94
+2017,Josh Love,San José State,Mountain West,170.0,928.0,5.0,54.12,4.12
+2017,Tyler Keane,Coastal Carolina,Sun Belt,170.0,1440.0,11.0,58.82,2.94
+2017,Kyle Postma,Houston,American Athletic,167.0,1125.0,5.0,66.47,3.59
+2017,Jacob Park,Iowa State,Big 12,162.0,1181.0,9.0,61.73,3.09
+2017,David Pindell,UConn,American Athletic,159.0,937.0,4.0,52.83,3.77
+2017,Ben Dinucci,Pittsburgh,ACC,158.0,1091.0,5.0,55.7,3.16
+2017,Chad President,Tulsa,American Athletic,157.0,921.0,3.0,52.87,1.27
+2017,John O'Korn,Michigan,Big Ten,157.0,973.0,2.0,53.5,3.82
+2017,David Blough,Purdue,Big Ten,157.0,1103.0,9.0,64.97,2.55
+2017,Zack Greenlee,UTEP,Conference USA,151.0,818.0,4.0,47.68,3.97
+2017,Cole Kelley,Arkansas,SEC,151.0,1038.0,8.0,57.62,2.65
+2017,Nathan Elliott,North Carolina,ACC,146.0,926.0,9.0,51.37,3.42
+2017,Keller Chryst,Stanford,Pac-12,144.0,962.0,8.0,54.17,2.78
+2017,Kato Nelson,Akron,Mid-American,140.0,989.0,8.0,50.0,1.43
+2017,Jarrett Guarantano,Tennessee,SEC,139.0,997.0,4.0,61.87,1.44
+2017,D'Eriq King,Houston,American Athletic,139.0,1260.0,7.0,64.75,1.44
+2017,Quinten Dormady,Tennessee,SEC,137.0,925.0,6.0,55.47,4.38
+2017,Jake Luton,Oregon State,Pac-12,135.0,853.0,4.0,61.48,2.96
+2017,Max Browne,Pittsburgh,ACC,135.0,997.0,5.0,71.11,1.48
+2017,Kyle Bolin,Rutgers,Big Ten,133.0,711.0,3.0,54.89,4.51
+2017,Ryan Metz,UTEP,Conference USA,130.0,637.0,3.0,48.46,4.62
+2017,Luke Skipper,Tulsa,American Athletic,127.0,1141.0,3.0,55.91,3.15
+2017,Demry Croft,Minnesota,Big Ten,122.0,674.0,4.0,41.8,5.74
+2017,Tevaka Tuioti,New Mexico,Mountain West,118.0,705.0,4.0,48.31,5.08
+2017,TaQuon Marshall,Georgia Tech,ACC,117.0,927.0,10.0,36.75,4.27
+2017,Billy Bahl,Miami (OH),Mid-American,117.0,820.0,5.0,52.14,3.42
+2017,Brandon Dawkins,Arizona,Pac-12,114.0,732.0,5.0,61.4,3.51
+2017,Troy Williams,Utah,Pac-12,110.0,812.0,2.0,54.55,3.64
+2017,Conor Rhoda,Minnesota,Big Ten,109.0,839.0,5.0,54.13,3.67
+2017,Arion Worthman,Air Force,Mountain West,109.0,1100.0,10.0,49.54,3.67
+2017,Kilton Anderson,Coastal Carolina,Sun Belt,109.0,743.0,7.0,44.95,2.75
+2017,Brandon Peters,Michigan,Big Ten,108.0,672.0,4.0,52.78,1.85
+2017,Drew Anderson,Buffalo,Mid-American,106.0,1039.0,10.0,62.26,0.94
+2017,Kyle Allen,Houston,American Athletic,105.0,751.0,4.0,76.19,3.81
+2017,Darius Wade,Boston College,ACC,102.0,736.0,3.0,60.78,2.94
+2017,Joe Critchlow,BYU,FBS Independents,101.0,642.0,3.0,54.46,3.96
+2017,Jesse Ertz,Kansas State,Big 12,100.0,930.0,7.0,55.0,3.0
+2017,Giovanni Rescigno,Rutgers,Big Ten,100.0,517.0,2.0,47.0,1.0
+2018,Gardner Minshew,Washington State,Pac-12,662.0,4776.0,38.0,70.69,1.36
+2018,Dwayne Haskins,Ohio State,Big Ten,531.0,4751.0,49.0,69.87,1.51
+2018,Clayton Thorson,Northwestern,Big Ten,490.0,3181.0,17.0,60.82,3.06
+2018,Cole McDonald,Hawai'i,Mountain West,484.0,3875.0,36.0,58.88,2.07
+2018,Taylor Cornelius,Oklahoma State,Big 12,483.0,3950.0,32.0,59.21,2.69
+2018,Mason Fine,North Texas,Conference USA,469.0,3793.0,27.0,64.61,1.07
+2018,David Blough,Purdue,Big Ten,462.0,3705.0,25.0,66.02,2.16
+2018,Brent Stockstill,Middle Tennessee,Conference USA,461.0,3522.0,29.0,70.07,2.17
+2018,J'Mar Smith,Louisiana Tech,Conference USA,460.0,3159.0,15.0,57.17,2.17
+2018,Ryan Finley,NC State,ACC,447.0,3612.0,21.0,67.11,2.24
+2018,Brett Rypien,Boise State,Mountain West,447.0,3705.0,30.0,67.34,1.57
+2018,Peyton Ramsey,Indiana,Big Ten,446.0,2870.0,19.0,65.92,2.91
+2018,Ty Gangi,Nevada,Mountain West,442.0,3302.0,24.0,60.41,2.94
+2018,Stephen Calvert,Liberty,FBS Independents,439.0,3068.0,21.0,54.67,4.1
+2018,Drew Lock,Missouri,SEC,437.0,3498.0,28.0,62.93,1.83
+2018,Justice Hansen,Arkansas State,Sun Belt,434.0,3447.0,27.0,65.9,2.07
+2018,Marcus McMaryion,Fresno State,Mountain West,427.0,3628.0,25.0,68.62,1.17
+2018,Sam Ehlinger,Texas,Big 12,424.0,3294.0,25.0,64.62,1.18
+2018,Jordan Love,Utah State,Mountain West,416.0,3552.0,32.0,63.94,1.44
+2018,Kellen Mond,Texas A&M,SEC,412.0,3098.0,24.0,57.52,2.18
+2018,K.J. Costello,Stanford,Pac-12,411.0,3519.0,29.0,64.96,2.68
+2018,Tyree Jackson,Buffalo,Mid-American,407.0,3131.0,28.0,55.28,2.95
+2018,Kyle Shurmur,Vanderbilt,SEC,406.0,3130.0,24.0,62.56,1.48
+2018,Justin Herbert,Oregon,Pac-12,404.0,3151.0,29.0,59.41,1.98
+2018,Steven Montez,Colorado,Pac-12,398.0,2848.0,19.0,64.57,2.26
+2018,Trevor Lawrence,Clemson,ACC,398.0,3280.0,30.0,65.08,1.01
+2018,Will Grier,West Virginia,Big 12,397.0,3864.0,37.0,67.0,2.02
+2018,Deondre Francois,Florida State,ACC,396.0,2731.0,15.0,57.32,3.03
+2018,Nathan Stanley,Iowa,Big Ten,396.0,2825.0,26.0,59.09,2.53
+2018,Josh Adkins,New Mexico State,FBS Independents,393.0,2505.0,13.0,56.49,2.29
+2018,Daniel Jones,Duke,ACC,392.0,2674.0,22.0,60.46,2.3
+2018,Manny Wilkins,Arizona State,Pac-12,391.0,3023.0,20.0,62.92,1.53
+2018,Blake LaRussa,Old Dominion,Conference USA,391.0,3008.0,19.0,63.43,2.56
+2018,Woody Barrett,Kent State,Mid-American,390.0,2339.0,11.0,58.72,2.31
+2018,Brady White,Memphis,American Athletic,390.0,3252.0,26.0,62.82,2.31
+2018,Charlie Brewer,Baylor,Big 12,389.0,3024.0,19.0,61.7,2.31
+2018,Jarret Doege,Bowling Green,Mid-American,389.0,2660.0,27.0,62.21,3.08
+2018,Jake Bentley,South Carolina,SEC,388.0,3171.0,27.0,61.86,3.61
+2018,Jake Browning,Washington,Pac-12,386.0,3173.0,16.0,65.03,2.59
+2018,Joe Burrow,LSU,SEC,379.0,2893.0,16.0,57.78,1.32
+2018,Jordan Ta'amu,Ole Miss,SEC,376.0,3512.0,18.0,63.83,2.13
+2018,Kyler Murray,Oklahoma,Big 12,376.0,4364.0,42.0,68.88,1.86
+2018,Caleb Evans,UL Monroe,Sun Belt,374.0,2869.0,16.0,61.76,3.21
+2018,Eric Dungey,Syracuse,ACC,372.0,2862.0,18.0,60.48,2.42
+2018,Gus Ragland,Miami (OH),Mid-American,371.0,2547.0,17.0,60.92,1.35
+2018,Marcus Childers,Northern Illinois,Mid-American,370.0,2000.0,15.0,57.57,2.7
+2018,Ben Hicks,SMU,American Athletic,370.0,2567.0,19.0,55.95,1.62
+2018,Jarrett Stidham,Auburn,SEC,369.0,2795.0,18.0,60.7,1.36
+2018,Ryan Willis,Virginia Tech,ACC,364.0,2716.0,24.0,58.52,2.47
+2018,JT Daniels,USC,Pac-12,362.0,2661.0,14.0,59.67,2.76
+2018,Trace McSorley,Penn State,Big Ten,361.0,2513.0,18.0,53.19,1.94
+2018,Tua Tagovailoa,Alabama,SEC,355.0,3966.0,43.0,69.01,1.69
+2018,Blake Barnett,South Florida,American Athletic,350.0,2705.0,12.0,61.14,3.14
+2018,Bryce Perkins,Virginia,ACC,349.0,2679.0,25.0,64.47,2.58
+2018,Adrian Martinez,Nebraska,Big Ten,347.0,2617.0,17.0,64.55,2.31
+2018,D'Eriq King,Houston,American Athletic,345.0,2982.0,36.0,63.48,1.74
+2018,Anthony Russo,Temple,American Athletic,345.0,2563.0,14.0,57.39,4.06
+2018,Kato Nelson,Akron,Mid-American,342.0,2329.0,15.0,52.05,2.34
+2018,Riley Neal,Ball State,Mid-American,335.0,1917.0,11.0,57.91,1.19
+2018,Brian Lewerke,Michigan State,Big Ten,332.0,2042.0,8.0,55.12,3.31
+2018,Isaiah Green,Marshall,Conference USA,330.0,2459.0,15.0,56.67,3.03
+2018,Alan Bowman,Texas Tech,Big 12,327.0,2638.0,17.0,69.42,2.14
+2018,James Morgan,Florida International,Conference USA,326.0,2727.0,26.0,65.34,2.15
+2018,Nathan Elliott,North Carolina,ACC,324.0,2178.0,11.0,61.73,2.78
+2018,Feleipe Franks,Florida,SEC,322.0,2457.0,24.0,58.39,1.86
+2018,Peyton Bender,Kansas,Big 12,322.0,1899.0,13.0,57.14,0.93
+2018,Shea Patterson,Michigan,Big Ten,319.0,2570.0,22.0,64.89,2.19
+2018,Ian Book,Notre Dame,FBS Independents,314.0,2628.0,19.0,68.15,2.23
+2018,David Pindell,UConn,American Athletic,314.0,1951.0,19.0,59.24,4.14
+2018,Desmond Ridder,Cincinnati,American Athletic,311.0,2445.0,20.0,62.38,1.61
+2018,Kenny Pickett,Pittsburgh,ACC,309.0,1969.0,12.0,58.25,1.94
+2018,Jake Fromm,Georgia,SEC,305.0,2749.0,30.0,67.54,1.97
+2018,Jack Abraham,Southern Miss,Conference USA,305.0,2347.0,15.0,73.11,3.28
+2018,Chris Robison,Florida Atlantic,Conference USA,304.0,2533.0,12.0,63.16,3.95
+2018,Khalil Tate,Arizona,Pac-12,302.0,2530.0,26.0,56.29,2.65
+2018,Jawon Pass,Louisville,ACC,299.0,1960.0,8.0,54.18,4.01
+2018,K.J. Carta-Samuels,Colorado State,Mountain West,298.0,2261.0,19.0,61.41,3.02
+2018,Dan Ellington,Georgia State,Sun Belt,292.0,2119.0,12.0,59.59,1.71
+2018,Sam Hartman,Wake Forest,ACC,291.0,1984.0,16.0,55.33,2.75
+2018,Josh Love,San José State,Mountain West,289.0,1963.0,14.0,56.06,3.11
+2018,McKenzie Milton,UCF,American Athletic,289.0,2663.0,25.0,59.17,2.08
+2018,Andre Nunez,Louisiana,Sun Belt,287.0,2272.0,20.0,63.41,4.18
+2018,Anthony Brown,Boston College,ACC,285.0,2121.0,20.0,55.44,3.16
+2018,Reid Herring,East Carolina,American Athletic,284.0,1602.0,6.0,53.87,3.52
+2018,Nick Fitzgerald,Mississippi State,SEC,281.0,1772.0,16.0,51.6,3.2
+2018,Nathan Rourke,Ohio,Mid-American,275.0,2431.0,23.0,60.0,2.91
+2018,Artur Sitkowski,Rutgers,Big Ten,271.0,1157.0,4.0,49.08,6.64
+2018,Terry Wilson,Kentucky,SEC,267.0,1887.0,10.0,67.04,3.0
+2018,Tyler Wiegers,Eastern Michigan,Mid-American,264.0,1887.0,11.0,64.77,1.14
+2018,Eli Peters,Toledo,Mid-American,264.0,1837.0,18.0,55.3,2.65
+2018,Holton Ahlers,East Carolina,American Athletic,262.0,1785.0,12.0,48.47,1.15
+2018,Chase Garbers,California,Pac-12,259.0,1508.0,14.0,61.0,3.86
+2018,Zac Thomas,App State,Sun Belt,254.0,2039.0,21.0,62.6,2.36
+2018,Ty Storey,Arkansas,SEC,250.0,1584.0,11.0,57.2,4.0
+2018,Tyler Vander Waal,Wyoming,Mountain West,247.0,1310.0,5.0,48.58,1.62
+2018,Jarrett Guarantano,Tennessee,SEC,246.0,1906.0,12.0,62.2,1.22
+2018,Jon Wassink,Western Michigan,Mid-American,244.0,2009.0,16.0,61.48,2.46
+2018,Tyler Huntley,Utah,Pac-12,233.0,1762.0,12.0,63.95,2.58
+2018,Sawyer Smith,Troy,Sun Belt,230.0,1669.0,14.0,62.61,2.61
+2018,Max Gilliam,UNLV,Mountain West,226.0,1394.0,14.0,54.87,3.54
+2018,Jake Luton,Oregon State,Pac-12,223.0,1660.0,10.0,62.78,1.79
+2018,Evan Orth,South Alabama,Sun Belt,222.0,1795.0,11.0,65.32,2.7
+2018,Brock Purdy,Iowa State,Big 12,220.0,2250.0,16.0,66.36,3.18
+2018,Ryan Agnew,San Diego State,Mountain West,220.0,1667.0,10.0,51.82,2.27
+2018,Cordale Grundy,UTSA,Conference USA,220.0,989.0,5.0,50.45,1.36
+2018,Shawn Stankavage,Rice,Conference USA,218.0,1328.0,10.0,56.88,4.13
+2018,AJ Bush,Illinois,Big Ten,217.0,1413.0,6.0,53.92,4.61
+2018,Skylar John Thompson,Kansas State,Big 12,209.0,1396.0,10.0,58.85,1.91
+2018,Wilton Speight,UCLA,Pac-12,207.0,1527.0,6.0,60.87,2.9
+2018,Alex Hornibrook,Wisconsin,Big Ten,205.0,1532.0,13.0,59.51,5.37
+2018,Collin Hill,Colorado State,Mountain West,202.0,1387.0,7.0,58.91,3.47
+2018,A.J. Erdely,UAB,Conference USA,199.0,1530.0,7.0,56.28,3.52
+2018,Seth Boomer,Tulsa,American Athletic,198.0,1378.0,9.0,51.01,2.02
+2018,Ross Comis,Massachusetts,FBS Independents,197.0,1824.0,14.0,62.94,1.52
+2018,Tyler Vitt,Texas State,Sun Belt,191.0,1159.0,7.0,60.73,5.24
+2018,N'Kosi Perry,Miami,ACC,191.0,1091.0,13.0,50.79,3.14
+2018,Sheriron Jones,New Mexico,Mountain West,188.0,1432.0,13.0,54.26,6.38
+2018,Zack Annexstad,Minnesota,Big Ten,187.0,1277.0,9.0,51.87,3.74
+2018,Tanner Mangum,BYU,FBS Independents,186.0,1104.0,5.0,61.29,2.15
+2018,Steven Duncan,Western Kentucky,Conference USA,183.0,1025.0,9.0,57.38,3.83
+2018,Zach Wilson,BYU,FBS Independents,182.0,1578.0,12.0,65.93,1.65
+2018,Andrew Ford,Massachusetts,FBS Independents,174.0,1340.0,9.0,64.37,2.87
+2018,Kasim Hill,Maryland,Big Ten,170.0,1083.0,9.0,49.41,2.35
+2018,Kai Locksley,UTEP,Conference USA,169.0,937.0,3.0,49.11,5.33
+2018,Jason Shelley,Utah,Pac-12,168.0,1162.0,5.0,58.33,3.57
+2018,Dorian Thompson-Robinson,UCLA,Pac-12,159.0,1173.0,6.0,59.75,2.52
+2018,Malik Rosier,Miami,ACC,155.0,1052.0,6.0,52.26,5.16
+2018,Rocky Lombardi,Michigan State,Big Ten,154.0,738.0,3.0,44.16,1.95
+2018,Jett Duffey,Texas Tech,Big 12,154.0,1221.0,8.0,67.53,3.9
+2018,Conor Blount,Oregon State,Pac-12,154.0,1124.0,7.0,62.34,1.3
+2018,Chris Reynolds,Charlotte,Conference USA,154.0,1173.0,6.0,64.94,1.3
+2018,Justin McMillan,Tulane,American Athletic,153.0,1294.0,10.0,50.98,2.61
+2018,Tanner Morgan,Minnesota,Big Ten,153.0,1401.0,9.0,58.17,3.92
+2018,Kaleb Eleby,Western Michigan,Mid-American,147.0,1092.0,4.0,62.59,2.04
+2018,Davis Shanley,Western Kentucky,Conference USA,141.0,942.0,3.0,68.09,1.42
+2018,Tommy Lazzaro,Central Michigan,Mid-American,141.0,711.0,5.0,48.23,7.09
+2018,Jamie Newman,Wake Forest,ACC,140.0,1083.0,9.0,60.0,2.14
+2018,Michael Collins,TCU,Big 12,140.0,1058.0,6.0,56.43,1.43
+2018,Jonathan Banks,Tulane,American Athletic,139.0,1074.0,5.0,51.8,1.44
+2018,Kilton Anderson,Coastal Carolina,Sun Belt,131.0,1010.0,8.0,58.02,2.29
+2018,Matt Romero,New Mexico State,FBS Independents,131.0,609.0,3.0,54.96,4.58
+2018,Drew Plitt,Ball State,Mid-American,131.0,996.0,6.0,64.89,6.11
+2018,Kaleb Barker,Troy,Sun Belt,127.0,1013.0,10.0,72.44,2.36
+2018,Brandon McIlwain,California,Pac-12,120.0,741.0,2.0,64.17,6.67
+2018,Mitchell Guadagni,Toledo,Mid-American,120.0,1053.0,13.0,57.5,2.5
+2018,Clayton Tune,Houston,American Athletic,117.0,795.0,8.0,50.43,1.71
+2018,Mike Glass III,Eastern Michigan,Mid-American,117.0,1024.0,9.0,61.54,0.85
+2018,Armani Rogers,UNLV,Mountain West,117.0,601.0,10.0,44.44,3.42
+2018,Tyler Johnston III,UAB,Conference USA,116.0,1055.0,8.0,57.76,6.9
+2018,Luke Skipper,Tulsa,American Athletic,115.0,716.0,4.0,59.13,5.22
+2018,Zeb Noland,Iowa State,Big 12,110.0,722.0,4.0,63.64,0.91
+2018,TaQuon Marshall,Georgia Tech,ACC,109.0,900.0,5.0,44.04,3.67
+2018,Evan Shirreffs,Charlotte,Conference USA,104.0,631.0,2.0,51.92,3.85
+2018,Brandon Wimbush,Notre Dame,FBS Independents,102.0,719.0,4.0,52.94,5.88
+2018,Willie Jones III,Texas State,Sun Belt,101.0,751.0,6.0,54.46,1.98
+2018,Alex Thomson,Marshall,Conference USA,100.0,506.0,5.0,53.0,3.0
+2018,D.J. Mack Jr.,UCF,American Athletic,100.0,619.0,3.0,51.0,1.0
+2019,Anthony Gordon,Washington State,Pac-12,689.0,5575.0,48.0,71.55,2.32
+2019,Joe Burrow,LSU,SEC,527.0,5671.0,60.0,76.28,1.14
+2019,Cole McDonald,Hawai'i,Mountain West,511.0,4138.0,33.0,63.8,2.74
+2019,Bryce Perkins,Virginia,ACC,496.0,3538.0,22.0,64.52,2.42
+2019,Shane Buechele,SMU,American Athletic,490.0,3930.0,34.0,62.65,2.04
+2019,Josh Love,San José State,Mountain West,480.0,3923.0,22.0,61.04,1.46
+2019,Brock Purdy,Iowa State,Big 12,475.0,3982.0,27.0,65.68,1.89
+2019,Jordan Love,Utah State,Mountain West,473.0,3402.0,20.0,61.95,3.59
+2019,Chris Robison,Florida Atlantic,Conference USA,472.0,3699.0,28.0,61.86,1.27
+2019,Kenny Pickett,Pittsburgh,ACC,469.0,3098.0,13.0,61.62,1.92
+2019,Kaleb Barker,Troy,Sun Belt,460.0,3628.0,30.0,65.0,2.17
+2019,Sam Ehlinger,Texas,Big 12,454.0,3663.0,32.0,65.2,2.2
+2019,Holton Ahlers,East Carolina,American Athletic,442.0,3387.0,21.0,59.73,2.26
+2019,Josh Adkins,New Mexico State,FBS Independents,437.0,2588.0,14.0,62.93,3.43
+2019,Brian Lewerke,Michigan State,Big Ten,435.0,3079.0,17.0,59.77,2.99
+2019,Stephen Calvert,Liberty,FBS Independents,431.0,3663.0,28.0,57.77,1.62
+2019,Zach Smith,Tulsa,American Athletic,429.0,3279.0,19.0,57.34,2.1
+2019,Justin Herbert,Oregon,Pac-12,428.0,3471.0,32.0,66.82,1.4
+2019,Sam Howell,North Carolina,ACC,422.0,3641.0,38.0,61.37,1.66
+2019,Brady White,Memphis,American Athletic,421.0,4014.0,33.0,63.9,2.61
+2019,Anthony Russo,Temple,American Athletic,419.0,2861.0,21.0,58.71,2.86
+2019,Kellen Mond,Texas A&M,SEC,419.0,2897.0,20.0,61.58,2.15
+2019,Mason Fine,North Texas,Conference USA,414.0,3088.0,29.0,62.08,2.17
+2019,Trevor Lawrence,Clemson,ACC,407.0,3665.0,36.0,65.85,1.97
+2019,Jon Wassink,Western Michigan,Mid-American,407.0,3097.0,20.0,59.21,1.97
+2019,Ryan Hilinski,South Carolina,SEC,406.0,2357.0,11.0,58.13,1.23
+2019,Jack Abraham,Southern Miss,Conference USA,405.0,3496.0,19.0,67.9,3.7
+2019,Steven Montez,Colorado,Pac-12,405.0,2808.0,17.0,62.96,2.47
+2019,Jacob Eason,Washington,Pac-12,405.0,3132.0,23.0,64.2,1.98
+2019,Nathan Stanley,Iowa,Big Ten,399.0,2951.0,16.0,59.4,1.75
+2019,Ian Book,Notre Dame,FBS Independents,399.0,3034.0,34.0,60.15,1.5
+2019,Dillon Gabriel,UCF,American Athletic,399.0,3653.0,29.0,59.15,1.75
+2019,Kedon Slovis,USC,Pac-12,392.0,3502.0,30.0,71.94,2.3
+2019,Mike Glass III,Eastern Michigan,Mid-American,391.0,3074.0,23.0,66.75,2.81
+2019,Caleb Evans,UL Monroe,Sun Belt,389.0,2939.0,21.0,61.18,2.57
+2019,Charlie Brewer,Baylor,Big 12,389.0,3161.0,21.0,64.52,1.8
+2019,Jake Fromm,Georgia,SEC,385.0,2860.0,24.0,60.78,1.3
+2019,Shea Patterson,Michigan,Big Ten,381.0,3061.0,23.0,56.17,2.1
+2019,Bo Nix,Auburn,SEC,377.0,2542.0,16.0,57.56,1.59
+2019,Levi Lewis,Louisiana,Sun Belt,377.0,3050.0,26.0,64.46,1.06
+2019,Carson Strong,Nevada,Mountain West,373.0,2327.0,11.0,63.27,1.88
+2019,Ryan Agnew,San Diego State,Mountain West,371.0,2462.0,14.0,63.07,1.62
+2019,Carter Stanley,Kansas,Big 12,370.0,2661.0,24.0,61.08,2.97
+2019,Drew Plitt,Ball State,Mid-American,370.0,2918.0,24.0,64.32,1.89
+2019,Jett Duffey,Texas Tech,Big 12,367.0,2840.0,18.0,65.12,1.36
+2019,J'Mar Smith,Louisiana Tech,Conference USA,367.0,2977.0,18.0,64.31,1.36
+2019,Jorge Reyna,Fresno State,Mountain West,364.0,2653.0,15.0,64.56,3.02
+2019,Dorian Thompson-Robinson,UCLA,Pac-12,362.0,2701.0,21.0,59.67,3.31
+2019,Jamie Newman,Wake Forest,ACC,361.0,2868.0,26.0,60.94,3.05
+2019,Zac Thomas,App State,Sun Belt,358.0,2709.0,28.0,62.57,1.68
+2019,Jake Luton,Oregon State,Pac-12,358.0,2714.0,28.0,62.01,0.84
+2019,James Morgan,Florida International,Conference USA,357.0,2560.0,14.0,57.98,1.4
+2019,Quentin Harris,Duke,ACC,357.0,2078.0,16.0,58.54,3.08
+2019,Dan Ellington,Georgia State,Sun Belt,355.0,2447.0,22.0,63.94,2.25
+2019,Justin Fields,Ohio State,Big Ten,354.0,3273.0,41.0,67.23,0.85
+2019,Kyle Trask,Florida,SEC,354.0,2941.0,25.0,66.95,1.98
+2019,Ty Storey,Western Kentucky,Conference USA,345.0,2567.0,14.0,69.86,2.03
+2019,Jalen Hurts,Oklahoma,Big 12,341.0,3851.0,32.0,69.5,2.35
+2019,Jack Coan,Wisconsin,Big Ten,339.0,2727.0,18.0,69.62,1.47
+2019,Jayden Daniels,Arizona State,Pac-12,338.0,2943.0,17.0,60.65,0.59
+2019,Patrick O'Brien,Colorado State,Mountain West,338.0,2803.0,13.0,61.83,2.07
+2019,Max Duggan,TCU,Big 12,338.0,2077.0,15.0,53.55,2.66
+2019,Tommy DeVito,Syracuse,ACC,337.0,2360.0,19.0,63.2,1.48
+2019,Isaiah Green,Marshall,Conference USA,336.0,2438.0,15.0,56.25,3.27
+2019,Asher O'Hara,Middle Tennessee,Conference USA,333.0,2594.0,20.0,62.46,2.4
+2019,Nathan Rourke,Ohio,Mid-American,328.0,2820.0,20.0,60.98,1.52
+2019,Desmond Ridder,Cincinnati,American Athletic,325.0,2164.0,18.0,55.08,2.77
+2019,Zach Wilson,BYU,FBS Independents,319.0,2381.0,11.0,62.38,2.82
+2019,Sean Clifford,Penn State,Big Ten,319.0,2654.0,23.0,59.25,2.19
+2019,Tanner Morgan,Minnesota,Big Ten,318.0,3253.0,30.0,66.04,2.2
+2019,Brett Gabbert,Miami (OH),Mid-American,316.0,2411.0,11.0,55.38,2.53
+2019,Justin McMillan,Tulane,American Athletic,314.0,2444.0,17.0,58.28,3.18
+2019,Dustin Crum,Kent State,Mid-American,312.0,2622.0,20.0,69.23,0.64
+2019,Layne Hatcher,Arkansas State,Sun Belt,310.0,2954.0,27.0,65.81,3.23
+2019,Kenyon Oblad,UNLV,Mountain West,308.0,2081.0,18.0,54.22,2.92
+2019,Austin Kendall,West Virginia,Big 12,304.0,1989.0,12.0,61.51,3.29
+2019,Tyler Huntley,Utah,Pac-12,301.0,3092.0,19.0,73.09,1.33
+2019,Peyton Ramsey,Indiana,Big Ten,300.0,2454.0,13.0,68.0,1.67
+2019,Skylar John Thompson,Kansas State,Big 12,296.0,2307.0,12.0,59.46,1.69
+2019,Quinten Dormady,Central Michigan,Mid-American,294.0,2312.0,14.0,64.63,3.06
+2019,Kelly Bryant,Missouri,SEC,292.0,2215.0,15.0,61.99,2.05
+2019,James Blackman,Florida State,ACC,292.0,2339.0,17.0,63.01,3.77
+2019,Chris Reynolds,Charlotte,Conference USA,291.0,2564.0,22.0,62.2,3.78
+2019,Ross Bowers,Northern Illinois,Mid-American,287.0,2140.0,7.0,57.84,2.79
+2019,Kato Nelson,Akron,Mid-American,279.0,1822.0,11.0,53.76,2.15
+2019,Jarren Williams,Miami,ACC,276.0,2187.0,19.0,61.23,2.54
+2019,Brandon Peters,Illinois,Big Ten,274.0,1884.0,18.0,55.47,2.92
+2019,Khalil Tate,Arizona,Pac-12,266.0,1954.0,14.0,60.15,4.14
+2019,Jack Zergiotis,UConn,American Athletic,260.0,1782.0,9.0,57.69,4.23
+2019,Riley Neal,Vanderbilt,SEC,258.0,1585.0,9.0,57.75,1.94
+2019,Jarrett Guarantano,Tennessee,SEC,257.0,2158.0,16.0,59.14,3.11
+2019,Tua Tagovailoa,Alabama,SEC,252.0,2840.0,33.0,71.43,1.19
+2019,Adrian Martinez,Nebraska,Big Ten,251.0,1956.0,10.0,59.36,3.59
+2019,Tyler Johnston III,UAB,Conference USA,249.0,2247.0,17.0,59.04,6.02
+2019,Spencer Sanders,Oklahoma State,Big 12,247.0,2065.0,16.0,62.75,4.45
+2019,Jack Plummer,Purdue,Big Ten,242.0,1605.0,11.0,59.92,3.31
+2019,Davis Mills,Stanford,Pac-12,240.0,1943.0,11.0,65.42,2.08
+2019,Tyler Vitt,Texas State,Sun Belt,231.0,1590.0,11.0,63.64,6.06
+2019,Jordan McCloud,South Florida,American Athletic,224.0,1429.0,12.0,55.36,3.57
+2019,Hank Bachmeier,Boise State,Mountain West,219.0,1879.0,9.0,62.56,2.74
+2019,Chase Garbers,California,Pac-12,215.0,1772.0,14.0,60.93,1.4
+2019,Devin Leary,NC State,ACC,210.0,1219.0,8.0,48.1,2.38
+2019,Josh Jackson,Maryland,Big Ten,207.0,1274.0,12.0,47.34,2.9
+2019,Gresch Jensen,Texas State,Sun Belt,206.0,1291.0,5.0,62.62,2.91
+2019,Grant Loy,Bowling Green,Mid-American,203.0,1137.0,6.0,56.65,5.42
+2019,Lowell Narcisse,UTSA,Conference USA,201.0,1226.0,8.0,53.23,2.49
+2019,Tevaka Tuioti,New Mexico,Mountain West,195.0,1460.0,7.0,52.31,3.08
+2019,Fred Payton,Coastal Carolina,Sun Belt,188.0,1421.0,12.0,63.3,3.72
+2019,Kai Locksley,UTEP,Conference USA,181.0,1329.0,6.0,56.91,2.76
+2019,Nick Starkel,Arkansas,SEC,179.0,1152.0,7.0,53.63,5.59
+2019,Clayton Tune,Houston,American Athletic,179.0,1533.0,11.0,59.22,5.03
+2019,Malik Cunningham,Louisville,ACC,179.0,2065.0,22.0,62.57,2.79
+2019,Matt Corral,Ole Miss,SEC,178.0,1362.0,6.0,58.99,1.69
+2019,Stone Smartt,Old Dominion,Conference USA,177.0,1006.0,1.0,57.06,3.39
+2019,Kyle Vantrease,Buffalo,Mid-American,172.0,1193.0,8.0,58.72,1.16
+2019,Andrew Brito,Massachusetts,FBS Independents,170.0,830.0,7.0,54.71,3.53
+2019,Aidan Smith,Northwestern,Big Ten,170.0,770.0,3.0,50.0,5.29
+2019,K.J. Costello,Stanford,Pac-12,166.0,1028.0,6.0,60.84,1.81
+2019,David Moore,Central Michigan,Mid-American,164.0,1143.0,5.0,57.32,2.44
+2019,Aidan O'Connell,Purdue,Big Ten,163.0,1099.0,8.0,62.58,2.45
+2019,Tommy Stevens,Mississippi State,SEC,161.0,1155.0,11.0,60.25,3.11
+2019,Hendon Hooker,Virginia Tech,ACC,161.0,1552.0,13.0,60.87,1.24
+2019,Cephus Johnson,South Alabama,Sun Belt,161.0,900.0,5.0,51.55,4.35
+2019,Michael Penix Jr.,Indiana,Big Ten,160.0,1394.0,10.0,68.75,2.5
+2019,N'Kosi Perry,Miami,ACC,159.0,1045.0,8.0,53.46,1.89
+2019,Randall West,Massachusetts,FBS Independents,155.0,864.0,6.0,60.0,3.87
+2019,Grant Gunnell,Arizona,Pac-12,155.0,1239.0,9.0,65.16,0.65
+2019,Dennis Grosel,Boston College,ACC,155.0,983.0,9.0,48.39,1.94
+2019,Alan Bowman,Texas Tech,Big 12,154.0,1020.0,6.0,65.58,1.95
+2019,Tom Stewart,Rice,Conference USA,153.0,1054.0,8.0,60.13,1.31
+2019,Garrett Shrader,Mississippi State,SEC,153.0,1170.0,8.0,57.52,3.27
+2019,Logan Bonner,Arkansas State,Sun Belt,153.0,1052.0,10.0,59.48,0.65
+2019,Matt McKay,NC State,ACC,150.0,910.0,3.0,57.33,0.67
+2019,John Rhys Plumlee,Ole Miss,SEC,149.0,910.0,4.0,53.02,1.34
+2019,Jaylon Henderson,Boise State,Mountain West,143.0,1080.0,12.0,62.24,1.4
+2019,Wiley Green,Rice,Conference USA,142.0,787.0,4.0,52.82,1.41
+2019,Mac Jones,Alabama,SEC,141.0,1503.0,14.0,68.79,2.13
+2019,Bryce Carpenter,Coastal Carolina,Sun Belt,141.0,927.0,8.0,65.96,1.42
+2019,Anthony Brown,Boston College,ACC,137.0,1250.0,9.0,59.12,1.46
+2019,Ben Hicks,Arkansas,SEC,137.0,738.0,2.0,47.45,1.46
+2019,Darius Wade,Bowling Green,Mid-American,130.0,751.0,3.0,56.92,2.31
+2019,Hayden Wolff,Old Dominion,Conference USA,129.0,737.0,2.0,58.14,2.33
+2019,Sawyer Smith,Kentucky,SEC,126.0,690.0,4.0,45.24,3.97
+2019,Alex Hornibrook,Florida State,ACC,122.0,986.0,7.0,68.85,1.64
+2019,Mitchell Guadagni,Toledo,Mid-American,122.0,1099.0,8.0,64.75,1.64
+2019,Devon Modster,California,Pac-12,122.0,705.0,5.0,50.82,4.1
+2019,Sean Chambers,Wyoming,Mountain West,121.0,915.0,7.0,42.98,2.48
+2019,Jarret Doege,West Virginia,Big 12,120.0,818.0,7.0,65.83,2.5
+2019,Chevan Cordeiro,Hawai'i,Mountain West,120.0,907.0,8.0,57.5,2.5
+2019,Steven Duncan,Western Kentucky,Conference USA,119.0,790.0,5.0,58.82,3.36
+2019,Tyrrell Pigrome,Maryland,Big Ten,118.0,719.0,3.0,58.47,5.08
+2019,Ryan Willis,Virginia Tech,ACC,117.0,906.0,9.0,61.54,4.27
+2019,Elijah Sindelar,Purdue,Big Ten,112.0,978.0,9.0,64.29,2.68
+2019,Donald Hammond III,Air Force,Mountain West,111.0,1316.0,13.0,50.45,5.41
+2019,D'Eriq King,Houston,American Athletic,110.0,663.0,6.0,52.73,1.82
+2019,Hunter Johnson,Northwestern,Big Ten,108.0,432.0,1.0,46.3,3.7
+2019,Dru Brown,Oklahoma State,Big 12,107.0,810.0,7.0,67.29,0.93
+2019,Matt Myers,Buffalo,Mid-American,105.0,602.0,6.0,46.67,3.81
+2019,Eli Peters,Toledo,Mid-American,105.0,828.0,6.0,59.05,2.86
+2019,Collin Hill,Colorado State,Mountain West,101.0,837.0,8.0,67.33,1.98
+2019,Deuce Wallace,Vanderbilt,SEC,101.0,307.0,0.0,42.57,3.96
+2019,Carter Bradley,Toledo,Mid-American,100.0,502.0,1.0,46.0,2.0
+2020,Kyle Trask,Florida,SEC,437.0,4283.0,43.0,68.88,1.83
+2020,Brady White,Memphis,American Athletic,418.0,3376.0,31.0,60.29,2.39
+2020,Dillon Gabriel,UCF,American Athletic,406.0,3517.0,32.0,59.85,0.99
+2020,Mac Jones,Alabama,SEC,402.0,4500.0,41.0,77.36,1.0
+2020,Jarret Doege,West Virginia,Big 12,369.0,2542.0,14.0,63.96,1.08
+2020,Shane Buechele,SMU,American Athletic,367.0,3095.0,23.0,65.94,1.63
+2020,Brock Purdy,Iowa State,Big 12,364.0,2750.0,19.0,66.76,2.47
+2020,Bo Nix,Auburn,SEC,356.0,2414.0,12.0,60.11,1.97
+2020,Carson Strong,Nevada,Mountain West,353.0,2843.0,26.0,69.97,1.13
+2020,Ian Book,Notre Dame,ACC,353.0,2830.0,15.0,64.59,0.85
+2020,Chase Brice,Duke,ACC,351.0,2162.0,10.0,54.7,4.27
+2020,Sam Howell,North Carolina,ACC,348.0,3586.0,30.0,68.1,2.01
+2020,Will Rogers,Mississippi State,SEC,346.0,1976.0,11.0,69.08,2.02
+2020,Phil Jurkovec,Boston College,ACC,336.0,2558.0,17.0,61.01,1.49
+2020,Trevor Lawrence,Clemson,ACC,334.0,3153.0,24.0,69.16,1.5
+2020,Zach Wilson,BYU,FBS Independents,333.0,3651.0,32.0,73.27,0.9
+2020,Kenny Pickett,Pittsburgh,ACC,333.0,2408.0,13.0,61.26,2.7
+2020,D'Eriq King,Miami,ACC,329.0,2686.0,23.0,64.13,1.52
+2020,Matt Corral,Ole Miss,SEC,327.0,3352.0,29.0,70.95,4.28
+2020,Connor Bazelak,Missouri,SEC,324.0,2366.0,7.0,67.28,1.85
+2020,Sam Ehlinger,Texas,Big 12,322.0,2566.0,26.0,60.25,1.55
+2020,Charlie Brewer,Baylor,Big 12,321.0,1958.0,14.0,61.68,2.49
+2020,Spencer Rattler,Oklahoma,Big 12,317.0,3031.0,28.0,67.51,2.21
+2020,Chevan Cordeiro,Hawai'i,Mountain West,312.0,2083.0,14.0,62.5,1.92
+2020,Cornelious Brown,Georgia State,Sun Belt,304.0,2278.0,17.0,58.55,3.29
+2020,Malik Cunningham,Louisville,ACC,303.0,2617.0,20.0,64.36,3.96
+2020,Gunnar Watson,Troy,Sun Belt,301.0,2141.0,16.0,70.1,2.33
+2020,Tyrrell Pigrome,Western Kentucky,Conference USA,297.0,1615.0,9.0,57.58,0.67
+2020,Kellen Mond,Texas A&M,SEC,296.0,2208.0,19.0,63.18,1.01
+2020,Levi Lewis,Louisiana,Sun Belt,295.0,2270.0,19.0,59.66,2.37
+2020,Zac Thomas,App State,Sun Belt,291.0,2189.0,20.0,63.92,3.78
+2020,Asher O'Hara,Middle Tennessee,Conference USA,288.0,1960.0,12.0,66.67,2.78
+2020,Clayton Tune,Houston,American Athletic,285.0,2048.0,15.0,59.65,3.51
+2020,Brady McBride,Texas State,Sun Belt,282.0,1928.0,17.0,60.99,2.48
+2020,Ken Seals,Vanderbilt,SEC,282.0,1913.0,12.0,65.25,2.84
+2020,Desmond Ridder,Cincinnati,American Athletic,281.0,2296.0,19.0,66.19,2.14
+2020,Peyton Ramsey,Northwestern,Big Ten,281.0,1742.0,12.0,60.85,2.85
+2020,Sam Hartman,Wake Forest,ACC,273.0,2224.0,13.0,58.24,1.83
+2020,Grant Wells,Marshall,Conference USA,270.0,2091.0,18.0,61.11,3.33
+2020,Holton Ahlers,East Carolina,American Athletic,269.0,1927.0,18.0,61.34,3.35
+2020,Brennan Armstrong,Virginia,ACC,268.0,2116.0,18.0,58.58,4.1
+2020,Bailey Hockman,NC State,ACC,266.0,2088.0,13.0,64.29,4.14
+2020,Malik Willis,Liberty,FBS Independents,264.0,2252.0,20.0,64.02,2.27
+2020,Zach Smith,Tulsa,American Athletic,263.0,1946.0,13.0,55.89,3.8
+2020,Logan Bonner,Arkansas State,Sun Belt,262.0,1863.0,18.0,59.54,2.29
+2020,Kedon Slovis,USC,Pac-12,262.0,1921.0,17.0,67.56,2.67
+2020,Jeff Sims,Georgia Tech,ACC,257.0,1881.0,13.0,54.86,5.06
+2020,Nick Starkel,San José State,Mountain West,254.0,2174.0,17.0,64.17,2.76
+2020,Michael Pratt,Tulane,American Athletic,253.0,1806.0,20.0,54.94,3.16
+2020,Drew Plitt,Ball State,Mid-American,250.0,2154.0,17.0,65.6,2.4
+2020,Sean Clifford,Penn State,Big Ten,250.0,1877.0,16.0,60.4,3.6
+2020,Frank Harris,UTSA,Conference USA,250.0,1630.0,12.0,63.6,2.4
+2020,Grayson McCall,Coastal Carolina,Sun Belt,249.0,2488.0,26.0,69.08,1.2
+2020,Colby Suits,UL Monroe,Sun Belt,248.0,1537.0,8.0,60.89,2.82
+2020,Desmond Trotter,South Alabama,Sun Belt,247.0,1917.0,11.0,64.78,1.62
+2020,Spencer Sanders,Oklahoma State,Big 12,246.0,2007.0,14.0,63.01,3.25
+2020,Spencer Petras,Iowa,Big Ten,245.0,1569.0,9.0,57.14,2.04
+2020,Max Duggan,TCU,Big 12,239.0,1764.0,9.0,60.67,1.67
+2020,Feleipe Franks,Arkansas,SEC,237.0,2091.0,17.0,68.35,1.69
+2020,Alan Bowman,Texas Tech,Big 12,229.0,1584.0,10.0,64.63,3.06
+2020,Jake Haener,Fresno State,Mountain West,228.0,1964.0,14.0,64.47,2.19
+2020,Justin Fields,Ohio State,Big Ten,225.0,2100.0,22.0,70.22,2.67
+2020,Luke Anthony,Louisiana Tech,Conference USA,221.0,1479.0,16.0,62.44,2.26
+2020,Michael Penix Jr.,Indiana,Big Ten,219.0,1649.0,14.0,56.16,1.83
+2020,Noah Vedral,Rutgers,Big Ten,217.0,1251.0,9.0,61.29,3.23
+2020,Ross Bowers,Northern Illinois,Mid-American,212.0,1365.0,10.0,58.02,0.94
+2020,Collin Hill,South Carolina,SEC,211.0,1393.0,6.0,58.77,2.84
+2020,K.J. Costello,Mississippi State,SEC,209.0,1283.0,6.0,64.11,5.26
+2020,Gavin Hardison,UTEP,Conference USA,199.0,1419.0,5.0,54.27,2.51
+2020,Preston Hutchinson,Eastern Michigan,Mid-American,198.0,1657.0,12.0,63.64,3.03
+2020,Terry Wilson,Kentucky,SEC,197.0,1191.0,7.0,62.44,2.03
+2020,Layne Hatcher,Arkansas State,Sun Belt,195.0,2058.0,19.0,60.0,1.03
+2020,Jordan McCloud,South Florida,American Athletic,194.0,1341.0,9.0,61.86,1.03
+2020,Davis Mills,Stanford,Pac-12,193.0,1510.0,7.0,65.8,1.55
+2020,Graham Mertz,Wisconsin,Big Ten,193.0,1238.0,9.0,61.14,2.59
+2020,Rex Culpepper,Syracuse,ACC,190.0,1028.0,9.0,49.47,4.21
+2020,Austin Aune,North Texas,Conference USA,185.0,1650.0,13.0,54.59,2.16
+2020,Tanner Morgan,Minnesota,Big Ten,183.0,1374.0,7.0,57.92,2.73
+2020,Chris Reynolds,Charlotte,Conference USA,175.0,1305.0,8.0,54.86,1.14
+2020,Will Howard,Kansas State,Big 12,168.0,1178.0,8.0,53.57,5.95
+2020,Nick Tronti,Florida Atlantic,Conference USA,167.0,905.0,6.0,53.29,1.8
+2020,Henry Colombi,Texas Tech,Big 12,166.0,1065.0,8.0,65.66,2.41
+2020,Tyler Shough,Oregon,Pac-12,166.0,1540.0,13.0,63.25,3.61
+2020,Jarrett Guarantano,Tennessee,SEC,166.0,1112.0,6.0,62.05,2.41
+2020,Sam Noyer,Colorado,Pac-12,160.0,1101.0,6.0,55.0,4.38
+2020,Rocky Lombardi,Michigan State,Big Ten,158.0,1090.0,8.0,53.16,5.7
+2020,Stetson Bennett,Georgia,SEC,155.0,1176.0,8.0,55.48,3.87
+2020,Hank Bachmeier,Boise State,Mountain West,155.0,1150.0,6.0,61.94,1.29
+2020,Kyle Vantrease,Buffalo,Mid-American,153.0,1323.0,7.0,62.09,1.96
+2020,Jacob Free,Troy,Sun Belt,152.0,1051.0,6.0,57.89,3.29
+2020,Jalon Daniels,Kansas,Big 12,152.0,718.0,1.0,50.0,2.63
+2020,Kaleb Eleby,Western Michigan,Mid-American,151.0,1700.0,18.0,64.24,1.32
+2020,Adrian Martinez,Nebraska,Big Ten,151.0,1055.0,4.0,71.52,1.99
+2020,Max Johnson,LSU,SEC,150.0,1069.0,8.0,58.67,0.67
+2020,Hendon Hooker,Virginia Tech,ACC,149.0,1344.0,9.0,65.1,3.36
+2020,Max Gilliam,UNLV,Mountain West,148.0,786.0,5.0,60.14,2.7
+2020,Jack Abraham,Southern Miss,Conference USA,147.0,1207.0,7.0,64.63,2.72
+2020,Bryson Lucero,UAB,Conference USA,146.0,969.0,7.0,54.11,5.48
+2020,Jason Bean,North Texas,Conference USA,145.0,1131.0,14.0,54.48,3.45
+2020,Joe Milton,Michigan,Big Ten,141.0,1077.0,4.0,56.74,2.84
+2020,TJ Finley,LSU,SEC,140.0,940.0,5.0,57.14,3.57
+2020,Dorian Thompson-Robinson,UCLA,Pac-12,138.0,1120.0,12.0,65.22,2.9
+2020,Chase Garbers,California,Pac-12,136.0,771.0,6.0,62.5,2.21
+2020,Aidan O'Connell,Purdue,Big Ten,136.0,916.0,7.0,64.71,1.47
+2020,Anthony Russo,Temple,American Athletic,135.0,863.0,9.0,68.15,4.44
+2020,Zach Gibson,Akron,Mid-American,132.0,784.0,4.0,57.58,3.79
+2020,Jordan Travis,Florida State,ACC,131.0,1056.0,6.0,54.96,4.58
+2020,Eli Peters,Toledo,Mid-American,129.0,1106.0,9.0,68.22,1.55
+2020,Tristan Gebbia,Oregon State,Pac-12,129.0,824.0,3.0,62.02,2.33
+2020,Jeremy Hunt,UL Monroe,Sun Belt,129.0,742.0,6.0,54.26,3.1
+2020,Jake Bentley,Utah,Pac-12,124.0,882.0,6.0,62.1,4.84
+2020,Myles Brennan,LSU,SEC,124.0,1053.0,11.0,59.68,2.42
+2020,Jack Plummer,Purdue,Big Ten,124.0,938.0,8.0,70.97,1.61
+2020,Matt McDonald,Bowling Green,Mid-American,123.0,712.0,1.0,43.9,4.88
+2020,Taulia Tagovailoa,Maryland,Big Ten,122.0,1011.0,7.0,61.48,5.74
+2020,Aaron Allen,Louisiana Tech,Conference USA,121.0,602.0,4.0,60.33,6.61
+2020,Tyler Vitt,Texas State,Sun Belt,120.0,933.0,9.0,61.67,5.0
+2020,Miles Kendrick,Kansas,Big 12,120.0,647.0,6.0,60.83,4.17
+2020,Levi Williams,Wyoming,Mountain West,119.0,877.0,1.0,49.58,2.52
+2020,JT Daniels,Georgia,SEC,119.0,1231.0,10.0,67.23,1.68
+2020,D.J. Uiagalelei,Clemson,ACC,117.0,914.0,5.0,66.67,0.0
+2020,Dustin Crum,Kent State,Mid-American,113.0,1181.0,12.0,73.45,1.77
+2020,Dylan Morris,Washington,Pac-12,110.0,897.0,4.0,60.91,2.73
+2020,Devin Leary,NC State,ACC,109.0,879.0,8.0,59.63,1.83
+2020,Carson Baker,San Diego State,Mountain West,105.0,617.0,3.0,56.19,2.86
+2020,Lindell Stone,Virginia,ACC,101.0,449.0,4.0,59.41,2.97
+2021,Bailey Zappe,Western Kentucky,Conference USA,686.0,5967.0,62.0,69.24,1.6
+2021,Will Rogers,Mississippi State,SEC,683.0,4739.0,36.0,73.94,1.32
+2021,Bryce Young,Alabama,SEC,547.0,4872.0,47.0,66.91,1.28
+2021,Carson Strong,Nevada,Mountain West,524.0,4186.0,36.0,70.04,1.53
+2021,Sam Hartman,Wake Forest,ACC,508.0,4228.0,39.0,58.86,2.76
+2021,Brennan Armstrong,Virginia,ACC,501.0,4444.0,31.0,65.27,2.0
+2021,Kenny Pickett,Pittsburgh,ACC,497.0,4319.0,42.0,67.2,1.41
+2021,Jake Haener,Fresno State,Mountain West,490.0,4096.0,33.0,67.14,1.84
+2021,Taulia Tagovailoa,Maryland,Big Ten,474.0,3860.0,26.0,69.2,2.32
+2021,Tanner Mordecai,SMU,American Athletic,454.0,3628.0,39.0,67.84,2.64
+2021,Grant Wells,Marshall,Conference USA,445.0,3532.0,16.0,66.29,2.92
+2021,C.J. Stroud,Ohio State,Big Ten,441.0,4435.0,44.0,71.88,1.36
+2021,Aidan O'Connell,Purdue,Big Ten,440.0,3712.0,28.0,71.59,2.5
+2021,Jonah Johnson,New Mexico State,FBS Independents,438.0,2705.0,10.0,58.68,1.83
+2021,Devin Leary,NC State,ACC,431.0,3433.0,35.0,65.66,1.16
+2021,Logan Bonner,Utah State,Mountain West,430.0,3628.0,36.0,61.16,2.79
+2021,Sean Clifford,Penn State,Big Ten,428.0,3107.0,21.0,60.98,1.87
+2021,Clayton Tune,Houston,American Athletic,421.0,3546.0,30.0,68.17,2.38
+2021,Jarret Doege,West Virginia,Big 12,417.0,3048.0,19.0,65.23,2.88
+2021,Holton Ahlers,East Carolina,American Athletic,414.0,3126.0,18.0,61.84,2.42
+2021,Drew Plitt,Ball State,Mid-American,411.0,2541.0,18.0,60.34,1.46
+2021,Davis Brin,Tulsa,American Athletic,410.0,3254.0,18.0,59.27,3.9
+2021,Ben Bryant,Eastern Michigan,Mid-American,408.0,3121.0,14.0,68.38,1.72
+2021,Brock Purdy,Iowa State,Big 12,407.0,3188.0,19.0,71.74,1.97
+2021,Hank Bachmeier,Boise State,Mountain West,401.0,3079.0,20.0,62.84,2.0
+2021,Frank Harris,UTSA,Conference USA,398.0,3177.0,27.0,66.08,1.51
+2021,Matt McDonald,Bowling Green,Mid-American,393.0,2555.0,12.0,60.05,1.78
+2021,Seth Henigan,Memphis,American Athletic,393.0,3322.0,25.0,59.8,2.04
+2021,Levi Lewis,Louisiana,Sun Belt,391.0,2917.0,20.0,60.36,1.02
+2021,Spencer Sanders,Oklahoma State,Big 12,391.0,2839.0,20.0,62.15,3.07
+2021,Chase Brice,App State,Sun Belt,390.0,3337.0,27.0,62.05,2.82
+2021,Anthony Brown,Oregon,Pac-12,390.0,2989.0,18.0,64.1,1.79
+2021,Payton Thorne,Michigan State,Big Ten,389.0,3240.0,27.0,60.41,2.57
+2021,Desmond Ridder,Cincinnati,American Athletic,387.0,3334.0,30.0,64.86,2.07
+2021,Matt Corral,Ole Miss,SEC,386.0,3349.0,20.0,67.88,1.3
+2021,Jack Coan,Notre Dame,FBS Independents,385.0,3150.0,25.0,65.71,1.82
+2021,Dustin Crum,Kent State,Mid-American,382.0,3238.0,20.0,64.14,1.57
+2021,Todd Centeio,Colorado State,Mountain West,380.0,2958.0,15.0,60.26,2.63
+2021,Connor Bazelak,Missouri,SEC,377.0,2548.0,16.0,65.25,2.92
+2021,D.J. Uiagalelei,Clemson,ACC,374.0,2246.0,9.0,55.61,2.67
+2021,Max Johnson,LSU,SEC,373.0,2815.0,27.0,60.32,1.61
+2021,Dylan Morris,Washington,Pac-12,363.0,2458.0,14.0,60.61,3.31
+2021,Kaleb Eleby,Western Michigan,Mid-American,362.0,3277.0,23.0,63.54,1.66
+2021,Jayden de Laura,Washington State,Pac-12,359.0,2798.0,23.0,63.23,2.51
+2021,Gavin Hardison,UTEP,Conference USA,357.0,3218.0,18.0,55.46,3.64
+2021,Will Levis,Kentucky,SEC,353.0,2826.0,24.0,66.01,3.68
+2021,Chevan Cordeiro,Hawai'i,Mountain West,353.0,2793.0,17.0,55.24,3.12
+2021,Chase Garbers,California,Pac-12,348.0,2531.0,16.0,64.08,2.3
+2021,Sam Howell,North Carolina,ACC,347.0,3056.0,24.0,62.54,2.59
+2021,Emory Jones,Florida,SEC,346.0,2734.0,19.0,64.74,3.76
+2021,N'Kosi Perry,Florida Atlantic,Conference USA,345.0,2771.0,20.0,60.87,2.03
+2021,Rocky Lombardi,Northern Illinois,Mid-American,343.0,2597.0,15.0,58.31,2.33
+2021,Max Bortenschlager,Florida International,Conference USA,342.0,2935.0,19.0,52.05,3.51
+2021,Layne Hatcher,Arkansas State,Sun Belt,341.0,2423.0,19.0,58.94,3.81
+2021,Malik Willis,Liberty,FBS Independents,339.0,2857.0,27.0,61.06,3.54
+2021,Chris Reynolds,Charlotte,Conference USA,338.0,2680.0,26.0,63.91,2.66
+2021,Malik Cunningham,Louisville,ACC,337.0,2941.0,19.0,62.02,1.78
+2021,Michael Pratt,Tulane,American Athletic,328.0,2381.0,21.0,57.62,2.44
+2021,Zach Calzada,Texas A&M,SEC,328.0,2185.0,17.0,56.1,2.74
+2021,Cade McNamara,Michigan,Big Ten,327.0,2576.0,15.0,64.22,1.83
+2021,Gunnar Holmberg,Duke,ACC,324.0,2358.0,7.0,66.98,2.47
+2021,Tyler Van Dyke,Miami,ACC,324.0,2931.0,25.0,62.35,1.85
+2021,Bo Nix,Auburn,SEC,323.0,2294.0,11.0,60.99,0.93
+2021,Cameron Rising,Utah,Pac-12,320.0,2493.0,20.0,63.75,1.56
+2021,Chance Nolan,Oregon State,Pac-12,318.0,2677.0,19.0,64.15,3.14
+2021,Daniel Richardson,Central Michigan,Mid-American,316.0,2633.0,24.0,60.44,1.9
+2021,Tanner McKee,Stanford,Pac-12,315.0,2327.0,15.0,65.4,2.22
+2021,Adrian Martinez,Nebraska,Big Ten,306.0,2863.0,14.0,61.76,3.27
+2021,Noah Vedral,Rutgers,Big Ten,303.0,1813.0,7.0,59.41,2.31
+2021,Jake Bentley,South Alabama,Sun Belt,303.0,2476.0,17.0,69.97,2.64
+2021,Hendon Hooker,Tennessee,SEC,302.0,2945.0,31.0,68.21,0.99
+2021,Jayden Daniels,Arizona State,Pac-12,301.0,2380.0,10.0,65.45,3.32
+2021,Brett Gabbert,Miami (OH),Mid-American,299.0,2648.0,26.0,59.53,2.01
+2021,Kedon Slovis,USC,Pac-12,297.0,2153.0,11.0,64.98,2.69
+2021,Jaren Hall,BYU,FBS Independents,296.0,2583.0,20.0,63.85,1.69
+2021,Austin Aune,North Texas,Conference USA,295.0,1991.0,9.0,51.19,3.05
+2021,KJ Jefferson,Arkansas,SEC,294.0,2676.0,21.0,67.35,1.36
+2021,Spencer Petras,Iowa,Big Ten,288.0,1880.0,10.0,57.29,3.12
+2021,Stetson Bennett,Georgia,SEC,287.0,2862.0,29.0,64.46,2.44
+2021,Graham Mertz,Wisconsin,Big Ten,284.0,1958.0,10.0,59.51,3.87
+2021,Dorian Thompson-Robinson,UCLA,Pac-12,283.0,2409.0,21.0,62.19,2.12
+2021,Gerry Bohannon,Baylor,Big 12,275.0,2200.0,18.0,62.91,2.55
+2021,Mikey Keene,UCF,American Athletic,272.0,1730.0,17.0,63.6,2.21
+2021,Will Plummer,Arizona,Pac-12,267.0,1610.0,6.0,58.05,3.37
+2021,Kyle Vantrease,Buffalo,Mid-American,262.0,1861.0,8.0,61.45,2.29
+2021,Timmy McClain,South Florida,American Athletic,262.0,1888.0,5.0,55.34,2.67
+2021,Kurtis Rourke,Ohio,Mid-American,261.0,1817.0,11.0,65.52,2.68
+2021,Casey Thompson,Texas,Big 12,261.0,2113.0,24.0,63.22,3.45
+2021,Brendon Lewis,Colorado,Pac-12,257.0,1540.0,10.0,57.98,1.17
+2021,Braxton Burmeister,Virginia Tech,ACC,255.0,1960.0,14.0,55.69,1.57
+2021,Hayden Wolff,Old Dominion,Conference USA,253.0,1933.0,10.0,62.85,2.77
+2021,Dequan Finn,Toledo,Mid-American,250.0,2067.0,18.0,57.6,0.8
+2021,Tanner Morgan,Minnesota,Big Ten,249.0,2044.0,10.0,59.84,3.61
+2021,Nick Starkel,San José State,Mountain West,248.0,1645.0,9.0,51.61,2.82
+2021,Brady McBride,Texas State,Sun Belt,244.0,1507.0,12.0,59.84,4.1
+2021,Austin Kendall,Louisiana Tech,Conference USA,243.0,1884.0,13.0,60.91,3.7
+2021,Grayson McCall,Coastal Carolina,Sun Belt,241.0,2873.0,27.0,73.03,1.24
+2021,Dylan Hopkins,UAB,Conference USA,235.0,2274.0,18.0,65.96,2.98
+2021,Garrett Shrader,Syracuse,ACC,234.0,1445.0,9.0,52.56,1.71
+2021,Skylar John Thompson,Kansas State,Big 12,233.0,2113.0,12.0,69.53,1.72
+2021,Steven Krajewski,UConn,FBS Independents,231.0,1217.0,7.0,52.81,4.33
+2021,Darren Grainger,Georgia State,Sun Belt,228.0,1715.0,19.0,59.65,1.75
+2021,Gunnar Watson,Troy,Sun Belt,228.0,1613.0,8.0,61.4,1.75
+2021,Max Duggan,TCU,Big 12,227.0,2048.0,16.0,63.88,2.64
+2021,Cameron Friel,UNLV,Mountain West,226.0,1608.0,6.0,62.39,4.87
+2021,Ken Seals,Vanderbilt,SEC,224.0,1181.0,5.0,56.7,3.57
+2021,Lucas Johnson,San Diego State,Mountain West,223.0,1424.0,12.0,61.88,1.79
+2021,Brady Olson,Massachusetts,FBS Independents,215.0,1145.0,8.0,48.37,3.26
+2021,Caleb Williams,Oklahoma,Big 12,211.0,1912.0,21.0,64.45,1.9
+2021,Jake Constantine,Rice,Conference USA,206.0,1622.0,8.0,61.17,3.4
+2021,Jordan Travis,Florida State,ACC,194.0,1539.0,15.0,62.89,3.09
+2021,Dennis Grosel,Boston College,ACC,192.0,1216.0,6.0,57.81,3.65
+2021,Jaxson Dart,USC,Pac-12,189.0,1353.0,9.0,61.9,2.65
+2021,Taylor Powell,Troy,Sun Belt,189.0,1251.0,7.0,66.14,3.17
+2021,Jeff Sims,Georgia Tech,ACC,188.0,1468.0,12.0,60.11,3.72
+2021,Spencer Rattler,Oklahoma,Big 12,187.0,1483.0,11.0,74.87,2.67
+2021,James Blackman,Arkansas State,Sun Belt,184.0,1334.0,8.0,59.24,2.17
+2021,Jason Bean,Kansas,Big 12,181.0,1252.0,6.0,56.35,3.31
+2021,Chandler Rogers,UL Monroe,Sun Belt,179.0,1311.0,9.0,62.57,1.68
+2021,Sean Chambers,Wyoming,Mountain West,177.0,1125.0,6.0,50.85,3.95
+2021,Chase Cunningham,Middle Tennessee,Conference USA,176.0,1318.0,16.0,62.5,1.7
+2021,Ryan Hilinski,Northwestern,Big Ten,176.0,978.0,3.0,53.98,2.27
+2021,Mike Wright,Vanderbilt,SEC,175.0,1042.0,8.0,53.14,3.43
+2021,Terry Wilson,New Mexico,Mountain West,174.0,1058.0,7.0,58.05,2.3
+2021,Nick Vattiato,Middle Tennessee,Conference USA,171.0,1047.0,7.0,67.25,3.51
+2021,Brandon Peters,Illinois,Big Ten,169.0,1170.0,7.0,53.85,2.37
+2021,D.J. Mack Jr.,Old Dominion,Conference USA,167.0,859.0,5.0,51.5,4.19
+2021,Michael Penix Jr.,Indiana,Big Ten,162.0,939.0,4.0,53.7,4.32
+2021,Zach Gibson,Akron,Mid-American,157.0,1262.0,10.0,69.43,0.0
+2021,Jordan Yates,Georgia Tech,ACC,153.0,903.0,6.0,59.48,1.96
+2021,Artur Sitkowski,Illinois,Big Ten,148.0,704.0,6.0,50.0,1.35
+2021,Henry Colombi,Texas Tech,Big 12,148.0,1291.0,5.0,64.19,3.38
+2021,Justin Tomlin,Georgia Southern,Sun Belt,143.0,977.0,2.0,51.75,6.29
+2021,Tyler Vitt,Texas State,Sun Belt,142.0,801.0,3.0,53.52,1.41
+2021,McKenzie Milton,Florida State,ACC,139.0,775.0,3.0,58.27,4.32
+2021,Donovan Smith,Texas Tech,Big 12,139.0,1181.0,7.0,61.15,1.44
+2021,Rhett Rodriguez,UL Monroe,Sun Belt,137.0,799.0,4.0,51.09,2.19
+2021,Jake Lange,Southern Miss,Conference USA,137.0,843.0,5.0,57.66,4.38
+2021,Carter Bradley,Toledo,Mid-American,130.0,972.0,4.0,59.23,0.77
+2021,TJ Finley,Auburn,SEC,128.0,827.0,6.0,54.69,0.78
+2021,Jack Plummer,Purdue,Big Ten,127.0,864.0,7.0,68.5,0.0
+2021,AJ Mayer,Miami (OH),Mid-American,125.0,946.0,6.0,54.4,1.6
+2021,Jordon Brookshire,San Diego State,Mountain West,122.0,830.0,3.0,50.82,0.82
+2021,D'Eriq King,Miami,ACC,122.0,767.0,3.0,66.39,3.28
+2021,DJ Irons,Akron,Mid-American,120.0,892.0,8.0,65.0,3.33
+2021,Levi Williams,Wyoming,Mountain West,120.0,990.0,9.0,60.0,4.17
+2021,Jacob Sirmon,Central Michigan,Mid-American,119.0,734.0,6.0,61.34,3.36
+2021,Jalon Daniels,Kansas,Big 12,117.0,860.0,7.0,69.23,2.56
+2021,Alex Padilla,Iowa,Big Ten,112.0,636.0,2.0,49.11,1.79
+2021,Andrew Marty,Northwestern,Big Ten,110.0,707.0,6.0,60.0,5.45
+2021,Jason Brown,South Carolina,SEC,108.0,721.0,8.0,55.56,5.56
+2021,Brayden Schager,Hawai'i,Mountain West,107.0,615.0,2.0,60.75,4.67
+2021,Desmond Trotter,South Alabama,Sun Belt,104.0,596.0,5.0,58.65,2.88
+2021,Haaziq Daniels,Air Force,Mountain West,104.0,1184.0,7.0,50.0,2.88
+2021,Matt Myers,Buffalo,Mid-American,103.0,703.0,4.0,54.37,4.85
+2021,Dillon Gabriel,UCF,American Athletic,102.0,814.0,9.0,68.63,2.94
+2022,Will Rogers,Mississippi State,SEC,610.0,3963.0,35.0,67.87,1.31
+2022,Kyle Vantrease,Georgia Southern,Sun Belt,603.0,4246.0,27.0,61.36,2.65
+2022,Austin Reed,Western Kentucky,Conference USA,602.0,4747.0,40.0,64.78,1.83
+2022,Michael Penix Jr.,Washington,Pac-12,554.0,4641.0,31.0,65.34,1.44
+2022,Drake Maye,North Carolina,ACC,516.0,4321.0,38.0,66.28,1.36
+2022,Caleb Williams,USC,Pac-12,499.0,4535.0,42.0,66.53,1.0
+2022,Aidan O'Connell,Purdue,Big Ten,497.0,3481.0,22.0,64.19,2.62
+2022,Clayton Tune,Houston,American Athletic,497.0,4074.0,40.0,67.2,2.01
+2022,Cameron Ward,Washington State,Pac-12,496.0,3218.0,23.0,64.31,1.81
+2022,John Paddock,Ball State,Mid-American,480.0,2715.0,18.0,59.58,2.92
+2022,Frank Harris,UTSA,Conference USA,471.0,4059.0,32.0,69.64,1.91
+2022,Holton Ahlers,East Carolina,American Athletic,469.0,3708.0,28.0,67.16,1.07
+2022,Chase Cunningham,Middle Tennessee,Conference USA,463.0,3156.0,21.0,66.74,2.16
+2022,Hunter Dekkers,Iowa State,Big 12,457.0,3044.0,19.0,66.08,3.06
+2022,Stetson Bennett,Georgia,SEC,455.0,4127.0,27.0,68.13,1.54
+2022,Jack Plummer,California,Pac-12,451.0,3096.0,21.0,62.53,2.0
+2022,Seth Henigan,Memphis,American Athletic,446.0,3571.0,22.0,64.13,1.79
+2022,Tanner Mordecai,SMU,American Athletic,443.0,3524.0,33.0,65.01,2.26
+2022,E.J. Warner,Temple,American Athletic,443.0,3028.0,18.0,60.5,2.71
+2022,Layne Hatcher,Texas State,Sun Belt,440.0,2654.0,19.0,62.05,2.27
+2022,Jayden de Laura,Arizona,Pac-12,435.0,3685.0,25.0,62.53,2.99
+2022,Sam Hartman,Wake Forest,ACC,429.0,3701.0,38.0,62.94,2.8
+2022,Chevan Cordeiro,San José State,Mountain West,426.0,3242.0,23.0,60.8,1.41
+2022,Tanner McKee,Stanford,Pac-12,426.0,2947.0,13.0,61.97,1.88
+2022,Carter Bradley,South Alabama,Sun Belt,426.0,3352.0,28.0,64.79,2.82
+2022,Connor Bazelak,Indiana,Big Ten,425.0,2312.0,13.0,55.06,2.35
+2022,Max Duggan,TCU,Big 12,419.0,3698.0,32.0,63.72,1.91
+2022,Cole Snyder,Buffalo,Mid-American,417.0,2766.0,15.0,59.47,1.68
+2022,Austin Aune,North Texas,Conference USA,409.0,3547.0,33.0,56.72,3.67
+2022,Hayden Wolff,Old Dominion,Sun Belt,409.0,2919.0,18.0,57.21,1.47
+2022,Bo Nix,Oregon,Pac-12,408.0,3594.0,29.0,72.06,1.72
+2022,Brayden Schager,Hawai'i,Mountain West,400.0,2348.0,13.0,55.25,2.5
+2022,Spencer Rattler,South Carolina,SEC,394.0,3011.0,18.0,66.5,3.05
+2022,Riley Leonard,Duke,ACC,391.0,2967.0,20.0,63.94,1.53
+2022,Taulia Tagovailoa,Maryland,Big Ten,391.0,3008.0,18.0,67.01,2.05
+2022,C.J. Stroud,Ohio State,Big Ten,389.0,3688.0,41.0,66.32,1.54
+2022,Jayden Daniels,LSU,SEC,388.0,2913.0,17.0,68.56,0.77
+2022,Payton Thorne,Michigan State,Big Ten,387.0,2679.0,19.0,62.53,2.84
+2022,Cameron Rising,Utah,Pac-12,385.0,3034.0,26.0,64.68,2.08
+2022,DJ Irons,Akron,Mid-American,381.0,2587.0,10.0,66.93,1.84
+2022,Dorian Thompson-Robinson,UCLA,Pac-12,381.0,3153.0,27.0,69.55,2.62
+2022,Matt McDonald,Bowling Green,Mid-American,380.0,2669.0,22.0,61.05,2.37
+2022,Bryce Young,Alabama,SEC,380.0,3328.0,32.0,64.47,1.32
+2022,Brady Cook,Missouri,SEC,379.0,2727.0,13.0,64.38,1.85
+2022,Jaren Hall,BYU,FBS Independents,376.0,3171.0,31.0,65.96,1.6
+2022,N'Kosi Perry,Florida Atlantic,Conference USA,370.0,2701.0,25.0,58.11,1.35
+2022,D.J. Uiagalelei,Clemson,ACC,368.0,2515.0,22.0,61.96,1.9
+2022,Blake Shapen,Baylor,Big 12,368.0,2790.0,18.0,63.32,2.72
+2022,Spencer Sanders,Oklahoma State,Big 12,368.0,2642.0,17.0,57.61,2.45
+2022,Dillon Gabriel,Oklahoma,Big 12,367.0,3168.0,25.0,62.67,1.63
+2022,Tommy DeVito,Illinois,Big Ten,367.0,2619.0,15.0,69.48,1.09
+2022,Jaxson Dart,Ole Miss,SEC,361.0,2975.0,20.0,62.6,2.77
+2022,Grayson James,Florida International,Conference USA,357.0,1962.0,11.0,58.54,3.08
+2022,Kurtis Rourke,Ohio,Mid-American,353.0,3256.0,25.0,69.12,1.13
+2022,Jordan Travis,Florida State,ACC,353.0,3214.0,24.0,64.02,1.42
+2022,Sean Clifford,Penn State,Big Ten,351.0,2822.0,24.0,64.39,1.99
+2022,Jake Haener,Fresno State,Mountain West,349.0,2888.0,20.0,71.92,0.86
+2022,Ben Bryant,Cincinnati,American Athletic,349.0,2732.0,21.0,61.32,2.01
+2022,Chase Brice,App State,Sun Belt,348.0,2915.0,27.0,62.93,1.72
+2022,James Blackman,Arkansas State,Sun Belt,347.0,2473.0,14.0,64.27,0.86
+2022,John Rhys Plumlee,UCF,American Athletic,346.0,2586.0,14.0,63.01,2.31
+2022,Michael Pratt,Tulane,American Athletic,338.0,3010.0,27.0,63.61,1.48
+2022,Brennan Armstrong,Virginia,ACC,338.0,2210.0,7.0,54.73,3.55
+2022,Gunnar Watson,Troy,Sun Belt,335.0,2814.0,14.0,61.49,3.58
+2022,Grant Wells,Virginia Tech,ACC,332.0,2167.0,9.0,59.04,2.71
+2022,Hendon Hooker,Tennessee,SEC,329.0,3135.0,27.0,69.6,0.61
+2022,JT Daniels,West Virginia,Big 12,328.0,2097.0,13.0,61.28,2.74
+2022,Anthony Richardson,Florida,SEC,327.0,2549.0,17.0,53.82,2.75
+2022,J.J. McCarthy,Michigan,Big Ten,322.0,2719.0,22.0,64.6,1.55
+2022,Daniel Richardson,Central Michigan,Mid-American,320.0,1988.0,15.0,55.94,1.56
+2022,Garrett Shrader,Syracuse,ACC,317.0,2636.0,17.0,64.67,2.21
+2022,Dequan Finn,Toledo,Mid-American,316.0,2265.0,23.0,59.81,3.8
+2022,Chris Reynolds,Charlotte,Conference USA,316.0,2542.0,22.0,63.61,3.48
+2022,Gavin Hardison,UTEP,Conference USA,316.0,2076.0,11.0,52.53,2.53
+2022,Kedon Slovis,Pittsburgh,ACC,315.0,2391.0,10.0,58.41,2.86
+2022,KJ Jefferson,Arkansas,SEC,300.0,2648.0,24.0,68.0,1.67
+2022,Grayson McCall,Coastal Carolina,Sun Belt,297.0,2700.0,24.0,69.7,0.67
+2022,Darren Grainger,Georgia State,Sun Belt,296.0,2431.0,18.0,58.45,2.36
+2022,Quinn Ewers,Texas,Big 12,295.0,2128.0,15.0,57.97,2.03
+2022,Graham Mertz,Wisconsin,Big Ten,286.0,2136.0,19.0,57.34,3.5
+2022,Todd Centeio,James Madison,Sun Belt,283.0,2692.0,25.0,63.6,1.77
+2022,Will Levis,Kentucky,SEC,283.0,2406.0,19.0,65.37,3.53
+2022,Spencer Petras,Iowa,Big Ten,281.0,1725.0,5.0,55.87,1.78
+2022,Andrew Peasley,Wyoming,Mountain West,275.0,1574.0,10.0,52.36,3.27
+2022,Casey Thompson,Nebraska,Big Ten,274.0,2407.0,17.0,63.14,3.65
+2022,Taylen Green,Boise State,Mountain West,272.0,2023.0,14.0,61.03,2.21
+2022,Taylor Powell,Eastern Michigan,Mid-American,270.0,2114.0,16.0,64.81,2.96
+2022,Collin Schlee,Kent State,Mid-American,266.0,2109.0,13.0,59.02,1.88
+2022,Tj McMahon,Rice,Conference USA,266.0,2102.0,18.0,60.15,5.26
+2022,Zion Turner,UConn,FBS Independents,258.0,1408.0,9.0,57.75,3.88
+2022,Ryan Hilinski,Northwestern,Big Ten,256.0,1619.0,6.0,55.47,2.73
+2022,Tyler Van Dyke,Miami,ACC,254.0,1846.0,10.0,63.39,1.97
+2022,Drew Pyne,Notre Dame,FBS Independents,254.0,2021.0,22.0,64.57,2.36
+2022,Doug Brumfield,UNLV,Mountain West,254.0,1898.0,10.0,64.57,1.97
+2022,Nate Cox,Nevada,Mountain West,251.0,1466.0,5.0,52.99,1.99
+2022,Robby Ashford,Auburn,SEC,250.0,1613.0,7.0,49.2,2.8
+2022,Davis Brin,Tulsa,American Athletic,250.0,2138.0,17.0,59.2,3.2
+2022,Phil Jurkovec,Boston College,ACC,247.0,1711.0,11.0,59.51,3.24
+2022,Ben Wooldridge,Louisiana,Sun Belt,243.0,1627.0,15.0,56.38,2.06
+2022,Cam Fancher,Marshall,Sun Belt,236.0,1558.0,10.0,55.51,2.54
+2022,Jalen Mayden,San Diego State,Mountain West,236.0,2018.0,12.0,59.32,4.24
+2022,Clay Millen,Colorado State,Mountain West,234.0,1910.0,10.0,72.22,2.56
+2022,Jalon Daniels,Kansas,Big 12,230.0,2014.0,18.0,66.09,1.74
+2022,Johnathan Bennett,Liberty,FBS Independents,223.0,1534.0,12.0,58.3,4.04
+2022,Donovan Smith,Texas Tech,Big 12,222.0,1506.0,12.0,66.22,3.6
+2022,Cooper Legas,Utah State,Mountain West,221.0,1499.0,11.0,61.09,4.52
+2022,Malik Cunningham,Louisville,ACC,218.0,1568.0,8.0,62.39,2.29
+2022,Aveon Smith,Miami (OH),Mid-American,217.0,1299.0,11.0,49.77,2.3
+2022,Dylan Hopkins,UAB,Conference USA,215.0,1920.0,10.0,63.26,1.86
+2022,Parker McNeil,Louisiana Tech,Conference USA,214.0,1908.0,18.0,57.48,3.74
+2022,Jack Salopek,Western Michigan,Mid-American,212.0,1285.0,7.0,49.06,5.19
+2022,Trenton Bourguet,Arizona State,Pac-12,204.0,1490.0,11.0,71.08,2.94
+2022,JT Shrout,Colorado,Pac-12,203.0,1220.0,7.0,44.33,3.94
+2022,Emory Jones,Arizona State,Pac-12,198.0,1533.0,7.0,63.13,2.02
+2022,Will Howard,Kansas State,Big 12,198.0,1633.0,15.0,60.1,2.02
+2022,AJ Swann,Vanderbilt,SEC,198.0,1274.0,10.0,58.08,1.01
+2022,Ben Gulbranson,Oregon State,Pac-12,195.0,1455.0,9.0,62.05,2.56
+2022,Devin Leary,NC State,ACC,193.0,1265.0,11.0,61.14,2.07
+2022,Emmett Morehead,Boston College,ACC,192.0,1254.0,10.0,59.9,3.12
+2022,Diego Pavia,New Mexico State,FBS Independents,189.0,1442.0,13.0,52.91,3.17
+2022,Jeff Sims,Georgia Tech,ACC,188.0,1115.0,5.0,58.51,1.6
+2022,Haynes King,Texas A&M,SEC,187.0,1220.0,7.0,55.61,3.21
+2022,Adrian Martinez,Kansas State,Big 12,184.0,1261.0,6.0,64.13,0.54
+2022,Chandler Fields,Louisiana,Sun Belt,183.0,1123.0,11.0,57.92,2.19
+2022,Chandler Rogers,UL Monroe,Sun Belt,178.0,1337.0,9.0,66.29,2.25
+2022,Tyler Shough,Texas Tech,Big 12,177.0,1304.0,7.0,59.89,2.26
+2022,Zach Wilcke,Southern Miss,Sun Belt,176.0,1163.0,9.0,57.39,5.11
+2022,Behren Morton,Texas Tech,Big 12,169.0,1117.0,7.0,56.8,3.55
+2022,Braylon Braxton,Tulsa,American Athletic,164.0,1133.0,10.0,56.1,1.22
+2022,Tanner Morgan,Minnesota,Big Ten,160.0,1382.0,9.0,66.88,3.12
+2022,Gerry Bohannon,South Florida,American Athletic,160.0,1070.0,6.0,56.88,3.75
+2022,Brady Olson,Massachusetts,FBS Independents,153.0,791.0,2.0,50.33,5.23
+2022,Kaidon Salter,Liberty,FBS Independents,149.0,1086.0,8.0,58.39,3.36
+2022,Mike Wright,Vanderbilt,SEC,148.0,974.0,12.0,57.43,2.7
+2022,Shane Illingworth,Nevada,Mountain West,145.0,761.0,2.0,57.93,2.07
+2022,Miles Kendrick,New Mexico,Mountain West,144.0,870.0,3.0,59.03,4.86
+2022,Gavin Wimsatt,Rutgers,Big Ten,144.0,757.0,5.0,45.14,4.86
+2022,Brock Domann,Louisville,ACC,144.0,998.0,4.0,54.86,4.17
+2022,Evan Simon,Rutgers,Big Ten,137.0,782.0,4.0,57.66,4.38
+2022,Jason Bean,Kansas,Big 12,136.0,1280.0,14.0,63.97,2.94
+2022,Conner Weigman,Texas A&M,SEC,132.0,896.0,8.0,55.3,0.0
+2022,Henry Colombi,Marshall,Sun Belt,128.0,938.0,6.0,73.44,3.12
+2022,Landy Lyddy,Louisiana Tech,Conference USA,126.0,767.0,3.0,65.08,3.17
+2022,Ben Finley,NC State,ACC,123.0,741.0,3.0,52.85,2.44
+2022,Ethan Hampton,Northern Illinois,Mid-American,122.0,798.0,7.0,59.02,4.92
+2022,Tucker Gleason,Toledo,Mid-American,122.0,884.0,8.0,47.54,2.46
+2022,Logan Fife,Fresno State,Mountain West,120.0,886.0,2.0,68.33,5.0
+2022,Austin Smith,Eastern Michigan,Mid-American,119.0,774.0,6.0,57.14,3.36
+2022,Trey Lowe III,Southern Miss,Sun Belt,118.0,965.0,5.0,52.54,1.69
+2022,Brett Gabbert,Miami (OH),Mid-American,115.0,816.0,4.0,64.35,0.0
+2022,Garret Rangel,Oklahoma State,Big 12,115.0,711.0,4.0,51.3,4.35
+2022,Katravis Marsh,South Florida,American Athletic,113.0,827.0,7.0,51.33,1.77
+2022,Jake Garcia,Miami,ACC,112.0,803.0,5.0,60.71,3.57
+2022,Chance Nolan,Oregon State,Pac-12,111.0,939.0,7.0,59.46,7.21
+2022,Athan Kaliakmanis,Minnesota,Big Ten,111.0,946.0,3.0,54.05,3.6
+2022,Gavin Frakes,New Mexico State,FBS Independents,110.0,736.0,4.0,50.0,6.36
+2022,Logan Bonner,Utah State,Mountain West,110.0,753.0,6.0,56.36,7.27
+2022,Treyson Bourguet,Western Michigan,Mid-American,109.0,601.0,2.0,49.54,0.92
+2022,Hudson Card,Texas,Big 12,108.0,928.0,6.0,69.44,0.93
+2022,Zach Gibson,Georgia Tech,ACC,104.0,589.0,1.0,54.81,1.92
+2022,Jacob Zeno,UAB,Conference USA,102.0,721.0,5.0,56.86,2.94
+2022,Nevan Cremascoli,Northern Illinois,Mid-American,102.0,600.0,5.0,48.04,6.86
+2022,Owen McCown,Colorado,Pac-12,100.0,600.0,2.0,57.0,2.0
+2022,Cade Klubnik,Clemson,ACC,100.0,697.0,2.0,61.0,3.0
+2023,Michael Penix Jr.,Washington,Pac-12,556.0,4903.0,36.0,65.29,1.98
+2023,Davis Brin,Georgia Southern,Sun Belt,552.0,3781.0,24.0,65.58,3.44
+2023,Brayden Schager,Hawai'i,Mountain West,525.0,3542.0,26.0,63.24,2.67
+2023,Alan Bowman,Oklahoma State,Big 12,501.0,3460.0,15.0,60.68,2.79
+2023,Cameron Ward,Washington State,Pac-12,486.0,3732.0,25.0,66.67,1.44
+2023,Seth Henigan,Memphis,American Athletic,476.0,3883.0,32.0,66.81,1.89
+2023,Bo Nix,Oregon,Pac-12,470.0,4508.0,45.0,77.45,0.64
+2023,Austin Reed,Western Kentucky,Conference USA,470.0,3324.0,31.0,61.49,2.34
+2023,Brayden Fowler-Nicolosi,Colorado State,Mountain West,470.0,3460.0,22.0,62.13,3.4
+2023,Joey Aguilar,App State,Sun Belt,459.0,3754.0,33.0,63.62,2.18
+2023,Cade Klubnik,Clemson,ACC,454.0,2844.0,19.0,63.88,1.98
+2023,E.J. Warner,Temple,American Athletic,445.0,3076.0,23.0,57.53,2.7
+2023,Gunnar Watson,Troy,Sun Belt,438.0,3557.0,27.0,60.96,1.37
+2023,Taulia Tagovailoa,Maryland,Big Ten,437.0,3377.0,25.0,66.36,2.52
+2023,Shedeur Sanders,Colorado,Pac-12,430.0,3230.0,27.0,69.3,0.7
+2023,Nick Vattiato,Middle Tennessee,Conference USA,428.0,3087.0,23.0,66.82,3.04
+2023,Byrum Brown,South Florida,American Athletic,426.0,3292.0,26.0,64.79,2.58
+2023,Drake Maye,North Carolina,ACC,425.0,3608.0,24.0,63.29,2.12
+2023,Chandler Rogers,North Texas,American Athletic,422.0,3383.0,29.0,62.09,1.18
+2023,Keegan Shoemaker,Sam Houston,Conference USA,419.0,2504.0,15.0,63.01,2.63
+2023,Mikey Keene,Fresno State,Mountain West,419.0,2976.0,24.0,67.3,2.39
+2023,Carson Beck,Georgia,SEC,417.0,3941.0,24.0,72.42,1.44
+2023,TJ Finley,Texas State,Sun Belt,414.0,3439.0,24.0,67.39,1.93
+2023,Jordan McCloud,James Madison,Sun Belt,413.0,3670.0,35.0,68.28,2.42
+2023,Spencer Rattler,South Carolina,SEC,399.0,3186.0,19.0,68.92,2.01
+2023,Donovan Smith,Houston,Big 12,396.0,2800.0,22.0,64.39,3.28
+2023,Jack Plummer,Louisville,ACC,395.0,3204.0,21.0,64.81,3.04
+2023,Quinn Ewers,Texas,Big 12,394.0,3479.0,22.0,69.04,1.52
+2023,Caleb Williams,USC,Pac-12,388.0,3633.0,30.0,68.56,1.29
+2023,Drew Allar,Penn State,Big Ten,388.0,2631.0,25.0,60.05,0.52
+2023,Dillon Gabriel,Oklahoma,Big 12,384.0,3660.0,30.0,69.27,1.56
+2023,Jacob Zeno,UAB,American Athletic,379.0,3126.0,20.0,73.61,2.37
+2023,Cole Snyder,Buffalo,Mid-American,372.0,2109.0,13.0,54.57,2.42
+2023,Devin Leary,Kentucky,SEC,371.0,2746.0,25.0,56.33,3.23
+2023,Haynes King,Georgia Tech,ACC,367.0,2842.0,27.0,61.58,4.36
+2023,Rocco Becht,Iowa State,Big 12,367.0,3120.0,23.0,62.94,2.18
+2023,Brady Cook,Missouri,SEC,367.0,3302.0,21.0,66.21,1.63
+2023,Diego Pavia,New Mexico State,Conference USA,366.0,2973.0,26.0,60.38,2.46
+2023,Hudson Card,Purdue,Big Ten,365.0,2387.0,15.0,58.9,2.19
+2023,Chevan Cordeiro,San José State,Mountain West,363.0,2773.0,20.0,61.43,1.1
+2023,Jaxson Dart,Ole Miss,SEC,359.0,3364.0,23.0,64.9,1.39
+2023,Darren Grainger,Georgia State,Sun Belt,358.0,2625.0,20.0,68.16,1.96
+2023,Will Howard,Kansas State,Big 12,358.0,2643.0,24.0,61.17,2.79
+2023,Graham Mertz,Florida,SEC,357.0,2878.0,20.0,72.83,0.84
+2023,Joe Milton,Tennessee,SEC,355.0,2814.0,20.0,64.79,1.41
+2023,Jayden Maiava,UNLV,Mountain West,353.0,3085.0,17.0,63.46,2.83
+2023,Kyle McCord,Ohio State,Big Ten,348.0,3170.0,24.0,65.8,1.72
+2023,Preston Stone,SMU,American Athletic,344.0,3197.0,28.0,59.88,1.74
+2023,Ta'Quan Roberson,UConn,FBS Independents,338.0,2075.0,12.0,58.28,1.78
+2023,Frank Harris,UTSA,American Athletic,336.0,2506.0,18.0,64.88,2.38
+2023,Noah Fifita,Arizona,Pac-12,333.0,2869.0,25.0,72.37,1.8
+2023,Tyler Van Dyke,Miami,ACC,333.0,2703.0,19.0,65.77,3.6
+2023,Keyone Jenkins,Florida International,Conference USA,332.0,2422.0,11.0,58.43,3.31
+2023,J.J. McCarthy,Michigan,Big Ten,332.0,2991.0,22.0,72.29,1.2
+2023,Thomas Castellanos,Boston College,ACC,330.0,2270.0,15.0,57.27,4.24
+2023,Ashton Daniels,Stanford,Pac-12,327.0,2247.0,11.0,58.41,2.45
+2023,Jayden Daniels,LSU,SEC,327.0,3812.0,40.0,72.17,1.22
+2023,Rocky Lombardi,Northern Illinois,Mid-American,327.0,2274.0,11.0,57.8,2.14
+2023,Carter Bradley,South Alabama,Sun Belt,326.0,2660.0,19.0,67.79,2.15
+2023,Jordan Travis,Florida State,ACC,324.0,2745.0,20.0,63.89,0.62
+2023,Emory Jones,Cincinnati,Big 12,322.0,2219.0,18.0,61.18,3.11
+2023,Daniel Richardson,Florida Atlantic,American Athletic,318.0,2001.0,13.0,65.41,3.14
+2023,Dequan Finn,Toledo,Mid-American,317.0,2651.0,22.0,63.41,2.84
+2023,D.J. Uiagalelei,Oregon State,Pac-12,315.0,2638.0,21.0,57.14,2.22
+2023,Jalen Mayden,San Diego State,Mountain West,314.0,2031.0,10.0,63.38,2.87
+2023,Tanner Mordecai,Wisconsin,Big Ten,314.0,2065.0,9.0,64.97,1.27
+2023,Grant Wilson,Old Dominion,Sun Belt,312.0,2149.0,17.0,57.05,2.56
+2023,Cam Fancher,Marshall,Sun Belt,308.0,2162.0,11.0,65.58,3.57
+2023,Kurtis Rourke,Ohio,Mid-American,307.0,2207.0,11.0,63.52,1.63
+2023,Sam Hartman,Notre Dame,FBS Independents,301.0,2689.0,24.0,63.46,2.66
+2023,Josh Hoover,TCU,Big 12,299.0,2210.0,15.0,62.21,3.01
+2023,Austin Smith,Eastern Michigan,Mid-American,298.0,1775.0,9.0,57.38,2.35
+2023,Blake Shapen,Baylor,Big 12,298.0,2188.0,13.0,61.74,1.01
+2023,KJ Jefferson,Arkansas,SEC,296.0,2107.0,19.0,64.19,2.7
+2023,Athan Kaliakmanis,Minnesota,Big Ten,294.0,1838.0,14.0,53.06,3.06
+2023,Behren Morton,Texas Tech,Big 12,294.0,1754.0,15.0,61.9,2.72
+2023,Billy Wiles,Southern Miss,Sun Belt,290.0,1916.0,11.0,54.48,2.41
+2023,Kaidon Salter,Liberty,Conference USA,290.0,2876.0,32.0,61.03,2.07
+2023,Alex Flinn,East Carolina,American Athletic,290.0,1558.0,6.0,54.83,4.14
+2023,Gavin Wimsatt,Rutgers,Big Ten,289.0,1735.0,9.0,47.75,2.77
+2023,Jase Bauer,Central Michigan,Mid-American,287.0,1881.0,12.0,56.79,2.79
+2023,JT Daniels,Rice,American Athletic,287.0,2443.0,21.0,63.07,2.44
+2023,Kyron Drones,Virginia Tech,ACC,285.0,2084.0,17.0,58.25,1.05
+2023,Jaylen Raynor,Arkansas State,Sun Belt,285.0,2543.0,17.0,58.25,2.46
+2023,Jalen Milroe,Alabama,SEC,284.0,2834.0,23.0,65.85,2.11
+2023,Michael Pratt,Tulane,American Athletic,283.0,2406.0,22.0,65.37,1.77
+2023,Dylan Hopkins,New Mexico,Mountain West,282.0,2074.0,11.0,55.67,3.19
+2023,Garrett Greene,West Virginia,Big 12,278.0,2406.0,16.0,52.88,1.44
+2023,Connor Bazelak,Bowling Green,Mid-American,277.0,1935.0,12.0,60.65,2.53
+2023,Ben Bryant,Northwestern,Big Ten,277.0,1807.0,13.0,62.45,2.17
+2023,Luke Altmyer,Illinois,Big Ten,270.0,1883.0,13.0,64.81,3.7
+2023,Hank Bachmeier,Louisiana Tech,Conference USA,269.0,2058.0,10.0,67.66,1.86
+2023,Andrew Peasley,Wyoming,Mountain West,266.0,1991.0,20.0,62.41,1.88
+2023,Kedon Slovis,BYU,Big 12,266.0,1716.0,12.0,57.52,2.26
+2023,Payton Thorne,Auburn,SEC,265.0,1755.0,16.0,61.13,3.77
+2023,Brennan Armstrong,NC State,ACC,262.0,1783.0,11.0,61.07,2.67
+2023,John Rhys Plumlee,UCF,Big 12,256.0,2271.0,15.0,62.89,3.12
+2023,Deacon Hill,Iowa,Big Ten,251.0,1152.0,5.0,48.61,3.19
+2023,Trenton Bourguet,Arizona State,Pac-12,248.0,1486.0,1.0,60.89,1.61
+2023,Anthony Colandrea,Virginia,ACC,246.0,1958.0,13.0,62.6,3.66
+2023,Fernando Mendoza,California,Pac-12,243.0,1708.0,14.0,62.96,4.12
+2023,Bryson Barnes,Utah,Pac-12,242.0,1572.0,12.0,58.68,4.55
+2023,Will Rogers,Mississippi State,SEC,237.0,1626.0,12.0,59.92,1.69
+2023,Brendon Lewis,Nevada,Mountain West,236.0,1313.0,2.0,55.51,2.54
+2023,Brendan Sorsby,Indiana,Big Ten,236.0,1582.0,15.0,57.2,2.12
+2023,Taisun Phommachanh,Massachusetts,FBS Independents,227.0,1507.0,6.0,61.23,2.64
+2023,Hayden Wolff,Western Michigan,Mid-American,226.0,1505.0,8.0,65.49,2.21
+2023,Jeff Undercuffler,Akron,Mid-American,224.0,1378.0,4.0,61.61,4.02
+2023,Grayson McCall,Coastal Carolina,Sun Belt,224.0,1919.0,10.0,67.41,2.68
+2023,Zion Webb,Jacksonville State,Conference USA,220.0,1437.0,6.0,50.45,3.64
+2023,Garrett Shrader,Syracuse,ACC,214.0,1691.0,13.0,62.62,2.8
+2023,Dante Moore,UCLA,Pac-12,213.0,1610.0,11.0,53.52,4.23
+2023,Cooper Legas,Utah State,Mountain West,213.0,1815.0,19.0,64.79,3.76
+2023,Taylen Green,Boise State,Mountain West,212.0,1752.0,11.0,57.08,4.25
+2023,Mitch Griffis,Wake Forest,ACC,207.0,1539.0,9.0,59.42,3.86
+2023,Jiya Wright,UL Monroe,Sun Belt,204.0,1246.0,10.0,52.45,3.92
+2023,Trexler Ivey,Charlotte,American Athletic,203.0,1263.0,4.0,55.17,4.93
+2023,Chandler Morris,TCU,Big 12,202.0,1528.0,12.0,65.35,2.48
+2023,Jason Bean,Kansas,Big 12,199.0,2130.0,18.0,62.31,3.52
+2023,AJ Swann,Vanderbilt,SEC,196.0,1418.0,12.0,54.08,3.57
+2023,Katin Houser,Michigan State,Big Ten,193.0,1098.0,6.0,58.55,2.59
+2023,Max Johnson,Texas A&M,SEC,190.0,1452.0,9.0,62.11,2.63
+2023,Brett Gabbert,Miami (OH),Mid-American,188.0,1634.0,14.0,59.04,2.66
+2023,Christian Veilleux,Pittsburgh,ACC,184.0,1179.0,7.0,51.09,4.35
+2023,Ken Seals,Vanderbilt,SEC,179.0,1218.0,11.0,59.22,2.23
+2023,Cade McConnell,UTEP,Conference USA,172.0,1437.0,6.0,53.49,2.33
+2023,Riley Leonard,Duke,ACC,165.0,1102.0,3.0,57.58,1.82
+2023,Grayson Loftis,Duke,ACC,163.0,1006.0,8.0,55.83,2.45
+2023,Noah Kim,Michigan State,Big Ten,160.0,1090.0,6.0,56.88,3.75
+2023,McCae Hillstead,Utah State,Mountain West,158.0,1062.0,11.0,59.49,5.06
+2023,Heinrich Haarberg,Nebraska,Big Ten,157.0,967.0,7.0,49.04,4.46
+2023,Zeon Chriss,Louisiana,Sun Belt,153.0,1222.0,11.0,66.67,3.27
+2023,Braedyn Locke,Wisconsin,Big Ten,152.0,778.0,5.0,50.0,0.66
+2023,Tony Muskett,Virginia,ACC,147.0,1031.0,6.0,63.27,3.4
+2023,Jack Turner,Louisiana Tech,Conference USA,147.0,1017.0,5.0,57.14,3.4
+2023,Ethan Garbers,UCLA,Pac-12,146.0,1136.0,11.0,67.12,2.05
+2023,Michael Alaimo,Kent State,Mid-American,144.0,932.0,2.0,54.86,2.78
+2023,Chandler Fields,Louisiana,Sun Belt,143.0,1069.0,7.0,67.13,2.1
+2023,John Paddock,Illinois,Big Ten,142.0,1294.0,9.0,59.86,2.11
+2023,DJ Irons,Akron,Mid-American,133.0,722.0,3.0,66.17,2.26
+2023,Maddux Madsen,Boise State,Mountain West,132.0,1191.0,9.0,61.36,2.27
+2023,Cardell Williams,Tulsa,American Athletic,132.0,1149.0,10.0,59.85,5.3
+2023,Gavin Hardison,UTEP,Conference USA,129.0,947.0,5.0,56.59,5.43
+2023,Tayven Jackson,Indiana,Big Ten,128.0,914.0,2.0,60.94,3.91
+2023,Jake Retzlaff,BYU,Big 12,125.0,648.0,3.0,50.4,2.4
+2023,Kiael Kelly,Ball State,Mid-American,124.0,577.0,2.0,53.23,2.42
+2023,Ethan Vasko,Coastal Carolina,Sun Belt,122.0,779.0,7.0,62.3,0.82
+2023,Kirk Francis,Tulsa,American Athletic,121.0,967.0,6.0,56.2,2.48
+2023,Tommy Ulatowski,Kent State,Mid-American,121.0,737.0,7.0,49.59,1.65
+2023,Bryson Daily,Army,FBS Independents,120.0,913.0,7.0,50.0,5.0
+2023,Conner Weigman,Texas A&M,SEC,119.0,979.0,8.0,68.91,1.68
+2023,Logan Smothers,Jacksonville State,Conference USA,117.0,735.0,6.0,56.41,3.42
+2023,Sawyer Robertson,Baylor,Big 12,117.0,864.0,2.0,56.41,3.42
+2023,AJ Padgett,Rice,American Athletic,117.0,721.0,8.0,60.68,5.13
+2023,MJ Morris,NC State,ACC,113.0,719.0,7.0,55.75,4.42
+2023,Phil Jurkovec,Pittsburgh,ACC,112.0,818.0,6.0,50.89,2.68
+2023,Cole Pennington,Marshall,Sun Belt,112.0,695.0,0.0,57.14,5.36
+2023,Tyler Shough,Texas Tech,Big 12,111.0,746.0,7.0,60.36,3.6
+2023,Jalon Jones,Charlotte,American Athletic,109.0,646.0,2.0,61.47,3.67
+2023,Kevin Jennings,SMU,American Athletic,105.0,618.0,5.0,58.1,1.9
+2023,Blake Murphy,UL Monroe,Sun Belt,104.0,721.0,4.0,50.96,4.81
+2023,Treyson Bourguet,Western Michigan,Mid-American,103.0,713.0,4.0,55.34,0.97
+2023,Timmy McClain,UCF,Big 12,102.0,1065.0,9.0,62.75,2.94
+2023,Carlos Davis,Massachusetts,FBS Independents,101.0,886.0,6.0,61.39,2.97
+2023,Tai Lavatai,Navy,American Athletic,101.0,701.0,5.0,55.45,1.98
+2024,Kyle McCord,Syracuse,ACC,592.0,4779.0,34.0,66.05,2.03
+2024,Garrett Nussmeier,LSU,SEC,524.0,4039.0,29.0,64.12,2.29
+2024,Chandler Morris,North Texas,American Athletic,509.0,3774.0,31.0,63.26,2.36
+2024,Cade Klubnik,Clemson,ACC,486.0,3639.0,36.0,63.37,1.23
+2024,Seth Henigan,Memphis,American Athletic,477.0,3502.0,25.0,64.78,1.26
+2024,Shedeur Sanders,Colorado,Big 12,477.0,4134.0,37.0,74.0,2.1
+2024,Josh Hoover,TCU,Big 12,471.0,3949.0,27.0,66.45,2.34
+2024,Owen McCown,UTSA,American Athletic,467.0,3424.0,25.0,62.96,2.14
+2024,Behren Morton,Texas Tech,Big 12,463.0,3300.0,27.0,63.28,1.73
+2024,Rocco Becht,Iowa State,Big 12,457.0,3505.0,25.0,59.52,1.97
+2024,Cameron Ward,Miami,ACC,454.0,4313.0,39.0,67.18,1.54
+2024,Carson Beck,Georgia,SEC,448.0,3485.0,28.0,64.73,2.68
+2024,Dillon Gabriel,Oregon,Big Ten,447.0,3857.0,30.0,72.93,1.34
+2024,Quinn Ewers,Texas,SEC,445.0,3472.0,31.0,65.84,2.7
+2024,E.J. Warner,Rice,American Athletic,438.0,2710.0,17.0,61.87,2.97
+2024,Noah Fifita,Arizona,Big 12,430.0,2958.0,18.0,60.47,2.79
+2024,Kadin Semonza,Ball State,Mid-American,427.0,2900.0,25.0,64.4,2.34
+2024,Will Howard,Ohio State,Big Ten,423.0,4010.0,35.0,73.05,2.36
+2024,Maalik Murphy,Duke,ACC,421.0,2932.0,26.0,60.33,2.85
+2024,Billy Edwards,Maryland,Big Ten,420.0,2881.0,15.0,65.0,2.14
+2024,Jaylen Raynor,Arkansas State,Sun Belt,420.0,2783.0,16.0,61.67,2.38
+2024,Nick Vattiato,Middle Tennessee,Conference USA,418.0,3092.0,16.0,64.35,2.39
+2024,JC French,Georgia Southern,Sun Belt,410.0,2831.0,17.0,65.61,2.68
+2024,Dylan Raiola,Nebraska,Big Ten,409.0,2806.0,13.0,66.99,2.69
+2024,Brayden Schager,Hawai'i,Mountain West,404.0,2591.0,19.0,57.67,3.22
+2024,Max Brosmer,Minnesota,Big Ten,403.0,2829.0,18.0,66.5,1.49
+2024,Riley Leonard,Notre Dame,FBS Independents,403.0,2861.0,21.0,66.75,1.99
+2024,Cole Snyder,Eastern Michigan,Mid-American,402.0,2676.0,15.0,59.45,2.24
+2024,Connor Bazelak,Bowling Green,Mid-American,402.0,3044.0,18.0,66.92,1.24
+2024,Jaxson Dart,Ole Miss,SEC,398.0,4279.0,29.0,69.35,1.51
+2024,Maddux Madsen,Boise State,Mountain West,396.0,3018.0,23.0,62.37,1.52
+2024,Athan Kaliakmanis,Rutgers,Big Ten,395.0,2696.0,18.0,53.92,1.77
+2024,Drew Allar,Penn State,Big Ten,394.0,3327.0,24.0,66.5,2.03
+2024,Mikey Keene,Fresno State,Mountain West,392.0,2887.0,18.0,70.41,2.81
+2024,Joey Aguilar,App State,Sun Belt,390.0,3002.0,23.0,55.9,3.59
+2024,Devon Dampier,New Mexico,Mountain West,390.0,2768.0,12.0,57.95,3.08
+2024,Jordan McCloud,Texas State,Sun Belt,389.0,3222.0,30.0,69.92,3.34
+2024,Tyler Shough,Louisville,ACC,389.0,3195.0,23.0,62.72,1.54
+2024,Caden Veltkamp,Western Kentucky,Conference USA,389.0,3108.0,25.0,66.32,2.57
+2024,Brendan Sorsby,Cincinnati,Big 12,389.0,2813.0,18.0,64.01,1.8
+2024,Ben Finley,Akron,Mid-American,387.0,2581.0,16.0,54.52,2.33
+2024,Fernando Mendoza,California,ACC,386.0,3004.0,16.0,68.65,1.55
+2024,Tucker Gleason,Toledo,Mid-American,385.0,2793.0,24.0,60.52,2.08
+2024,Taylen Green,Arkansas,SEC,381.0,3153.0,15.0,60.37,2.36
+2024,Kevin Jennings,SMU,ACC,381.0,3189.0,23.0,65.09,2.89
+2024,Brett Gabbert,Miami (OH),Mid-American,379.0,2921.0,21.0,57.26,2.9
+2024,Brayden Fowler-Nicolosi,Colorado State,Mountain West,374.0,2755.0,14.0,60.7,2.14
+2024,Avery Johnson,Kansas State,Big 12,372.0,2712.0,25.0,58.33,2.69
+2024,Sawyer Robertson,Baylor,Big 12,368.0,3071.0,28.0,62.23,2.17
+2024,Jake Retzlaff,BYU,Big 12,367.0,2896.0,19.0,57.49,3.27
+2024,Ethan Garbers,UCLA,Big Ten,363.0,2727.0,16.0,64.74,3.03
+2024,Miller Moss,USC,Big Ten,362.0,2555.0,18.0,64.36,2.49
+2024,Hank Bachmeier,Wake Forest,ACC,357.0,2593.0,16.0,62.75,2.8
+2024,Alonza Barnett,James Madison,Sun Belt,354.0,2596.0,26.0,59.89,1.13
+2024,Sam Leavitt,Arizona State,Big 12,350.0,2885.0,24.0,61.71,1.71
+2024,Luke Altmyer,Illinois,Big Ten,347.0,2717.0,22.0,60.81,1.73
+2024,John Mateer,Washington State,Pac-12,347.0,3139.0,29.0,64.55,2.02
+2024,Alan Bowman,Oklahoma State,Big 12,340.0,2442.0,17.0,60.0,3.53
+2024,Nico Iamaleava,Tennessee,SEC,334.0,2616.0,19.0,63.77,1.5
+2024,Danny O'Neil,San Diego State,Mountain West,330.0,2181.0,12.0,63.33,1.82
+2024,Walker Eget,San José State,Mountain West,328.0,2504.0,13.0,57.32,3.05
+2024,Spencer Petras,Utah State,Mountain West,327.0,2315.0,17.0,65.44,3.36
+2024,Aidan Chiles,Michigan State,Big Ten,324.0,2415.0,13.0,59.26,3.7
+2024,Anthony Colandrea,Virginia,ACC,320.0,2125.0,13.0,61.88,3.44
+2024,Brady Cook,Missouri,SEC,320.0,2525.0,11.0,62.5,0.62
+2024,Jacolby Criswell,North Carolina,ACC,320.0,2459.0,15.0,58.13,1.88
+2024,Kurtis Rourke,Indiana,Big Ten,320.0,3042.0,29.0,69.38,1.56
+2024,Jalen Milroe,Alabama,SEC,319.0,2844.0,16.0,64.26,3.45
+2024,Payton Thorne,Auburn,SEC,317.0,2713.0,21.0,62.78,2.84
+2024,Garrett Greene,West Virginia,Big 12,316.0,2300.0,15.0,59.81,3.8
+2024,Jalen Kitna,UAB,American Athletic,316.0,2209.0,17.0,62.03,3.48
+2024,Hayden Wolff,Western Michigan,Mid-American,312.0,2410.0,18.0,66.67,2.56
+2024,Brendon Lewis,Nevada,Mountain West,312.0,2290.0,16.0,67.63,2.24
+2024,Giovanni Lopez,South Alabama,Sun Belt,311.0,2557.0,18.0,65.92,1.61
+2024,Will Rogers,Washington,Big Ten,311.0,2458.0,14.0,70.74,2.25
+2024,Evan Simon,Temple,American Athletic,308.0,2032.0,15.0,58.77,2.92
+2024,Keyone Jenkins,Florida International,Conference USA,304.0,2557.0,22.0,61.84,2.63
+2024,CJ Bailey,NC State,ACC,302.0,2412.0,17.0,64.9,3.31
+2024,Evan Bullock,Louisiana Tech,Conference USA,302.0,2107.0,14.0,65.89,0.99
+2024,Lanorris Sellers,South Carolina,SEC,300.0,2527.0,18.0,65.67,2.33
+2024,Jalon Daniels,Kansas,Big 12,300.0,2454.0,14.0,57.0,4.0
+2024,Diego Pavia,Vanderbilt,SEC,298.0,2293.0,20.0,59.4,1.34
+2024,Jack Lausch,Northwestern,Big Ten,296.0,1714.0,7.0,53.72,2.7
+2024,Braedyn Locke,Wisconsin,Big Ten,296.0,1936.0,13.0,55.41,3.38
+2024,Parker Navarro,Ohio,Mid-American,295.0,2423.0,13.0,66.1,3.73
+2024,Tyler Huff,Jacksonville State,Conference USA,293.0,2543.0,14.0,60.75,2.39
+2024,Ben Wooldridge,Louisiana,Sun Belt,291.0,2453.0,17.0,65.98,2.06
+2024,Christian Veilleux,Georgia State,Sun Belt,291.0,2047.0,13.0,57.04,3.78
+2024,Eli Holstein,Pittsburgh,ACC,290.0,2225.0,17.0,61.72,2.41
+2024,Bryce Archie,South Florida,American Athletic,290.0,1914.0,9.0,59.31,3.45
+2024,Darian Mensah,Tulane,American Athletic,287.0,2723.0,22.0,65.85,2.09
+2024,Hunter Watson,Sam Houston,Conference USA,281.0,1811.0,12.0,62.28,2.85
+2024,Ashton Daniels,Stanford,ACC,271.0,1700.0,10.0,62.73,4.43
+2024,Ethan Vasko,Coastal Carolina,Sun Belt,271.0,2120.0,14.0,54.61,2.95
+2024,Haynes King,Georgia Tech,ACC,269.0,2114.0,14.0,72.86,0.74
+2024,Kaidon Salter,Liberty,Conference USA,261.0,1886.0,15.0,56.32,2.3
+2024,Michael Van Buren Jr.,Mississippi State,SEC,256.0,1886.0,11.0,54.69,2.73
+2024,Kirk Francis,Tulsa,American Athletic,253.0,1585.0,9.0,58.89,2.37
+2024,Hajj-Malik Williams,UNLV,Mountain West,252.0,1941.0,19.0,59.52,1.98
+2024,Hudson Card,Purdue,Big Ten,248.0,1641.0,9.0,58.06,2.82
+2024,Jackson Arnold,Oklahoma,SEC,246.0,1421.0,12.0,62.6,1.22
+2024,Katin Houser,East Carolina,American Athletic,245.0,2006.0,18.0,60.82,4.49
+2024,Ethan Hampton,Northern Illinois,Mid-American,245.0,1608.0,12.0,58.37,2.45
+2024,Marcel Reed,Texas A&M,SEC,240.0,1864.0,15.0,61.25,2.5
+2024,Skyler Locklear,UTEP,Conference USA,236.0,1591.0,10.0,63.14,2.54
+2024,Taisun Phommachanh,Massachusetts,FBS Independents,234.0,1590.0,8.0,56.41,2.56
+2024,Evan Svoboda,Wyoming,Mountain West,226.0,1308.0,5.0,49.12,3.54
+2024,Isaac Wilson,Utah,Big 12,225.0,1510.0,10.0,56.44,4.89
+2024,Matthew Caldwell,Troy,Sun Belt,224.0,1608.0,13.0,62.95,3.57
+2024,Kyron Drones,Virginia Tech,ACC,224.0,1562.0,10.0,60.71,2.68
+2024,Colton Joseph,Old Dominion,Sun Belt,222.0,1623.0,11.0,59.91,2.25
+2024,Brock Vandagriff,Kentucky,SEC,218.0,1593.0,10.0,57.34,3.67
+2024,Emmett Brown,San José State,Mountain West,217.0,1621.0,16.0,57.6,2.3
+2024,Cam Fancher,Florida Atlantic,American Athletic,212.0,1528.0,6.0,59.43,2.83
+2024,Davis Warren,Michigan,Big Ten,207.0,1198.0,7.0,64.25,4.35
+2024,Joe Fagnano,UConn,FBS Independents,207.0,1631.0,20.0,57.97,1.93
+2024,Braylon Braxton,Marshall,Sun Belt,206.0,1624.0,19.0,60.19,0.97
+2024,Gevani McCoy,Oregon State,Pac-12,202.0,1300.0,3.0,60.89,2.97
+2024,Deshawn Purdie,Charlotte,American Athletic,200.0,1802.0,10.0,50.0,3.0
+2024,D.J. Lagway,Florida,SEC,192.0,1915.0,12.0,59.9,4.69
+2024,Aidan Armenta,UL Monroe,Sun Belt,188.0,1294.0,9.0,54.26,5.32
+2024,Jake Garcia,East Carolina,American Athletic,181.0,1426.0,8.0,60.22,6.63
+2024,Nick Evers,UConn,FBS Independents,180.0,918.0,5.0,53.89,2.78
+2024,Tommy Ulatowski,Kent State,Mid-American,175.0,1342.0,15.0,46.29,4.57
+2024,Cade McNamara,Iowa,Big Ten,172.0,1017.0,6.0,60.47,2.91
+2024,Jayden Maiava,USC,Big Ten,169.0,1201.0,11.0,59.76,3.55
+2024,Nate Yarnell,Pittsburgh,ACC,167.0,1056.0,10.0,58.68,2.99
+2024,Grayson James,Boston College,ACC,166.0,1202.0,6.0,63.86,1.2
+2024,Tate Rodemaker,Southern Miss,Sun Belt,165.0,985.0,7.0,59.39,4.24
+2024,Cooper Legas,Tulsa,American Athletic,162.0,1144.0,12.0,53.7,3.7
+2024,Thomas Castellanos,Boston College,ACC,161.0,1366.0,18.0,61.49,3.11
+2024,Joey Labas,Central Michigan,Mid-American,160.0,1114.0,7.0,58.75,4.38
+2024,Parker Awad,New Mexico State,Conference USA,159.0,1079.0,7.0,46.54,2.52
+2024,D.J. Uiagalelei,Florida State,ACC,156.0,1065.0,4.0,53.85,3.85
+2024,Zach Gibson,Georgia State,Sun Belt,151.0,1004.0,7.0,67.55,1.32
+2024,Blake Horvath,Navy,American Athletic,139.0,1353.0,13.0,57.55,2.88
+2024,Donovan Smith,Houston,Big 12,133.0,867.0,4.0,65.41,6.02
+2024,Byrum Brown,South Florida,American Athletic,132.0,836.0,2.0,59.09,0.0
+2024,Zeon Chriss,Houston,Big 12,130.0,824.0,4.0,63.85,6.15
+2024,Ben Gulbranson,Oregon State,Pac-12,128.0,943.0,4.0,60.94,3.12
+2024,Bryson Barnes,Utah State,Mountain West,126.0,856.0,12.0,61.11,4.76
+2024,Stone Earle,Marshall,Sun Belt,120.0,673.0,7.0,54.17,1.67
+2024,Kaden Anderson,Wyoming,Mountain West,120.0,955.0,6.0,58.33,2.5
+2024,Ethan Crawford,Southern Miss,Sun Belt,120.0,849.0,0.0,41.67,5.83
+2024,Michael Hawkins Jr.,Oklahoma,SEC,120.0,783.0,3.0,63.33,1.67
+2024,Dylan Rizk,UCF,Big 12,118.0,915.0,5.0,61.86,1.69
+2024,Jacob Zeno,UAB,American Athletic,118.0,819.0,6.0,69.49,4.24
+2024,Conner Weigman,Texas A&M,SEC,114.0,819.0,3.0,56.14,4.39
+2024,Brock Glenn,Florida State,ACC,114.0,597.0,4.0,44.74,4.39
+2024,Santino Marucci,New Mexico State,Conference USA,112.0,519.0,3.0,43.75,4.46
+2024,Josh Holst,Northern Illinois,Mid-American,111.0,593.0,2.0,58.56,1.8
+2024,KJ Jefferson,UCF,Big 12,108.0,1012.0,7.0,59.26,3.7
+2024,Blake Shapen,Mississippi State,SEC,108.0,974.0,8.0,68.52,0.93
+2024,Demond Williams Jr.,Washington,Big Ten,105.0,944.0,8.0,78.1,0.95
+2024,Bryson Daily,Army,American Athletic,103.0,1007.0,9.0,52.43,3.88
+2024,Forrest Brock,Temple,American Athletic,103.0,541.0,1.0,58.25,4.85
+2025,Nick Minicucci,Delaware,Conference USA,514.0,3671.0,23.0,62.65,1.36
+2025,Caden Veltkamp,Florida Atlantic,American Athletic,514.0,3652.0,24.0,67.12,3.31
+2025,Sawyer Robertson,Baylor,Big 12,503.0,3681.0,31.0,60.44,2.39
+2025,Jaylen Raynor,Arkansas State,Sun Belt,500.0,3364.0,19.0,66.4,2.2
+2025,Darian Mensah,Duke,ACC,500.0,3973.0,34.0,66.8,1.2
+2025,Jaron-Keawe Sagapolutele,California,ACC,491.0,3446.0,18.0,64.15,1.83
+2025,Ty Simpson,Alabama,SEC,473.0,3567.0,28.0,64.48,1.06
+2025,Malik Washington,Maryland,Big Ten,473.0,2963.0,17.0,57.72,1.9
+2025,Carson Beck,Miami,ACC,468.0,3813.0,30.0,72.22,2.56
+2025,Drew Mestemaker,North Texas,American Athletic,465.0,4369.0,34.0,68.6,1.94
+2025,Kevin Jennings,SMU,ACC,454.0,3641.0,26.0,66.08,2.86
+2025,Trinidad Chambliss,Ole Miss,SEC,445.0,3937.0,22.0,66.07,0.67
+2025,Chandler Morris,Virginia,ACC,436.0,3000.0,16.0,64.68,2.06
+2025,Micah Alejado,Hawai'i,Mountain West,430.0,3106.0,24.0,66.28,2.09
+2025,Noah Fifita,Arizona,Big 12,429.0,3228.0,29.0,64.1,1.4
+2025,Anthony Colandrea,UNLV,Mountain West,417.0,3459.0,23.0,65.95,2.16
+2025,Josh Hoover,TCU,Big 12,413.0,3472.0,29.0,65.86,3.15
+2025,Joe Fagnano,UConn,FBS Independents,412.0,3441.0,28.0,68.93,0.24
+2025,Dante Moore,Oregon,Big Ten,412.0,3565.0,30.0,71.84,2.43
+2025,Owen McCown,UTSA,American Athletic,409.0,2990.0,30.0,67.48,1.71
+2025,Katin Houser,East Carolina,American Athletic,408.0,3300.0,19.0,65.93,1.47
+2025,Arch Manning,Texas,SEC,404.0,3163.0,26.0,61.39,1.73
+2025,Joey Aguilar,Tennessee,SEC,404.0,3565.0,24.0,67.33,2.48
+2025,Jayden Maiava,USC,Big Ten,403.0,3711.0,24.0,65.76,2.48
+2025,Noah Kim,Eastern Michigan,Mid-American,402.0,2817.0,18.0,61.44,2.74
+2025,Braylon Braxton,Southern Miss,Sun Belt,400.0,3053.0,24.0,63.5,2.0
+2025,John Mateer,Oklahoma,SEC,397.0,2885.0,14.0,62.22,2.77
+2025,CJ Bailey,NC State,ACC,397.0,3105.0,25.0,68.77,2.27
+2025,Walker Eget,San José State,Mountain West,393.0,3058.0,17.0,59.03,2.29
+2025,Cade Klubnik,Clemson,ACC,392.0,2943.0,16.0,65.56,1.53
+2025,Julian Sayin,Ohio State,Big Ten,391.0,3610.0,32.0,76.98,2.05
+2025,Jake Retzlaff,Tulane,American Athletic,391.0,3168.0,15.0,61.89,1.79
+2025,JC French,Georgia Southern,Sun Belt,390.0,2924.0,20.0,63.85,2.05
+2025,Drake Lindsey,Minnesota,Big Ten,389.0,2382.0,18.0,63.24,1.54
+2025,Bear Bachmeier,BYU,Big 12,387.0,3033.0,15.0,64.86,1.81
+2025,Gunner Stockton,Georgia,SEC,386.0,2894.0,24.0,69.69,1.3
+2025,Miller Moss,Louisville,ACC,380.0,2679.0,16.0,64.21,1.84
+2025,Fernando Mendoza,Indiana,Big Ten,379.0,3535.0,41.0,72.03,1.58
+2025,Diego Pavia,Vanderbilt,SEC,378.0,3539.0,29.0,70.63,2.12
+2025,Marcel Reed,Texas A&M,SEC,377.0,3169.0,25.0,62.07,3.18
+2025,Jacob Clark,Missouri State,Conference USA,376.0,3244.0,28.0,65.69,2.93
+2025,Alonza Barnett,James Madison,Sun Belt,370.0,2806.0,23.0,58.38,2.16
+2025,Preston Stone,Northwestern,Big Ten,370.0,2400.0,17.0,60.0,3.24
+2025,Brendon Lewis,Memphis,American Athletic,368.0,2673.0,16.0,68.75,1.9
+2025,Athan Kaliakmanis,Rutgers,Big Ten,368.0,3124.0,20.0,62.23,1.9
+2025,Luke Altmyer,Illinois,Big Ten,365.0,3007.0,22.0,67.4,1.37
+2025,Ben Finley,Akron,Mid-American,362.0,2475.0,19.0,51.38,2.49
+2025,Logan Fife,New Mexico State,Conference USA,361.0,2232.0,11.0,56.23,3.32
+2025,Haynes King,Georgia Tech,ACC,361.0,2951.0,14.0,69.81,1.66
+2025,Nick Vattiato,Middle Tennessee,Conference USA,357.0,2157.0,16.0,61.34,1.96
+2025,Conner Weigman,Houston,Big 12,356.0,2705.0,25.0,65.17,2.53
+2025,Bryson Barnes,Utah State,Mountain West,356.0,2802.0,18.0,59.27,1.4
+2025,Ta'Quan Roberson,Buffalo,Mid-American,356.0,2520.0,17.0,57.87,3.37
+2025,Demond Williams Jr.,Washington,Big Ten,354.0,3065.0,25.0,69.49,2.26
+2025,Brad Jackson,Texas State,Sun Belt,352.0,3223.0,21.0,71.31,1.99
+2025,Avery Johnson,Kansas State,Big 12,341.0,2380.0,18.0,59.82,1.76
+2025,Byrum Brown,South Florida,American Athletic,341.0,3158.0,28.0,66.28,2.05
+2025,Ryan Browne,Purdue,Big Ten,338.0,2153.0,9.0,58.88,2.96
+2025,D.J. Lagway,Florida,SEC,337.0,2264.0,16.0,63.2,4.15
+2025,Rocco Becht,Iowa State,Big 12,337.0,2565.0,16.0,60.53,2.67
+2025,Jalen Kitna,UAB,American Athletic,337.0,2462.0,13.0,66.17,3.26
+2025,Kaden Anderson,Wyoming,Mountain West,336.0,1971.0,12.0,56.25,2.98
+2025,Brendan Sorsby,Cincinnati,Big 12,335.0,2786.0,26.0,61.49,1.49
+2025,Bryce Underwood,Michigan,Big Ten,335.0,2428.0,11.0,60.3,2.69
+2025,Devon Dampier,Utah,Big 12,334.0,2490.0,24.0,63.47,1.5
+2025,Behren Morton,Texas Tech,Big 12,333.0,2780.0,22.0,65.77,1.8
+2025,Jack Layne,New Mexico,Mountain West,327.0,2486.0,13.0,65.14,3.06
+2025,Taylen Green,Arkansas,SEC,326.0,2714.0,19.0,60.74,3.37
+2025,Nico Iamaleava,UCLA,Big Ten,323.0,1928.0,13.0,64.4,2.17
+2025,Robby Ashford,Wake Forest,ACC,322.0,2472.0,12.0,59.32,2.48
+2025,Tucker Gleason,Toledo,Mid-American,320.0,2515.0,21.0,64.69,2.81
+2025,Jalon Daniels,Kansas,Big 12,319.0,2504.0,22.0,62.07,2.19
+2025,Baylor Hayes,Tulsa,American Athletic,316.0,2159.0,12.0,58.86,1.9
+2025,Mason Heintschel,Pittsburgh,ACC,316.0,2357.0,16.0,63.61,2.53
+2025,Kyron Drones,Virginia Tech,ACC,315.0,1919.0,17.0,56.51,2.86
+2025,Tayven Jackson,UCF,Big 12,315.0,2151.0,10.0,63.49,2.54
+2025,Evan Simon,Temple,American Athletic,314.0,2098.0,25.0,60.51,0.64
+2025,Thomas Castellanos,Florida State,ACC,309.0,2760.0,15.0,58.25,2.91
+2025,Zevi Eckhaus,Washington State,Pac-12,306.0,2092.0,15.0,62.75,3.92
+2025,Blake Shapen,Mississippi State,SEC,304.0,2436.0,15.0,64.14,2.63
+2025,Parker Navarro,Ohio,Mid-American,303.0,2375.0,14.0,62.05,3.63
+2025,Maddux Madsen,Boise State,Mountain West,302.0,2333.0,18.0,58.28,2.98
+2025,Cutter Boley,Kentucky,SEC,301.0,2160.0,15.0,65.78,3.99
+2025,Bishop Davenport,South Alabama,Sun Belt,294.0,2072.0,12.0,68.03,2.04
+2025,Lanorris Sellers,South Carolina,SEC,293.0,2437.0,13.0,60.75,2.73
+2025,C.J. Carr,Notre Dame,FBS Independents,293.0,2741.0,24.0,66.55,2.05
+2025,Amari Odom,Kennesaw State,Conference USA,291.0,2594.0,19.0,64.95,2.75
+2025,Garrett Nussmeier,LSU,SEC,288.0,1927.0,12.0,67.36,1.74
+2025,Colton Joseph,Old Dominion,Sun Belt,288.0,2619.0,21.0,60.07,3.47
+2025,Dylan Lonergan,Boston College,ACC,284.0,2025.0,12.0,66.9,1.76
+2025,E.J. Warner,Fresno State,Mountain West,277.0,2030.0,13.0,69.31,3.97
+2025,Maalik Murphy,Oregon State,Pac-12,276.0,1802.0,9.0,57.97,2.9
+2025,Maverick McIvor,Western Kentucky,Conference USA,273.0,2062.0,12.0,67.03,2.2
+2025,Kiael Kelly,Ball State,Mid-American,272.0,1560.0,10.0,56.25,2.94
+2025,Beau Pribula,Missouri,SEC,270.0,1946.0,11.0,67.41,3.33
+2025,Ethan Vasko,Liberty,Conference USA,266.0,1961.0,10.0,56.77,4.51
+2025,Keyone Jenkins,Florida International,Conference USA,263.0,1742.0,9.0,62.36,2.28
+2025,Mark Gronowski,Iowa,Big Ten,262.0,1741.0,10.0,63.36,2.67
+2025,Zane Flores,Oklahoma State,Big 12,262.0,1454.0,3.0,59.16,2.67
+2025,Broc Lowry,Western Michigan,Mid-American,262.0,1803.0,9.0,63.36,1.15
+2025,Giovanni Lopez,North Carolina,ACC,261.0,1747.0,10.0,65.13,1.92
+2025,Ben Gulbranson,Stanford,ACC,260.0,1813.0,9.0,56.92,3.85
+2025,Carlos Del Rio-Wilson,Marshall,Sun Belt,256.0,2043.0,17.0,66.8,1.95
+2025,Tad Hudson,Coastal Carolina,Sun Belt,254.0,1253.0,6.0,54.72,2.76
+2025,Aidan Armenta,UL Monroe,Sun Belt,252.0,1619.0,12.0,58.33,3.17
+2025,Dylan Raiola,Nebraska,Big Ten,250.0,2000.0,18.0,72.4,2.4
+2025,Jayden Denegal,San Diego State,Mountain West,244.0,1810.0,9.0,58.61,3.28
+2025,Dru Deshields,Kent State,Mid-American,240.0,2030.0,18.0,56.67,1.25
+2025,Sam Leavitt,Arizona State,Big 12,239.0,1628.0,10.0,60.67,1.26
+2025,Grayson Loftis,Charlotte,American Athletic,232.0,1415.0,8.0,55.17,3.45
+2025,Tucker Kilcrease,Troy,Sun Belt,222.0,1537.0,9.0,58.56,2.7
+2025,AJ Swann,App State,Sun Belt,222.0,1494.0,10.0,58.56,3.6
+2025,D'Wayne' Winfield,Louisiana,Sun Belt,216.0,1555.0,11.0,58.8,3.24
+2025,AJ Hairston,Massachusetts,Mid-American,216.0,957.0,4.0,49.54,1.85
+2025,J.J. Kohl,App State,Sun Belt,216.0,1465.0,12.0,61.57,0.93
+2025,Jackson Arnold,Auburn,SEC,215.0,1309.0,6.0,63.26,0.93
+2025,Rodney Tisdale Jr.,Western Kentucky,Conference USA,212.0,1432.0,9.0,65.57,3.3
+2025,Skyler Locklear,UTEP,Conference USA,211.0,1418.0,13.0,55.45,5.21
+2025,Caden Creel,Jacksonville State,Conference USA,211.0,1514.0,9.0,61.61,1.9
+2025,Joey Labas,Central Michigan,Mid-American,208.0,1854.0,13.0,70.67,2.88
+2025,Kaidon Salter,Colorado,Big 12,204.0,1414.0,10.0,62.25,3.43
+2025,Aidan Chiles,Michigan State,Big Ten,203.0,1392.0,10.0,63.05,1.48
+2025,Jackson Brousseau,Colorado State,Mountain West,201.0,1354.0,9.0,63.68,1.49
+2025,TJ Finley,Georgia State,Sun Belt,201.0,1244.0,6.0,63.18,3.48
+2025,Will Crowder,Troy,Sun Belt,196.0,1327.0,11.0,58.67,2.55
+2025,Malachi Nelson,UTEP,Conference USA,190.0,1163.0,8.0,54.74,4.74
+2025,Jeff Sims,Arizona State,Big 12,188.0,1261.0,10.0,55.85,3.19
+2025,Cameran Brown,Georgia State,Sun Belt,184.0,1259.0,13.0,64.67,0.54
+2025,Hunter Watson,Sam Houston,Conference USA,182.0,1108.0,5.0,57.14,2.2
+2025,Dequan Finn,Miami (OH),Mid-American,181.0,1451.0,9.0,58.56,3.31
+2025,Rickie Collins,Syracuse,ACC,181.0,1042.0,6.0,53.59,5.52
+2025,Ethan Grunkemeyer,Penn State,Big Ten,178.0,1339.0,8.0,69.1,2.25
+2025,Carter Jones,Nevada,Mountain West,173.0,1001.0,6.0,64.16,4.62
+2025,Alessio Milivojevic,Michigan State,Big Ten,173.0,1267.0,10.0,64.16,1.73
+2025,Chase Jenkins,Rice,American Athletic,172.0,1025.0,9.0,69.19,1.16
+2025,Scotty Fox Jr.,West Virginia,Big 12,170.0,1276.0,7.0,59.41,3.53
+2025,Max Cutforth,Boise State,Mountain West,167.0,1059.0,4.0,56.89,2.99
+2025,Blake Horvath,Navy,American Athletic,159.0,1580.0,12.0,61.01,3.77
+2025,Joe Pesansky,Florida International,Conference USA,159.0,1021.0,11.0,55.97,4.4
+2025,Drew Allar,Penn State,Big Ten,159.0,1100.0,8.0,64.78,1.89
+2025,Steven Angeli,Syracuse,ACC,155.0,1317.0,10.0,62.58,1.29
+2025,Blake Baker,Louisiana Tech,Conference USA,155.0,1252.0,5.0,65.81,1.94
+2025,Michael Van Buren Jr.,LSU,SEC,151.0,1010.0,8.0,62.25,1.32
+2025,Grayson James,Boston College,ACC,151.0,1196.0,7.0,57.62,3.31
+2025,Drew Pyne,Bowling Green,Mid-American,151.0,882.0,4.0,62.25,3.31
+2025,Landyn Locke,Sam Houston,Conference USA,141.0,765.0,4.0,50.35,2.84
+2025,Roman Gagliano,Middle Tennessee,Conference USA,135.0,1011.0,7.0,57.78,0.0
+2025,Josh Holst,Northern Illinois,Mid-American,130.0,689.0,4.0,60.0,2.31
+2025,Elijah Brown,Stanford,ACC,127.0,829.0,4.0,58.27,1.57
+2025,Dexter Williams II,Kennesaw State,Conference USA,125.0,787.0,6.0,53.6,2.4
+2025,Eli Holstein,Pittsburgh,ACC,125.0,1081.0,12.0,61.6,4.8
+2025,TJ Lateef,Nebraska,Big Ten,123.0,904.0,5.0,60.16,0.81
+2025,Liam Szarka,Air Force,Mountain West,120.0,1294.0,9.0,62.5,4.17
+2025,Ashton Daniels,Auburn,SEC,119.0,797.0,3.0,57.14,1.68
+2025,Hunter Simmons,Wisconsin,Big Ten,118.0,664.0,2.0,52.54,5.93
+2025,Gavin Wimsatt,Jacksonville State,Conference USA,112.0,731.0,4.0,56.25,1.79
+2025,Grant Jordan,Massachusetts,Mid-American,110.0,595.0,3.0,57.27,1.82
+2025,Will Hammond,Texas Tech,Big 12,108.0,668.0,7.0,62.96,2.78
+2025,Darius Curry,Colorado State,Mountain West,107.0,740.0,5.0,65.42,6.54
+2025,Trey Kukuk,Louisiana Tech,Conference USA,106.0,644.0,3.0,63.21,3.77
+2025,Luke Weaver,Hawai'i,Mountain West,105.0,628.0,6.0,60.0,2.86
+2025,Adam Damante,New Mexico State,Conference USA,104.0,711.0,5.0,67.31,3.85
+2025,Gabarri Johnson,Oregon State,Pac-12,100.0,501.0,2.0,62.0,3.0
+2026,Caden Veltkamp,Florida Atlantic,American Athletic,466.0,3723.0,34.0,69.74,1.5
+2026,Micah Alejado,Hawai'i,Mountain West,445.0,2815.0,10.0,60.9,2.02
+2026,Drew Mestemaker,Oklahoma State,Big 12,435.0,3926.0,34.0,65.75,2.53
+2026,Darian Mensah,Miami,ACC,426.0,3977.0,36.0,76.06,0.94
+2026,Trinidad Chambliss,Ole Miss,SEC,413.0,3090.0,26.0,63.68,2.18
+2026,Sam Leavitt,LSU,SEC,413.0,3248.0,21.0,70.7,2.91
+2026,Ethan Grunkemeyer,Virginia Tech,ACC,412.0,3090.0,23.0,67.48,1.7
+2026,Davis Warren,Stanford,ACC,410.0,3009.0,19.0,60.24,1.22
+2026,Noah Fifita,Arizona,Big 12,409.0,3688.0,29.0,71.39,1.47
+2026,Max Johnson,Georgia Southern,Sun Belt,409.0,3114.0,22.0,69.44,0.98
+2026,Kevin Jennings,SMU,ACC,402.0,3533.0,28.0,69.9,1.99
+2026,Jayden Maiava,USC,Big Ten,395.0,3252.0,25.0,66.08,2.28
+2026,D.J. Lagway,Baylor,Big 12,394.0,2561.0,17.0,54.82,1.52
+2026,Drake Lindsey,Minnesota,Big Ten,391.0,2310.0,15.0,59.59,1.79
+2026,John Alan Richter,Toledo,Mid-American,388.0,3153.0,22.0,65.21,1.03
+2026,Owen McCown,UTSA,American Athletic,387.0,2735.0,18.0,67.18,2.07
+2026,J.J. Kohl,Florida International,Conference USA,387.0,2801.0,16.0,62.53,3.62
+2026,Anthony Colandrea,Nebraska,Big Ten,385.0,2649.0,21.0,63.9,2.08
+2026,Arch Manning,Texas,SEC,385.0,2825.0,23.0,64.16,3.12
+2026,Taron Dickens,Northern Illinois,Mountain West,381.0,2542.0,16.0,64.04,3.15
+2026,Roman Gagliano,Middle Tennessee,Conference USA,380.0,2595.0,24.0,61.84,1.58
+2026,Malik Washington,Maryland,Big Ten,375.0,2574.0,13.0,62.13,2.67
+2026,CJ Bailey,NC State,ACC,368.0,2747.0,17.0,62.77,2.17
+2026,Ryan Browne,Purdue,Big Ten,367.0,2667.0,12.0,60.76,2.45
+2026,Devon Dampier,Utah,Big 12,367.0,3329.0,33.0,66.21,2.45
+2026,Braden Atkinson,Oregon State,Pac-12,367.0,3148.0,25.0,65.67,0.82
+2026,KJ Jackson,Arkansas,SEC,366.0,2434.0,10.0,58.2,2.19
+2026,John Mateer,Oklahoma,SEC,363.0,2680.0,19.0,66.12,2.75
+2026,Jaron-Keawe Sagapolutele,California,ACC,357.0,2366.0,14.0,66.95,2.8
+2026,Luke Weaver,San José State,Mountain West,356.0,2504.0,15.0,59.55,3.37
+2026,Austin Simmons,Missouri,SEC,356.0,3061.0,28.0,63.76,1.69
+2026,Caden Creel,Jacksonville State,Conference USA,355.0,2857.0,19.0,67.89,2.54
+2026,Malachi Singleton,App State,Sun Belt,352.0,2715.0,13.0,65.34,2.56
+2026,Kenny Minchey,Kentucky,SEC,350.0,2572.0,16.0,68.0,1.14
+2026,Brad Jackson,Texas State,Pac-12,349.0,3018.0,26.0,67.34,2.01
+2026,Maddux Madsen,Boise State,Pac-12,345.0,2847.0,21.0,66.38,1.45
+2026,Jaden Craig,TCU,Big 12,344.0,2664.0,13.0,64.83,2.03
+2026,Marcus Stokes,Memphis,American Athletic,342.0,3307.0,30.0,65.79,2.63
+2026,C.J. Carr,Notre Dame,FBS Independents,342.0,2966.0,27.0,67.54,1.17
+2026,Nick Minicucci,Delaware,Conference USA,341.0,2795.0,23.0,68.62,1.47
+2026,Lincoln Kienholz,Louisville,ACC,341.0,2889.0,21.0,67.16,1.17
+2026,Trey Owens,Arkansas State,Sun Belt,338.0,2595.0,12.0,65.68,3.25
+2026,Walker Eget,Duke,ACC,337.0,2243.0,11.0,60.24,1.48
+2026,Keldric Luster,Ball State,Mid-American,335.0,1982.0,12.0,60.9,2.39
+2026,Demond Williams Jr.,Washington,Big Ten,333.0,2452.0,17.0,64.86,1.5
+2026,Jayden Mandal,Fresno State,Pac-12,332.0,2485.0,16.0,62.35,0.9
+2026,Rocco Becht,Penn State,Big Ten,332.0,2635.0,21.0,62.95,1.81
+2026,Ashton Daniels,Florida State,ACC,332.0,2698.0,14.0,58.73,4.82
+2026,Bear Bachmeier,BYU,Big 12,327.0,2631.0,17.0,63.0,2.45
+2026,Katin Houser,Illinois,Big Ten,325.0,2449.0,20.0,61.23,3.08
+2026,Jared Curtis,Vanderbilt,SEC,325.0,2251.0,10.0,61.23,2.46
+2026,Lanorris Sellers,South Carolina,SEC,321.0,2311.0,18.0,61.99,2.49
+2026,Deuce Bailey,Coastal Carolina,Sun Belt,320.0,2507.0,21.0,57.5,3.44
+2026,Tayven Jackson,North Texas,American Athletic,319.0,2996.0,23.0,69.59,1.88
+2026,Byrum Brown,Auburn,SEC,318.0,2166.0,16.0,65.72,2.83
+2026,Giovanni Lopez,Wake Forest,ACC,316.0,3123.0,25.0,66.46,0.63
+2026,Kalieb Osborne,UConn,FBS Independents,313.0,2809.0,20.0,59.74,1.92
+2026,Baylor Hayes,Tulsa,American Athletic,312.0,2492.0,22.0,66.03,1.28
+2026,Keelon Russell,Alabama,SEC,309.0,2696.0,22.0,66.67,2.27
+2026,JC French,Cincinnati,Big 12,308.0,2395.0,19.0,66.56,1.3
+2026,Nathan Hayes,North Dakota State,Mountain West,307.0,2268.0,19.0,61.56,3.26
+2026,Jackson Arnold,UNLV,Mountain West,305.0,2375.0,20.0,58.69,2.3
+2026,Jason Wright,Buffalo,Mid-American,304.0,1820.0,13.0,47.37,2.3
+2026,Dru Deshields,Kent State,Mid-American,304.0,2048.0,11.0,54.93,3.29
+2026,Conner Weigman,Houston,Big 12,299.0,2551.0,25.0,65.55,1.0
+2026,Isaiah Marshall,Kansas,Big 12,298.0,2250.0,13.0,59.06,3.36
+2026,Gunner Stockton,Georgia,SEC,294.0,2878.0,27.0,73.47,1.36
+2026,Mason McKenzie,Boston College,ACC,292.0,1865.0,12.0,54.79,3.77
+2026,Ryder Burton,UAB,American Athletic,291.0,1857.0,7.0,52.58,3.09
+2026,Billy Edwards,North Carolina,ACC,288.0,2246.0,18.0,65.28,2.08
+2026,Marcel Reed,Texas A&M,SEC,287.0,1710.0,8.0,55.75,3.14
+2026,Alberto Mendoza,Georgia Tech,ACC,287.0,2123.0,11.0,67.6,2.44
+2026,Jaylen Raynor,Iowa State,Big 12,286.0,2239.0,14.0,59.79,2.45
+2026,Noah Kim,Eastern Michigan,Mid-American,285.0,1678.0,11.0,59.3,1.4
+2026,Beau Pribula,Virginia,ACC,282.0,2141.0,19.0,65.6,1.06
+2026,Dylan Raiola,Oregon,Big Ten,282.0,2143.0,17.0,64.89,0.71
+2026,Brock Glenn,Western Kentucky,Conference USA,279.0,1659.0,11.0,57.71,1.43
+2026,Landyn Locke,Sam Houston,Conference USA,276.0,1869.0,14.0,63.04,2.17
+2026,Will Crowder,Troy,Sun Belt,275.0,1660.0,11.0,57.09,2.91
+2026,Steven Angeli,Syracuse,ACC,274.0,1885.0,10.0,56.93,2.19
+2026,Deshawn Purdie,Liberty,Conference USA,265.0,2586.0,16.0,64.91,0.38
+2026,Henry Belin IV,Missouri State,Conference USA,265.0,1906.0,12.0,62.64,2.26
+2026,Blake Baker,Louisiana Tech,Sun Belt,264.0,2418.0,22.0,71.97,1.52
+2026,Hank Brown,Iowa,Big Ten,263.0,1815.0,11.0,65.02,1.52
+2026,Jackson Sharman,Sacramento State,Mid-American,259.0,1487.0,9.0,55.98,2.32
+2026,D'Wayne' Winfield,Louisiana,Sun Belt,259.0,2009.0,13.0,66.41,2.32
+2026,Hauss Hejny,Colorado State,Pac-12,258.0,2262.0,20.0,65.12,1.94
+2026,Josh Hoover,Indiana,Big Ten,254.0,2380.0,25.0,61.42,0.79
+2026,Broc Lowry,Western Michigan,Mid-American,249.0,1766.0,13.0,63.05,2.01
+2026,Camden Coleman,James Madison,Sun Belt,249.0,1883.0,17.0,62.65,1.61
+2026,Isaac Wilson,Colorado,Big 12,247.0,2057.0,13.0,62.75,4.86
+2026,Ty Dieffenbach,UCLA,Big Ten,245.0,1771.0,10.0,57.14,3.27
+2026,Trey Hedden,New Mexico State,Conference USA,243.0,1727.0,15.0,53.09,4.94
+2026,Tait Reynolds,Clemson,ACC,240.0,1451.0,3.0,64.58,1.67
+2026,Rickie Collins,Kennesaw State,Conference USA,236.0,1672.0,7.0,69.92,2.97
+2026,Michael Hawkins Jr.,West Virginia,Big 12,233.0,2258.0,14.0,57.08,1.29
+2026,Alessio Milivojevic,Michigan State,Big Ten,229.0,1559.0,7.0,65.07,1.31
+2026,Jay Kastantin,Bowling Green,Mid-American,225.0,1567.0,11.0,66.67,3.56
+2026,Colton Joseph,Wisconsin,Big Ten,225.0,1699.0,12.0,57.78,3.11
+2026,Conner Harrell,Charlotte,American Athletic,221.0,1571.0,10.0,63.8,1.81
+2026,Aidan Armenta,UL Monroe,Sun Belt,221.0,1483.0,9.0,61.54,2.26
+2026,Trace Johnson,Tulane,American Athletic,220.0,1527.0,9.0,60.45,4.55
+2026,Aaron Philo,Florida,SEC,218.0,1854.0,9.0,71.1,2.29
+2026,Emory Williams,East Carolina,American Athletic,214.0,1240.0,9.0,62.15,2.34
+2026,Carlos Del Rio-Wilson,Marshall,Sun Belt,210.0,1468.0,9.0,60.48,2.38
+2026,Will Hammond,Texas Tech,Big 12,207.0,1570.0,6.0,68.12,2.9
+2026,Aidan Chiles,Northwestern,Big Ten,202.0,1898.0,13.0,68.81,0.5
+2026,Landy Lyddy,Southern Miss,Sun Belt,201.0,1326.0,8.0,57.71,1.99
+2026,Luke Fahey,Ohio State,Big Ten,196.0,1536.0,13.0,61.73,2.55
+2026,Jaxon Potter,Old Dominion,Sun Belt,195.0,1172.0,2.0,61.03,4.62
+2026,Brayden Roggow,Akron,Mid-American,192.0,1343.0,7.0,58.33,5.21
+2026,Julian Sayin,Ohio State,Big Ten,192.0,2007.0,19.0,68.23,2.08
+2026,Avery Johnson,Kansas State,Big 12,187.0,1301.0,10.0,63.1,1.6
+2026,Stone Saunders,San Diego State,Pac-12,185.0,1155.0,4.0,50.27,3.78
+2026,Jake Fette,Arizona State,Big 12,185.0,1208.0,7.0,57.84,0.0
+2026,George MacIntyre,Tennessee,SEC,184.0,1206.0,5.0,66.3,2.17
+2026,Keyone Jenkins,UCF,Big 12,184.0,1237.0,12.0,67.93,2.17
+2026,AJ Surace,Rutgers,Big Ten,182.0,1207.0,12.0,52.75,4.4
+2026,Michael Van Buren Jr.,South Florida,American Athletic,181.0,1273.0,6.0,64.09,0.0
+2026,Tyler Hughes,Wyoming,Mountain West,181.0,1238.0,6.0,62.43,3.87
+2026,Owen Eshelman,Washington State,Pac-12,179.0,1064.0,4.0,65.36,1.68
+2026,Caden Pinnick,Washington State,Pac-12,178.0,952.0,3.0,61.8,2.81
+2026,Grady Brosterhous,Utah State,Pac-12,178.0,1120.0,7.0,55.62,3.37
+2026,Nick Poulos,Ohio,Mid-American,177.0,1354.0,9.0,57.63,1.13
+2026,Ayden Pereira,Georgia State,Sun Belt,176.0,1232.0,14.0,59.66,2.84
+2026,Bryce Underwood,Michigan,Big Ten,173.0,1163.0,6.0,54.34,4.05
+2026,Cutter Boley,Arizona State,Big 12,173.0,1360.0,13.0,60.69,2.89
+2026,Alonza Barnett,UCF,Big 12,171.0,1354.0,10.0,61.99,2.34
+2026,McCae Hillstead,Utah State,Pac-12,171.0,1257.0,6.0,57.31,2.92
+2026,Ajani Sheppard,Temple,American Athletic,170.0,1330.0,9.0,56.47,1.76
+2026,Cameran Brown,Georgia State,Sun Belt,168.0,1356.0,14.0,65.48,3.57
+2026,Raymond Moore III,UTEP,Mountain West,168.0,916.0,5.0,57.14,2.98
+2026,William Watson III,Massachusetts,Mid-American,167.0,1349.0,9.0,68.86,1.2
+2026,Mitch Griffis,East Carolina,American Athletic,166.0,970.0,6.0,54.22,3.01
+2026,Kamario Taylor,Mississippi State,SEC,159.0,1460.0,17.0,65.41,2.52
+2026,Cibastian Broughton,Akron,Mid-American,159.0,1142.0,8.0,67.92,1.89
+2026,AJ Bianco,Nevada,Mountain West,157.0,867.0,5.0,51.59,3.18
+2026,Jared Hollins,South Alabama,Sun Belt,156.0,1195.0,9.0,52.56,2.56
+2026,Luke Kromenhoek,South Florida,American Athletic,156.0,1111.0,5.0,66.03,0.64
+2026,Landon Varnes,Kennesaw State,Conference USA,155.0,1119.0,7.0,63.87,0.65
+2026,Bishop Davenport,South Alabama,Sun Belt,155.0,1260.0,6.0,64.52,1.29
+2026,Rodney Tisdale Jr.,Western Kentucky,Conference USA,154.0,1113.0,5.0,69.48,1.95
+2026,Thomas Castellanos,Texas Tech,Big 12,153.0,1565.0,20.0,59.48,1.96
+2026,Holden Geriner,Pittsburgh,ACC,152.0,966.0,4.0,58.55,2.63
+2026,Ksaan Farrar,Colorado State,Pac-12,152.0,996.0,6.0,61.18,1.32
+2026,Jadyn Glasser,Central Michigan,Mid-American,152.0,992.0,7.0,59.21,3.29
+2026,Jayden Denegal,San Diego State,Pac-12,150.0,896.0,7.0,54.67,3.33
+2026,Luke Moga,New Mexico,Mountain West,150.0,973.0,8.0,59.33,1.33
+2026,Mason Heintschel,Pittsburgh,ACC,148.0,1304.0,14.0,66.22,0.68
+2026,John White,Southern Miss,Sun Belt,148.0,1069.0,7.0,57.43,3.38
+2026,Parker Puckett,Mississippi State,SEC,140.0,891.0,4.0,66.43,2.86
+2026,Toa Faavae,New Mexico,Mountain West,135.0,1078.0,7.0,58.52,5.93
+2026,Caleb Heavner,Miami (OH),Mid-American,133.0,808.0,4.0,51.88,3.01
+2026,Jackson Brousseau,California,ACC,132.0,765.0,4.0,62.88,0.0
+2026,Austin Carlisle,UL Monroe,Sun Belt,132.0,780.0,6.0,67.42,4.55
+2026,Dylan Lonergan,Rutgers,Big Ten,127.0,1066.0,10.0,58.27,4.72
+2026,Cole Gonzales,Charlotte,American Athletic,127.0,802.0,3.0,62.2,5.51
+2026,Quinn Henicle,Old Dominion,Sun Belt,126.0,861.0,7.0,57.94,3.17
+2026,JC Evans,James Madison,Sun Belt,125.0,1056.0,11.0,71.2,1.6
+2026,Jackson Gutierrez,Navy,American Athletic,123.0,1268.0,13.0,52.85,1.63
+2026,Zion Turner,Marshall,Sun Belt,123.0,810.0,3.0,59.35,4.07
+2026,Kadin Semonza,Tulane,American Athletic,119.0,804.0,4.0,53.78,1.68
+2026,Malachi Nelson,Syracuse,ACC,119.0,945.0,4.0,55.46,4.2
+2026,Adam Damante,New Mexico State,Conference USA,118.0,638.0,4.0,57.63,3.39
+2026,Nico Iamaleava,UCLA,Big Ten,116.0,982.0,4.0,62.07,3.45
+2026,Tramell Jones Jr.,Florida,SEC,115.0,721.0,4.0,65.22,5.22
+2026,Maalik Murphy,Oregon State,Pac-12,113.0,1086.0,7.0,76.99,2.65
+2026,Cale Hellums,Army,American Athletic,111.0,642.0,6.0,54.05,3.6
+2026,Faizon Brandon,Tennessee,SEC,109.0,732.0,9.0,58.72,1.83
+2026,Skyler Locklear,Missouri State,Conference USA,108.0,788.0,4.0,65.74,1.85
+2026,Trey Kukuk,Louisiana Tech,Sun Belt,107.0,735.0,6.0,65.42,1.87
+2026,Nicco Marchiol,Northwestern,Big Ten,107.0,708.0,5.0,64.49,0.93
+2026,Tommy Carr,Michigan,Big Ten,106.0,686.0,2.0,63.21,2.83
+2026,Jaxon Smolik,Temple,American Athletic,104.0,612.0,7.0,54.81,3.85
+2026,Corey Dailey,Pittsburgh,ACC,104.0,675.0,5.0,49.04,6.73
+2026,David McComb,Miami (OH),Mid-American,103.0,1120.0,7.0,63.11,0.97
+2026,Brogan McCaughey,Eastern Michigan,Mid-American,103.0,504.0,2.0,63.11,1.94
+2026,Logan Inagawa,Massachusetts,Mid-American,102.0,525.0,4.0,49.02,2.94
