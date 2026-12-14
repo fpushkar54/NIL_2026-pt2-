@@ -20,29 +20,49 @@ def _weighted(norms: dict, weights: dict) -> float:
 
 def calculate_qb_pvm(passing_yards: float, passing_tds: float,
                      completion_pct: float, int_pct: float,
+                     rushing_yards: float = 0.0, rushing_tds: float = 0.0,
                      weights: dict | None = None,
                      volume: float | None = None,
                      season: int | None = None) -> tuple[float, dict]:
     norms = percentile_norms(
         "QB",
-        {"passing_yards": passing_yards, "passing_tds": passing_tds,
-         "completion_pct": completion_pct, "int_pct": int_pct},
+        {
+            "passing_yards": passing_yards,
+            "passing_tds": passing_tds,
+            "completion_pct": completion_pct,
+            "int_pct": int_pct,
+            "rushing_yards": rushing_yards,
+            "rushing_tds": rushing_tds,
+        },
         volume,
         season=season,
-    ) or normalize_qb(passing_yards, passing_tds, completion_pct, int_pct)
+    ) or normalize_qb(
+        passing_yards, passing_tds, completion_pct, int_pct,
+        rushing_yards=rushing_yards, rushing_tds=rushing_tds,
+    )
     return _weighted(norms, weights or QB_WEIGHTS), norms
 
 
 def calculate_rb_pvm(rushing_yards: float, rushing_tds: float, ypc: float,
+                     receiving_yards: float = 0.0, receptions: float = 0.0,
                      weights: dict | None = None,
                      volume: float | None = None,
                      season: int | None = None) -> tuple[float, dict]:
     norms = percentile_norms(
         "RB",
-        {"rushing_yards": rushing_yards, "rushing_tds": rushing_tds, "ypc": ypc},
+        {
+            "rushing_yards": rushing_yards,
+            "rushing_tds": rushing_tds,
+            "ypc": ypc,
+            "receiving_yards": receiving_yards,
+            "receptions": receptions,
+        },
         volume,
         season=season,
-    ) or normalize_rb(rushing_yards, rushing_tds, ypc)
+    ) or normalize_rb(
+        rushing_yards, rushing_tds, ypc,
+        receiving_yards=receiving_yards, receptions=receptions,
+    )
     return _weighted(norms, weights or RB_WEIGHTS), norms
 
 

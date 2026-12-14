@@ -60,6 +60,12 @@ def render_rb():
                 help="Yards per carry average (range: 2.0 – 8.0)",
                 key="rb_ypc",
             )
+            receiving_yards = st.number_input(
+                "Receiving Yards",
+                min_value=0, max_value=1500, value=220, step=15,
+                help="Season receiving yards (range: 0 – 800+)",
+                key="rb_rec_yards",
+            )
 
         with col2:
             rushing_tds = st.number_input(
@@ -67,6 +73,12 @@ def render_rb():
                 min_value=0, max_value=40, value=12, step=1,
                 help="Season rushing touchdowns (range: 0 – 25)",
                 key="rb_tds",
+            )
+            receptions = st.number_input(
+                "Receptions",
+                min_value=0, max_value=120, value=25, step=1,
+                help="Season receptions (range: 0 – 70+)",
+                key="rb_receptions",
             )
 
         st.markdown("<div style='height:12px;'></div>", unsafe_allow_html=True)
@@ -100,9 +112,11 @@ def render_rb():
         with st.expander("Model Weights", expanded=False):
             st.markdown("""
 <div style="font-size:13px; color:#4a4035; line-height:2.0;">
-    <b>Rushing Yards</b> — 35%<br>
-    <b>Rushing TDs</b> — 30%<br>
-    <b>Yards Per Carry</b> — 35%
+    <b>Rushing Yards</b> — 28%<br>
+    <b>Rushing TDs</b> — 24%<br>
+    <b>Yards Per Carry</b> — 26%<br>
+    <b>Receiving Yards</b> — 12%<br>
+    <b>Receptions</b> — 10%
 </div>
 """, unsafe_allow_html=True)
 
@@ -117,7 +131,11 @@ def render_rb():
             st.warning("Please enter a player name.")
             return
 
-        raw_score, norms = calculate_rb_pvm(rushing_yards, rushing_tds, ypc, season=season_choice)
+        raw_score, norms = calculate_rb_pvm(
+            rushing_yards, rushing_tds, ypc,
+            receiving_yards=receiving_yards, receptions=receptions,
+            season=season_choice,
+        )
         sched     = apply_schedule(raw_score, team_choice, season_choice)
         pvm_score = sched["score"]
         tier    = classify_tier(pvm_score)
@@ -135,6 +153,8 @@ def render_rb():
                 "Rushing Yards":   rushing_yards,
                 "Rushing TDs":     rushing_tds,
                 "Yards Per Carry": f"{ypc:.1f}",
+                "Receiving Yards": receiving_yards,
+                "Receptions":      receptions,
             },
         }
         st.session_state.page = "results"

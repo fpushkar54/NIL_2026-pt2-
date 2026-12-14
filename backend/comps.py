@@ -18,10 +18,20 @@ WEIGHTS = {"QB": QB_WEIGHTS, "RB": RB_WEIGHTS, "WR": WR_WEIGHTS}   # same weight
 def _summary(position: str, r) -> str:
     """One-line stat summary for a comp, in the player's original numbers."""
     if position == "QB":
-        return (f"{r['passing_yards']:,.0f} yds · {r['passing_tds']:.0f} TD · "
-                f"{r['completion_pct']:.1f}% comp · {r['int_pct']:.1f}% INT")
+        rush_yds = float(r.get("rushing_yards", 0.0) or 0.0)
+        rush_tds = float(r.get("rushing_tds", 0.0) or 0.0)
+        return (
+            f"{r['passing_yards']:,.0f} pass yds · {r['passing_tds']:.0f} pass TD · "
+            f"{r['completion_pct']:.1f}% comp · {r['int_pct']:.1f}% INT · "
+            f"{rush_yds:,.0f} rush yds ({rush_tds:.0f} rush TD)"
+        )
     if position == "RB":
-        return f"{r['rushing_yards']:,.0f} yds · {r['rushing_tds']:.0f} TD · {r['ypc']:.1f} YPC"
+        rec = float(r.get("receptions", 0.0) or 0.0)
+        rec_yds = float(r.get("receiving_yards", 0.0) or 0.0)
+        return (
+            f"{r['rushing_yards']:,.0f} rush yds · {r['rushing_tds']:.0f} TD · "
+            f"{r['ypc']:.1f} YPC · {rec:.0f} rec ({rec_yds:,.0f} rec yds)"
+        )
     return (f"{r['receptions']:.0f} rec · {r['receiving_yards']:,.0f} yds · "
             f"{r['receiving_tds']:.0f} TD · {r['ypr']:.1f} YPR")
 

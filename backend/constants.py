@@ -23,30 +23,38 @@ POSITION_COLORS = {
 
 # ── QB normalization ranges ───────────────────
 QB_RANGES = {
-    "passing_yards": {"min": 0,   "max": 5000},
-    "passing_tds":   {"min": 0,   "max": 50},
-    "completion_pct":{"min": 40,  "max": 80},
-    "int_pct":       {"min": 0,   "max": 10},
+    "passing_yards":  {"min": 0,    "max": 5000},
+    "passing_tds":    {"min": 0,    "max": 50},
+    "completion_pct": {"min": 40,   "max": 80},
+    "int_pct":        {"min": 0,    "max": 10},
+    "rushing_yards":  {"min": 0,    "max": 1200},
+    "rushing_tds":    {"min": 0,    "max": 15},
 }
 
 QB_WEIGHTS = {
-    "passing_yards":  0.35,
-    "passing_tds":    0.35,
-    "completion_pct": 0.20,
-    "int_pct":        0.10,   # inverted
+    "passing_yards":  0.28,
+    "passing_tds":    0.28,
+    "completion_pct": 0.16,
+    "int_pct":        0.08,   # inverted
+    "rushing_yards":  0.12,
+    "rushing_tds":    0.08,
 }
 
 # ── RB normalization ranges ───────────────────
 RB_RANGES = {
-    "rushing_yards": {"min": 0,   "max": 2000},
-    "rushing_tds":   {"min": 0,   "max": 25},
-    "ypc":           {"min": 2.0, "max": 8.0},
+    "rushing_yards":   {"min": 0,    "max": 2000},
+    "rushing_tds":     {"min": 0,    "max": 25},
+    "ypc":             {"min": 2.0,  "max": 8.0},
+    "receiving_yards": {"min": 0,    "max": 800},
+    "receptions":      {"min": 0,    "max": 70},
 }
 
 RB_WEIGHTS = {
-    "rushing_yards": 0.35,
-    "rushing_tds":   0.30,
-    "ypc":           0.35,
+    "rushing_yards":   0.28,
+    "rushing_tds":     0.24,
+    "ypc":             0.26,
+    "receiving_yards": 0.12,
+    "receptions":      0.10,
 }
 
 # ── WR normalization ranges ───────────────────

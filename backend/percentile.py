@@ -27,13 +27,19 @@ MIN_REFERENCE_ROWS = 30   # below this, a percentile scale isn't trustworthy
 SPECS = {
     "QB": {
         "file": "qb_stats.csv", "volume": "attempts", "k": 100,
-        "stats": ["passing_yards", "passing_tds", "completion_pct", "int_pct"],
+        "stats": [
+            "passing_yards", "passing_tds", "completion_pct", "int_pct",
+            "rushing_yards", "rushing_tds",
+        ],
         "rates": ["completion_pct", "int_pct"],
         "invert": {"int_pct"},          # fewer interceptions = better
     },
     "RB": {
         "file": "rb_stats.csv", "volume": "carries", "k": 75,
-        "stats": ["rushing_yards", "rushing_tds", "ypc"],
+        "stats": [
+            "rushing_yards", "rushing_tds", "ypc",
+            "receiving_yards", "receptions",
+        ],
         "rates": ["ypc"],
         "invert": set(),
     },
@@ -61,6 +67,9 @@ def _load(position: str, mtime: float):
     """Build the reference once per file change: per-season averages/spreads and the pooled z-scores."""
     spec = SPECS[position]
     original = pd.read_csv(DATA_DIR / spec["file"])
+    for c in spec["stats"]:
+        if c not in original.columns:
+            original[c] = 0.0
     df = original.dropna(subset=spec["stats"] + [spec["volume"]]).copy()
     if len(df) < MIN_REFERENCE_ROWS:
         return None

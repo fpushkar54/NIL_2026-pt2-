@@ -60,6 +60,12 @@ def render_qb():
                 help="Completion percentage (range: 40 – 80%)",
                 key="qb_comp",
             )
+            rushing_yards = st.number_input(
+                "Rushing Yards",
+                min_value=0, max_value=2500, value=250, step=25,
+                help="Season rushing yards (range: 0 – 1,200+)",
+                key="qb_rush_yards",
+            )
 
         with col2:
             passing_tds = st.number_input(
@@ -73,6 +79,12 @@ def render_qb():
                 min_value=0.0, max_value=15.0, value=2.5, step=0.1,
                 help="Interception percentage – lower is better (range: 0 – 10%)",
                 key="qb_int",
+            )
+            rushing_tds = st.number_input(
+                "Rushing TDs",
+                min_value=0, max_value=30, value=3, step=1,
+                help="Season rushing touchdowns (range: 0 – 15)",
+                key="qb_rush_tds",
             )
 
         st.markdown("<div style='height:12px;'></div>", unsafe_allow_html=True)
@@ -107,10 +119,12 @@ def render_qb():
         with st.expander("Model Weights", expanded=False):
             st.markdown("""
 <div style="font-size:13px; color:#4a4035; line-height:2.0;">
-    <b>Passing Yards</b> — 35%<br>
-    <b>Passing TDs</b> — 35%<br>
-    <b>Completion %</b> — 20%<br>
-    <b>INT %</b> — 10% <em>(inverted)</em>
+    <b>Passing Yards</b> — 28%<br>
+    <b>Passing TDs</b> — 28%<br>
+    <b>Completion %</b> — 16%<br>
+    <b>INT %</b> — 8% <em>(inverted)</em><br>
+    <b>Rushing Yards</b> — 12%<br>
+    <b>Rushing TDs</b> — 8%
 </div>
 """, unsafe_allow_html=True)
 
@@ -126,7 +140,10 @@ def render_qb():
             return
 
         raw_score, norms = calculate_qb_pvm(
-            passing_yards, passing_tds, completion_pct, int_pct, season=season_choice)
+            passing_yards, passing_tds, completion_pct, int_pct,
+            rushing_yards=rushing_yards, rushing_tds=rushing_tds,
+            season=season_choice,
+        )
         sched     = apply_schedule(raw_score, team_choice, season_choice)
         pvm_score = sched["score"]
         tier    = classify_tier(pvm_score)
@@ -145,6 +162,8 @@ def render_qb():
                 "Passing TDs":    passing_tds,
                 "Completion %":   f"{completion_pct:.1f}%",
                 "INT %":          f"{int_pct:.1f}%",
+                "Rushing Yards":  rushing_yards,
+                "Rushing TDs":    rushing_tds,
             },
         }
         st.session_state.page = "results"

@@ -113,6 +113,33 @@ def finalize(out: pd.DataFrame, volume_col: str, minimum: int) -> pd.DataFrame:
 
 
 # ── Per-position builders ─────────────────────────────────────
+def _merge_extra_stats(
+    base_df: pd.DataFrame,
+    year: int,
+    category: str,
+    col_map: dict[str, tuple[str, ...]],
+) -> pd.DataFrame:
+    """Left-merge extra statType columns (e.g., QB rushing, RB receiving) by playerId."""
+    extra = fetch_stat_table(year, category)
+    if extra.empty:
+        for target_col in col_map:
+            base_df[target_col] = 0.0
+        return base_df
+
+    keep = {"playerId": base_df["playerId"]}
+    for target_col, candidates in col_map.items():
+        found = next((c for c in candidates if c in extra.columns), None)
+        keep[target_col] = (
+            pd.to_numeric(extra[found], errors="coerce").fillna(0.0) if found else 0.0
+        )
+
+    extra_slim = pd.DataFrame(keep).drop_duplicates("playerId")
+    merged = base_df.merge(extra_slim, on="playerId", how="left")
+    for target_col in col_map:
+        merged[target_col] = pd.to_numeric(merged[target_col], errors="coerce").fillna(0.0)
+    return merged
+
+
 def build_qb(year: int) -> pd.DataFrame:
     stats = fetch_stat_table(year, "passing")
     if stats.empty:
@@ -120,6 +147,7 @@ def build_qb(year: int) -> pd.DataFrame:
     pos = fetch_positions(year, "QB")
     df = stats.merge(pos, on="playerId", how="inner")
     out = pd.DataFrame({
+        "playerId": df["playerId"],
         "season": year,
         "player": df["player"],
         "team": df["team"],
@@ -131,7 +159,12 @@ def build_qb(year: int) -> pd.DataFrame:
     comp = col(df, "COMPLETIONS", "COMP", "CMP")
     out["completion_pct"] = (comp / out["attempts"] * 100).round(2)
     out["int_pct"] = (col(df, "INT") / out["attempts"] * 100).round(2)
-    return finalize(out, "attempts", MIN_QB_ATTEMPTS)
+    out = _merge_extra_stats(out, year, "rushing", {
+        "rushing_yards": ("YDS",),
+        "rushing_tds": ("TD",),
+    })
+    finalized = finalize(out, "attempts", MIN_QB_ATTEMPTS)
+    return finalized.drop(columns=["playerId"], errors="ignore")
 
 
 def build_rb(year: int) -> pd.DataFrame:
@@ -141,6 +174,7 @@ def build_rb(year: int) -> pd.DataFrame:
     pos = fetch_positions(year, "RB")
     df = stats.merge(pos, on="playerId", how="inner")
     out = pd.DataFrame({
+        "playerId": df["playerId"],
         "season": year,
         "player": df["player"],
         "team": df["team"],
@@ -150,7 +184,12 @@ def build_rb(year: int) -> pd.DataFrame:
         "rushing_tds": col(df, "TD"),
     })
     out["ypc"] = (out["rushing_yards"] / out["carries"]).round(2)
-    return finalize(out, "carries", MIN_RB_CARRIES)
+    out = _merge_extra_stats(out, year, "receiving", {
+        "receptions": ("REC",),
+        "receiving_yards": ("YDS",),
+    })
+    finalized = finalize(out, "carries", MIN_RB_CARRIES)
+    return finalized.drop(columns=["playerId"], errors="ignore")
 
 
 def build_wr(year: int) -> pd.DataFrame:
