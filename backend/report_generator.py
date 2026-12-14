@@ -316,8 +316,14 @@ def generate_pdf_report(result: dict) -> bytes:
         ]),
     )
 
-    raw_vals = list(inputs.values())
-    norm_items = list(norms.items())
+    keyed_inputs = {}
+    for k, v in (inputs or {}).items():
+        keyed_inputs[str(k)] = v
+        canon_k = str(k).strip().lower().replace(" ", "_").replace("%", "pct")
+        keyed_inputs[canon_k] = v
+
+    raw_vals = list((inputs or {}).values())
+    norm_items = list((norms or {}).items())
     stat_rows = [
         [Paragraph("Stat Breakdown", S["sec"]), Paragraph("", S["sec"]), Paragraph("", S["sec"])],
         [Paragraph("Metric", S["th"]), Paragraph("Raw", S["th"]), Paragraph("Norm", S["th"])],
@@ -326,8 +332,18 @@ def generate_pdf_report(result: dict) -> bytes:
     chart_vals: list[float] = []
 
     for idx, (nk, nv) in enumerate(norm_items):
-        raw_src = inputs.get(nk) if nk in inputs else (raw_vals[idx] if idx < len(raw_vals) else None)
+        canon_nk = str(nk).strip().lower().replace(" ", "_").replace("%", "pct")
+        if nk in keyed_inputs:
+            raw_src = keyed_inputs[nk]
+        elif canon_nk in keyed_inputs:
+            raw_src = keyed_inputs[canon_nk]
+        elif idx < len(raw_vals):
+            raw_src = raw_vals[idx]
+        else:
+            raw_src = 0
         raw = _fmt_raw(raw_src)
+        if raw == "—":
+            raw = "0"
         lbl = LABEL_MAP.get(nk, nk.replace("_", " ").title())
         f_nv = float(nv or 0.0)
         chart_labels.append(lbl)
