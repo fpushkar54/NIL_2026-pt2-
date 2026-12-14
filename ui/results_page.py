@@ -114,7 +114,6 @@ def render_results():
                 use_container_width=True,
                 config={"displayModeBar": False},
             )
-            st.markdown('</div>', unsafe_allow_html=True)
 
     with col_radar:
         st.markdown("""
@@ -130,7 +129,6 @@ def render_results():
                 use_container_width=True,
                 config={"displayModeBar": False},
             )
-            st.markdown('</div>', unsafe_allow_html=True)
 
     # ── Stat Breakdown ───────────────────────
     st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
@@ -179,7 +177,6 @@ def render_results():
             label = label_map.get(norm_key, norm_key)
             with cols[i % 2]:
                 stat_row(label, raw, norm_val, position)
-        st.markdown('</div>', unsafe_allow_html=True)
 
     # ── Tier + NIL Section ───────────────────
     st.markdown("<div style='height:8px;'></div>", unsafe_allow_html=True)
