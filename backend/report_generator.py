@@ -51,72 +51,65 @@ def _styles() -> dict[str, ParagraphStyle]:
         "sec": ParagraphStyle(
             "sec",
             fontName="Helvetica-Bold",
-            fontSize=8,
+            fontSize=9.0,
             textColor=white,
-            leading=10,
-        ),
-        "title": ParagraphStyle(
-            "title",
-            fontName="Helvetica-Bold",
-            fontSize=12,
-            textColor=white,
-            leading=14,
-        ),
-        "sub": ParagraphStyle(
-            "sub",
-            fontName="Helvetica",
-            fontSize=8,
-            textColor=HexColor("#dce8e1"),
-            leading=10,
+            leading=11.5,
         ),
         "k": ParagraphStyle(
             "k",
             fontName="Helvetica-Bold",
-            fontSize=7.5,
+            fontSize=8.8,
             textColor=INK,
-            leading=10,
+            leading=11.5,
         ),
         "v": ParagraphStyle(
             "v",
             fontName="Helvetica",
-            fontSize=7.5,
+            fontSize=8.8,
             textColor=INK,
-            leading=10,
+            leading=11.5,
         ),
         "v_em": ParagraphStyle(
             "v_em",
             fontName="Helvetica-Bold",
-            fontSize=8,
+            fontSize=9.2,
             textColor=EMERALD,
-            leading=10.5,
+            leading=12.0,
         ),
         "v_co": ParagraphStyle(
             "v_co",
             fontName="Helvetica-Bold",
-            fontSize=8,
+            fontSize=9.2,
             textColor=COPPER,
-            leading=10.5,
+            leading=12.0,
         ),
         "th": ParagraphStyle(
             "th",
             fontName="Helvetica-Bold",
-            fontSize=7.2,
+            fontSize=8.4,
             textColor=INK,
-            leading=9.5,
+            leading=11.0,
         ),
         "td": ParagraphStyle(
             "td",
             fontName="Helvetica",
-            fontSize=7.2,
+            fontSize=8.5,
             textColor=INK,
-            leading=9.5,
+            leading=11.0,
         ),
         "td_num": ParagraphStyle(
             "td_num",
             fontName="Helvetica-Bold",
-            fontSize=7.2,
+            fontSize=8.5,
             textColor=EMERALD,
-            leading=9.5,
+            leading=11.0,
+        ),
+        "note_body": ParagraphStyle(
+            "note_body",
+            fontName="Helvetica",
+            fontSize=8.4,
+            textColor=INK,
+            leading=11.2,
         ),
     }
 
@@ -125,8 +118,7 @@ def _make_radar_png(labels: list[str], values: list[float], pvm: float) -> Bytes
     buf = BytesIO()
     n = len(labels)
     if n < 3:
-        # Fallback horizontal bar if fewer than 3 metrics
-        fig, ax = plt.subplots(figsize=(4.6, 2.5), dpi=220)
+        fig, ax = plt.subplots(figsize=(4.6, 2.4), dpi=220)
         fig.patch.set_facecolor(CREAM_HEX)
         ax.set_facecolor(CREAM_HEX)
         y_pos = np.arange(max(1, n))
@@ -150,7 +142,7 @@ def _make_radar_png(labels: list[str], values: list[float], pvm: float) -> Bytes
     angles_closed = angles + angles[:1]
     vals_closed = vals + vals[:1]
 
-    fig = plt.figure(figsize=(4.6, 2.55), dpi=220)
+    fig = plt.figure(figsize=(4.6, 2.45), dpi=220)
     fig.patch.set_facecolor(CREAM_HEX)
     ax = fig.add_subplot(111, polar=True)
     ax.set_facecolor(CREAM_ALT_HEX)
@@ -165,7 +157,7 @@ def _make_radar_png(labels: list[str], values: list[float], pvm: float) -> Bytes
     ax.set_xticklabels(labels, fontsize=7.2, fontweight="bold", color=INK_HEX)
     ax.grid(color=RULE_HEX, linewidth=0.6)
     ax.spines["polar"].set_color(RULE_HEX)
-    ax.set_title(f"Skill Profile Radar  ·  PVM {pvm:.3f}", fontsize=8.5, fontweight="bold", color=EMERALD_HEX, pad=12)
+    ax.set_title(f"Skill Profile Radar  ·  PVM {pvm:.3f}", fontsize=8.5, fontweight="bold", color=EMERALD_HEX, pad=11)
 
     fig.tight_layout(pad=0.4)
     fig.savefig(buf, format="png", facecolor=CREAM_HEX)
@@ -176,7 +168,7 @@ def _make_radar_png(labels: list[str], values: list[float], pvm: float) -> Bytes
 
 def _make_bars_png(labels: list[str], values: list[float]) -> BytesIO:
     buf = BytesIO()
-    fig, ax = plt.subplots(figsize=(4.6, 2.55), dpi=220)
+    fig, ax = plt.subplots(figsize=(4.6, 2.45), dpi=220)
     fig.patch.set_facecolor(CREAM_HEX)
     ax.set_facecolor(CREAM_ALT_HEX)
 
@@ -233,17 +225,17 @@ def generate_pdf_report(result: dict) -> bytes:
     doc = SimpleDocTemplate(
         buffer,
         pagesize=landscape(letter),
-        leftMargin=0.45 * inch,
-        rightMargin=0.45 * inch,
-        topMargin=0.45 * inch,
-        bottomMargin=0.40 * inch,
+        leftMargin=0.42 * inch,
+        rightMargin=0.42 * inch,
+        topMargin=0.40 * inch,
+        bottomMargin=0.36 * inch,
         title="NIL Scouting Worksheet",
         author="NIL Valuation Engine",
     )
-    total_w = PAGE_W - 0.90 * inch
-    left_w = total_w * 0.44
+    total_w = PAGE_W - 0.84 * inch
+    left_w = total_w * 0.47
     gap_w = total_w * 0.02
-    right_w = total_w * 0.54
+    right_w = total_w * 0.51
 
     def draw_bg(canvas, _doc):
         canvas.saveState()
@@ -264,16 +256,16 @@ def generate_pdf_report(result: dict) -> bytes:
     ]
     info_tbl = Table(
         info_rows,
-        colWidths=[left_w * 0.40, left_w * 0.60],
+        colWidths=[left_w * 0.36, left_w * 0.64],
         style=TableStyle([
             ("BACKGROUND", (0, 0), (-1, 0), EMERALD),
             ("SPAN", (0, 0), (-1, 0)),
-            ("TOPPADDING", (0, 0), (-1, 0), 4),
-            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
-            ("LEFTPADDING", (0, 0), (-1, -1), 6),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-            ("TOPPADDING", (0, 1), (-1, -1), 3),
-            ("BOTTOMPADDING", (0, 1), (-1, -1), 3),
+            ("TOPPADDING", (0, 0), (-1, 0), 4.5),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4.5),
+            ("LEFTPADDING", (0, 0), (-1, -1), 7),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+            ("TOPPADDING", (0, 1), (-1, -1), 3.5),
+            ("BOTTOMPADDING", (0, 1), (-1, -1), 3.5),
             *[("BACKGROUND", (0, i), (-1, i), CREAM_ALT) for i in range(2, len(info_rows), 2)],
             ("LINEBELOW", (0, 0), (-1, -1), 0.35, RULE),
             ("LINEAFTER", (0, 1), (0, -1), 0.35, RULE),
@@ -309,12 +301,12 @@ def generate_pdf_report(result: dict) -> bytes:
             ("BACKGROUND", (0, 0), (-1, 0), EMERALD),
             ("SPAN", (0, 0), (-1, 0)),
             ("BACKGROUND", (0, 1), (-1, 1), CREAM_ALT),
-            ("TOPPADDING", (0, 0), (-1, 0), 4),
-            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
-            ("TOPPADDING", (0, 1), (-1, -1), 3),
-            ("BOTTOMPADDING", (0, 1), (-1, -1), 3),
-            ("LEFTPADDING", (0, 0), (-1, -1), 6),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+            ("TOPPADDING", (0, 0), (-1, 0), 4.5),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4.5),
+            ("TOPPADDING", (0, 1), (-1, -1), 3.2),
+            ("BOTTOMPADDING", (0, 1), (-1, -1), 3.2),
+            ("LEFTPADDING", (0, 0), (-1, -1), 7),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 7),
             *[("BACKGROUND", (0, i), (-1, i), CREAM_ALT) for i in range(3, len(stat_rows), 2)],
             ("LINEBELOW", (0, 0), (-1, -1), 0.35, RULE),
             ("LINEAFTER", (0, 1), (1, -1), 0.35, RULE),
@@ -330,17 +322,17 @@ def generate_pdf_report(result: dict) -> bytes:
     note_tbl = Table(
         [
             [Paragraph("Valuation Note", S["sec"])],
-            [Paragraph(note_txt, S["td"])],
+            [Paragraph(note_txt, S["note_body"])],
         ],
         colWidths=[left_w],
         style=TableStyle([
             ("BACKGROUND", (0, 0), (-1, 0), COPPER),
-            ("TOPPADDING", (0, 0), (-1, 0), 3.5),
-            ("BOTTOMPADDING", (0, 0), (-1, 0), 3.5),
-            ("TOPPADDING", (0, 1), (-1, 1), 4),
-            ("BOTTOMPADDING", (0, 1), (-1, 1), 4),
-            ("LEFTPADDING", (0, 0), (-1, -1), 6),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+            ("TOPPADDING", (0, 0), (-1, 0), 4.0),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4.0),
+            ("TOPPADDING", (0, 1), (-1, 1), 4.5),
+            ("BOTTOMPADDING", (0, 1), (-1, 1), 4.5),
+            ("LEFTPADDING", (0, 0), (-1, -1), 7),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 7),
             ("BOX", (0, 0), (-1, -1), 0.6, COPPER),
         ]),
     )
@@ -366,8 +358,8 @@ def generate_pdf_report(result: dict) -> bytes:
     radar_png = _make_radar_png(chart_labels, chart_vals, pvm)
     bars_png = _make_bars_png(chart_labels, chart_vals)
 
-    radar_img = Image(radar_png, width=right_w, height=3.45 * inch, kind="bound")
-    bars_img = Image(bars_png, width=right_w, height=3.45 * inch, kind="bound")
+    radar_img = Image(radar_png, width=right_w, height=3.35 * inch, kind="bound")
+    bars_img = Image(bars_png, width=right_w, height=3.35 * inch, kind="bound")
 
     top_chart_card = Table(
         [
