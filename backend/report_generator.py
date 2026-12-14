@@ -1,152 +1,214 @@
 from datetime import datetime
 from io import BytesIO
-from reportlab.graphics.shapes import Drawing, Line, Rect, String
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
 from reportlab.lib.colors import HexColor, white
-from reportlab.lib.pagesizes import letter
+from reportlab.lib.pagesizes import landscape, letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import inch
-from reportlab.platypus import HRFlowable, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Image, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-PAGE_W, PAGE_H = letter
+PAGE_W, PAGE_H = landscape(letter)
 
 # Three-color palette: Warm Cream, Forest Emerald, Burnished Copper
-CREAM = HexColor("#f7f4eb")
-CREAM_ROW = HexColor("#efe9d8")
-EMERALD = HexColor("#14452f")
-COPPER = HexColor("#a65e2e")
-INK = HexColor("#18221e")
-MUTED = HexColor("#526059")
-RULE = HexColor("#cfc5b0")
+CREAM_HEX = "#f7f4eb"
+CREAM_ALT_HEX = "#efe9d8"
+EMERALD_HEX = "#14452f"
+COPPER_HEX = "#a65e2e"
+INK_HEX = "#17201c"
+MUTED_HEX = "#526059"
+RULE_HEX = "#cfc5b0"
 
-TIER_COLORS = {
-    "Elite": COPPER,
-    "High-Level Starter": EMERALD,
-    "Starter": EMERALD,
-    "Rotation": HexColor("#2b5b47"),
-    "Contributor": MUTED,
-}
+CREAM = HexColor(CREAM_HEX)
+CREAM_ALT = HexColor(CREAM_ALT_HEX)
+EMERALD = HexColor(EMERALD_HEX)
+COPPER = HexColor(COPPER_HEX)
+INK = HexColor(INK_HEX)
+MUTED = HexColor(MUTED_HEX)
+RULE = HexColor(RULE_HEX)
 
 LABEL_MAP = {
-    "passing_yards": "Passing Yards",
-    "passing_tds": "Passing TDs",
-    "completion_pct": "Completion %",
-    "int_pct": "Interception %",
-    "rushing_yards": "Rushing Yards",
-    "rushing_tds": "Rushing TDs",
+    "passing_yards": "Pass Yds",
+    "passing_tds": "Pass TDs",
+    "completion_pct": "Comp %",
+    "int_pct": "INT %",
+    "rushing_yards": "Rush Yds",
+    "rushing_tds": "Rush TDs",
     "total_tds": "Total TDs",
-    "ypc": "Yards Per Carry",
-    "receiving_yards": "Receiving Yards",
-    "receiving_tds": "Receiving TDs",
+    "ypc": "YPC",
+    "receiving_yards": "Rec Yds",
+    "receiving_tds": "Rec TDs",
     "receptions": "Receptions",
-    "ypr": "Yards Per Reception",
+    "ypr": "YPR",
 }
 
 
 def _styles() -> dict[str, ParagraphStyle]:
     return {
-        "eyebrow": ParagraphStyle(
-            "eyebrow",
+        "sec": ParagraphStyle(
+            "sec",
             fontName="Helvetica-Bold",
-            fontSize=7.5,
-            textColor=COPPER,
+            fontSize=8,
+            textColor=white,
             leading=10,
         ),
-        "sec_head": ParagraphStyle(
-            "sec_head",
+        "title": ParagraphStyle(
+            "title",
             fontName="Helvetica-Bold",
-            fontSize=8.5,
-            textColor=EMERALD,
-            leading=11,
+            fontSize=12,
+            textColor=white,
+            leading=14,
         ),
-        "name": ParagraphStyle(
-            "name",
-            fontName="Helvetica-Bold",
-            fontSize=20,
-            textColor=INK,
-            leading=24,
-        ),
-        "meta": ParagraphStyle(
-            "meta",
-            fontName="Helvetica-Bold",
-            fontSize=9,
-            textColor=MUTED,
-            leading=12,
-        ),
-        "stat_hero": ParagraphStyle(
-            "stat_hero",
-            fontName="Helvetica-Bold",
-            fontSize=18,
-            textColor=EMERALD,
-            leading=22,
-        ),
-        "nil_hero": ParagraphStyle(
-            "nil_hero",
-            fontName="Helvetica-Bold",
-            fontSize=18,
-            textColor=COPPER,
-            leading=22,
-        ),
-        "note": ParagraphStyle(
-            "note",
+        "sub": ParagraphStyle(
+            "sub",
             fontName="Helvetica",
-            fontSize=8.5,
+            fontSize=8,
+            textColor=HexColor("#dce8e1"),
+            leading=10,
+        ),
+        "k": ParagraphStyle(
+            "k",
+            fontName="Helvetica-Bold",
+            fontSize=7.5,
             textColor=INK,
-            leading=12,
+            leading=10,
+        ),
+        "v": ParagraphStyle(
+            "v",
+            fontName="Helvetica",
+            fontSize=7.5,
+            textColor=INK,
+            leading=10,
+        ),
+        "v_em": ParagraphStyle(
+            "v_em",
+            fontName="Helvetica-Bold",
+            fontSize=8,
+            textColor=EMERALD,
+            leading=10.5,
+        ),
+        "v_co": ParagraphStyle(
+            "v_co",
+            fontName="Helvetica-Bold",
+            fontSize=8,
+            textColor=COPPER,
+            leading=10.5,
         ),
         "th": ParagraphStyle(
             "th",
             fontName="Helvetica-Bold",
-            fontSize=7.5,
-            textColor=white,
-            leading=10,
+            fontSize=7.2,
+            textColor=INK,
+            leading=9.5,
         ),
         "td": ParagraphStyle(
             "td",
             fontName="Helvetica",
-            fontSize=8.2,
+            fontSize=7.2,
             textColor=INK,
-            leading=11,
+            leading=9.5,
         ),
         "td_num": ParagraphStyle(
             "td_num",
             fontName="Helvetica-Bold",
-            fontSize=8.2,
+            fontSize=7.2,
             textColor=EMERALD,
-            leading=11,
+            leading=9.5,
         ),
     }
 
 
-def _scouting_gauge(pvm: float, width: float, height: float = 34.0) -> Drawing:
-    val = max(0.0, min(1.0, float(pvm or 0.0)))
-    d = Drawing(width, height)
+def _make_radar_png(labels: list[str], values: list[float], pvm: float) -> BytesIO:
+    buf = BytesIO()
+    n = len(labels)
+    if n < 3:
+        # Fallback horizontal bar if fewer than 3 metrics
+        fig, ax = plt.subplots(figsize=(4.6, 2.5), dpi=220)
+        fig.patch.set_facecolor(CREAM_HEX)
+        ax.set_facecolor(CREAM_HEX)
+        y_pos = np.arange(max(1, n))
+        vals = values if n > 0 else [pvm]
+        lbls = labels if n > 0 else ["PVM"]
+        ax.barh(y_pos, vals, color=EMERALD_HEX, height=0.55)
+        ax.set_yticks(y_pos)
+        ax.set_yticklabels(lbls, fontsize=7.5, color=INK_HEX)
+        ax.set_xlim(0, 1.0)
+        ax.set_title(f"Normalized Profile (PVM {pvm:.3f})", fontsize=8.5, fontweight="bold", color=EMERALD_HEX)
+        ax.spines["top"].set_visible(False)
+        ax.spines["right"].set_visible(False)
+        fig.tight_layout(pad=0.6)
+        fig.savefig(buf, format="png", facecolor=CREAM_HEX)
+        plt.close(fig)
+        buf.seek(0)
+        return buf
 
-    pad = 4.0
-    track_w = width - 2 * pad
-    track_y = 14.0
-    track_h = 7.0
+    angles = np.linspace(0, 2 * np.pi, n, endpoint=False).tolist()
+    vals = [max(0.0, min(1.0, float(v))) for v in values]
+    angles_closed = angles + angles[:1]
+    vals_closed = vals + vals[:1]
 
-    # Base track
-    d.add(Rect(pad, track_y, track_w, track_h, rx=3, ry=3, fillColor=CREAM_ROW, strokeColor=RULE, strokeWidth=0.6))
+    fig = plt.figure(figsize=(4.6, 2.55), dpi=220)
+    fig.patch.set_facecolor(CREAM_HEX)
+    ax = fig.add_subplot(111, polar=True)
+    ax.set_facecolor(CREAM_ALT_HEX)
 
-    # Emerald progress fill
-    fill_w = max(3.0, track_w * val)
-    d.add(Rect(pad, track_y, fill_w, track_h, rx=3, ry=3, fillColor=EMERALD, strokeColor=None))
+    ax.plot(angles_closed, vals_closed, color=COPPER_HEX, linewidth=1.8)
+    ax.fill(angles_closed, vals_closed, color=EMERALD_HEX, alpha=0.35)
 
-    # Copper marker bar on score (no overlapping floating text)
-    marker_x = pad + track_w * val
-    d.add(Line(marker_x, track_y - 3.0, marker_x, track_y + track_h + 3.0, strokeColor=COPPER, strokeWidth=2.0))
+    ax.set_ylim(0, 1.0)
+    ax.set_yticks([0.25, 0.50, 0.75, 1.00])
+    ax.set_yticklabels(["0.25", "0.50", "0.75", "1.00"], fontsize=6, color=MUTED_HEX)
+    ax.set_xticks(angles)
+    ax.set_xticklabels(labels, fontsize=7.2, fontweight="bold", color=INK_HEX)
+    ax.grid(color=RULE_HEX, linewidth=0.6)
+    ax.spines["polar"].set_color(RULE_HEX)
+    ax.set_title(f"Skill Profile Radar  ·  PVM {pvm:.3f}", fontsize=8.5, fontweight="bold", color=EMERALD_HEX, pad=12)
 
-    # Clean scale endpoints & midpoint
-    for frac, txt, anchor in [
-        (0.0, "0.00", "start"),
-        (0.5, "0.50", "middle"),
-        (1.0, "1.00", "end"),
-    ]:
-        tx = pad + track_w * frac
-        d.add(String(tx, 2.5, txt, fontName="Helvetica", fontSize=6.8, fillColor=MUTED, textAnchor=anchor))
+    fig.tight_layout(pad=0.4)
+    fig.savefig(buf, format="png", facecolor=CREAM_HEX)
+    plt.close(fig)
+    buf.seek(0)
+    return buf
 
-    return d
+
+def _make_bars_png(labels: list[str], values: list[float]) -> BytesIO:
+    buf = BytesIO()
+    fig, ax = plt.subplots(figsize=(4.6, 2.55), dpi=220)
+    fig.patch.set_facecolor(CREAM_HEX)
+    ax.set_facecolor(CREAM_ALT_HEX)
+
+    if not labels:
+        labels = ["Composite"]
+        values = [0.0]
+
+    y = np.arange(len(labels))
+    vals = [max(0.0, min(1.0, float(v))) for v in values]
+    colors = [COPPER_HEX if v >= 0.80 else EMERALD_HEX for v in vals]
+
+    ax.barh(y, vals, color=colors, height=0.58, edgecolor="none")
+    ax.axvline(0.50, color=COPPER_HEX, linestyle="--", linewidth=0.9, label="0.50 Benchmark")
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels, fontsize=7.2, fontweight="bold", color=INK_HEX)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 1.05)
+    ax.set_xlabel("Normalized Score (0.0 – 1.0)", fontsize=7, color=MUTED_HEX)
+    ax.tick_params(axis="x", labelsize=6.8, colors=MUTED_HEX)
+    ax.set_title("Normalized Metric Breakdown", fontsize=8.5, fontweight="bold", color=EMERALD_HEX, pad=8)
+    ax.grid(axis="x", color=RULE_HEX, linewidth=0.5)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.spines["left"].set_color(RULE_HEX)
+    ax.spines["bottom"].set_color(RULE_HEX)
+    ax.legend(loc="lower right", fontsize=6.5, frameon=True, facecolor=CREAM_HEX, edgecolor=RULE_HEX)
+
+    fig.tight_layout(pad=0.5)
+    fig.savefig(buf, format="png", facecolor=CREAM_HEX)
+    plt.close(fig)
+    buf.seek(0)
+    return buf
 
 
 def generate_pdf_report(result: dict) -> bytes:
@@ -158,177 +220,221 @@ def generate_pdf_report(result: dict) -> bytes:
     nil_rec = result.get("nil_rec", {}) or {}
     inputs = result.get("inputs", {}) or {}
     norms = result.get("normalized", {}) or {}
-    tier_color = TIER_COLORS.get(tier, EMERALD)
     now = datetime.now().strftime("%B %d, %Y")
 
     eligible = bool(nil_rec.get("eligible", False))
     estimated = nil_rec.get("estimated", 0) if eligible else None
     nil_range = nil_rec.get("range_display", "—") if eligible else "N/A"
     nil_desc = nil_rec.get("description", "")
+    est_str = f"${estimated:,.0f}" if eligible and estimated is not None else "No Allocation"
 
     S = _styles()
 
     doc = SimpleDocTemplate(
         buffer,
-        pagesize=letter,
-        leftMargin=0.60 * inch,
-        rightMargin=0.60 * inch,
-        topMargin=0.88 * inch,
-        bottomMargin=0.50 * inch,
-        title="NIL Scouting Sheet",
+        pagesize=landscape(letter),
+        leftMargin=0.45 * inch,
+        rightMargin=0.45 * inch,
+        topMargin=0.45 * inch,
+        bottomMargin=0.40 * inch,
+        title="NIL Scouting Worksheet",
         author="NIL Valuation Engine",
     )
-    content_w = PAGE_W - 1.20 * inch
+    total_w = PAGE_W - 0.90 * inch
+    left_w = total_w * 0.44
+    gap_w = total_w * 0.02
+    right_w = total_w * 0.54
 
-    def on_page(canvas, _doc):
+    def draw_bg(canvas, _doc):
         canvas.saveState()
         canvas.setFillColor(CREAM)
         canvas.rect(0, 0, PAGE_W, PAGE_H, fill=1, stroke=0)
-
-        # Top scouting banner
-        hdr_h = 0.68 * inch
-        canvas.setFillColor(EMERALD)
-        canvas.rect(0, PAGE_H - hdr_h, PAGE_W, hdr_h, fill=1, stroke=0)
-        canvas.setFillColor(COPPER)
-        canvas.rect(0, PAGE_H - hdr_h - 2.5, PAGE_W, 2.5, fill=1, stroke=0)
-
-        canvas.setFont("Helvetica-Bold", 11)
-        canvas.setFillColor(white)
-        canvas.drawString(0.60 * inch, PAGE_H - 0.29 * inch, "SCOUTING & NIL EVALUATION SHEET")
-
-        canvas.setFont("Helvetica", 7.8)
-        canvas.setFillColor(HexColor("#d6e4dc"))
-        canvas.drawString(0.60 * inch, PAGE_H - 0.45 * inch, f"{position} Evaluation  ·  {now}")
-
-        canvas.setFont("Helvetica-Bold", 8)
-        canvas.setFillColor(COPPER)
-        canvas.drawRightString(PAGE_W - 0.60 * inch, PAGE_H - 0.36 * inch, f"TIER: {tier.upper()}")
-
         canvas.restoreState()
 
-    story = []
-
-    # ── Player Header Line ────────────────────
-    story.append(Paragraph(name, S["name"]))
-    elig_txt = "Eligible" if eligible else "Not Eligible"
-    story.append(
-        Paragraph(
-            f"Position: <b>{position}</b>  |  Tier: <font color=\"{tier_color.hexval()}\"><b>{tier}</b></font>  |  Status: <b>{elig_txt}</b>",
-            S["meta"],
-        )
-    )
-    story.append(Spacer(1, 0.12 * inch))
-    story.append(HRFlowable(width=content_w, thickness=0.8, color=RULE, spaceAfter=10))
-
-    # ── Two-Column Scouting Readout ───────────
-    est_display = f"${estimated:,.0f}" if eligible and estimated is not None else "No Allocation"
-    col_l_w = content_w * 0.48
-    col_r_w = content_w * 0.52
-
-    left_col = Table(
-        [
-            [Paragraph("PVM RATING (0.000 – 1.000)", S["eyebrow"])],
-            [Paragraph(f"{pvm:.3f}", S["stat_hero"])],
-            [_scouting_gauge(pvm, width=col_l_w - 12, height=32.0)],
-        ],
-        colWidths=[col_l_w],
+    # ── Left Column Tables ────────────────────
+    info_rows = [
+        [Paragraph("Player Information", S["sec"]), Paragraph("", S["sec"])],
+        [Paragraph("Player Name", S["k"]), Paragraph(name, S["v_em"])],
+        [Paragraph("Position", S["k"]), Paragraph(position, S["v"])],
+        [Paragraph("Tier", S["k"]), Paragraph(tier, S["v_co"])],
+        [Paragraph("NIL Status", S["k"]), Paragraph("Eligible" if eligible else "Not Eligible", S["v"])],
+        [Paragraph("PVM Score", S["k"]), Paragraph(f"{pvm:.3f} / 1.000", S["v_em"])],
+        [Paragraph("Est. Annual NIL", S["k"]), Paragraph(est_str, S["v_co"])],
+        [Paragraph("Peer Range", S["k"]), Paragraph(nil_range, S["v"])],
+    ]
+    info_tbl = Table(
+        info_rows,
+        colWidths=[left_w * 0.40, left_w * 0.60],
         style=TableStyle([
-            ("LEFTPADDING", (0, 0), (-1, -1), 0),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 10),
-            ("TOPPADDING", (0, 0), (-1, -1), 0),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+            ("BACKGROUND", (0, 0), (-1, 0), EMERALD),
+            ("SPAN", (0, 0), (-1, 0)),
+            ("TOPPADDING", (0, 0), (-1, 0), 4),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
+            ("LEFTPADDING", (0, 0), (-1, -1), 6),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+            ("TOPPADDING", (0, 1), (-1, -1), 3),
+            ("BOTTOMPADDING", (0, 1), (-1, -1), 3),
+            *[("BACKGROUND", (0, i), (-1, i), CREAM_ALT) for i in range(2, len(info_rows), 2)],
+            ("LINEBELOW", (0, 0), (-1, -1), 0.35, RULE),
+            ("LINEAFTER", (0, 1), (0, -1), 0.35, RULE),
+            ("BOX", (0, 0), (-1, -1), 0.6, EMERALD),
         ]),
     )
 
-    right_col = Table(
-        [
-            [Paragraph("PROJECTED ANNUAL NIL SHARE", S["eyebrow"])],
-            [Paragraph(est_display, S["nil_hero"])],
-            [Paragraph(f"<b>Peer Range:</b> {nil_range}", S["note"])],
-        ],
-        colWidths=[col_r_w],
+    raw_vals = list(inputs.values())
+    norm_items = list(norms.items())
+    stat_rows = [
+        [Paragraph("Stat Breakdown", S["sec"]), Paragraph("", S["sec"]), Paragraph("", S["sec"])],
+        [Paragraph("Metric", S["th"]), Paragraph("Raw", S["th"]), Paragraph("Norm", S["th"])],
+    ]
+    chart_labels: list[str] = []
+    chart_vals: list[float] = []
+
+    for idx, (nk, nv) in enumerate(norm_items):
+        raw = raw_vals[idx] if idx < len(raw_vals) else "—"
+        lbl = LABEL_MAP.get(nk, nk.replace("_", " ").title())
+        f_nv = float(nv or 0.0)
+        chart_labels.append(lbl)
+        chart_vals.append(f_nv)
+        stat_rows.append([
+            Paragraph(lbl, S["td"]),
+            Paragraph(str(raw), S["td"]),
+            Paragraph(f"{f_nv:.3f}", S["td_num"]),
+        ])
+
+    stat_tbl = Table(
+        stat_rows,
+        colWidths=[left_w * 0.48, left_w * 0.26, left_w * 0.26],
         style=TableStyle([
-            ("LEFTPADDING", (0, 0), (-1, -1), 12),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 0),
-            ("TOPPADDING", (0, 0), (-1, -1), 0),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 3),
+            ("BACKGROUND", (0, 0), (-1, 0), EMERALD),
+            ("SPAN", (0, 0), (-1, 0)),
+            ("BACKGROUND", (0, 1), (-1, 1), CREAM_ALT),
+            ("TOPPADDING", (0, 0), (-1, 0), 4),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
+            ("TOPPADDING", (0, 1), (-1, -1), 3),
+            ("BOTTOMPADDING", (0, 1), (-1, -1), 3),
+            ("LEFTPADDING", (0, 0), (-1, -1), 6),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+            *[("BACKGROUND", (0, i), (-1, i), CREAM_ALT) for i in range(3, len(stat_rows), 2)],
+            ("LINEBELOW", (0, 0), (-1, -1), 0.35, RULE),
+            ("LINEAFTER", (0, 1), (1, -1), 0.35, RULE),
+            ("ALIGN", (1, 1), (-1, -1), "CENTER"),
+            ("BOX", (0, 0), (-1, -1), 0.6, EMERALD),
         ]),
     )
 
-    two_col = Table(
-        [[left_col, right_col]],
-        colWidths=[col_l_w, col_r_w],
+    note_txt = (
+        f"{nil_desc} " if nil_desc else ""
+    ) + f"Range ({nil_range}) frames peer starter value; {est_str} reflects share of a $16.2M cap ({now})."
+
+    note_tbl = Table(
+        [
+            [Paragraph("Valuation Note", S["sec"])],
+            [Paragraph(note_txt, S["td"])],
+        ],
+        colWidths=[left_w],
         style=TableStyle([
-            ("VALIGN", (0, 0), (-1, -1), "TOP"),
-            ("LINEAFTER", (0, 0), (0, -1), 0.7, RULE),
+            ("BACKGROUND", (0, 0), (-1, 0), COPPER),
+            ("TOPPADDING", (0, 0), (-1, 0), 3.5),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 3.5),
+            ("TOPPADDING", (0, 1), (-1, 1), 4),
+            ("BOTTOMPADDING", (0, 1), (-1, 1), 4),
+            ("LEFTPADDING", (0, 0), (-1, -1), 6),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+            ("BOX", (0, 0), (-1, -1), 0.6, COPPER),
+        ]),
+    )
+
+    left_stack = Table(
+        [
+            [info_tbl],
+            [Spacer(1, 5)],
+            [stat_tbl],
+            [Spacer(1, 5)],
+            [note_tbl],
+        ],
+        colWidths=[left_w],
+        style=TableStyle([
             ("LEFTPADDING", (0, 0), (-1, -1), 0),
             ("RIGHTPADDING", (0, 0), (-1, -1), 0),
             ("TOPPADDING", (0, 0), (-1, -1), 0),
             ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
         ]),
     )
-    story.append(two_col)
-    story.append(Spacer(1, 0.12 * inch))
-    story.append(HRFlowable(width=content_w, thickness=0.8, color=RULE, spaceAfter=10))
 
-    # ── Scouting Note (Plain-Language Meaning) ─
-    story.append(Paragraph("SCOUTING & CAP CONTEXT", S["sec_head"]))
-    story.append(Spacer(1, 0.04 * inch))
+    # ── Right Column Charts ───────────────────
+    radar_png = _make_radar_png(chart_labels, chart_vals, pvm)
+    bars_png = _make_bars_png(chart_labels, chart_vals)
 
-    note_parts = []
-    if nil_desc:
-        note_parts.append(nil_desc)
-    note_parts.append(
-        f"The <b>{nil_range}</b> band frames starter-tier compensation across {position} peers, "
-        f"while <b>{est_display}</b> estimates annual value relative to a standard $16.2M revenue-sharing pool."
-    )
-    story.append(Paragraph(" ".join(note_parts), S["note"]))
-    story.append(Spacer(1, 0.14 * inch))
+    radar_img = Image(radar_png, width=right_w, height=3.45 * inch, kind="bound")
+    bars_img = Image(bars_png, width=right_w, height=3.45 * inch, kind="bound")
 
-    # ── Statistical Breakdown ───────────────
-    story.append(Paragraph("PRODUCTION & NORMALIZED METRICS", S["sec_head"]))
-    story.append(Spacer(1, 0.06 * inch))
-
-    raw_vals = list(inputs.values())
-    norm_items = list(norms.items())
-
-    rows = [[
-        Paragraph("METRIC", S["th"]),
-        Paragraph("STAT", S["th"]),
-        Paragraph("NORMALIZED", S["th"]),
-    ]]
-
-    for idx, (nk, nv) in enumerate(norm_items):
-        raw = raw_vals[idx] if idx < len(raw_vals) else "—"
-        label = LABEL_MAP.get(nk, nk.replace("_", " ").title())
-        rows.append([
-            Paragraph(label, S["td"]),
-            Paragraph(str(raw), S["td"]),
-            Paragraph(f"{float(nv):.3f}", S["td_num"]),
-        ])
-
-    tbl = Table(
-        rows,
-        colWidths=[content_w * 0.50, content_w * 0.25, content_w * 0.25],
-        repeatRows=1,
+    top_chart_card = Table(
+        [
+            [Paragraph(f"{position} Radar & Composite", S["sec"])],
+            [radar_img],
+        ],
+        colWidths=[right_w],
         style=TableStyle([
             ("BACKGROUND", (0, 0), (-1, 0), EMERALD),
-            ("TOPPADDING", (0, 0), (-1, 0), 6),
-            ("BOTTOMPADDING", (0, 0), (-1, 0), 6),
-            ("LEFTPADDING", (0, 0), (-1, -1), 8),
-            ("RIGHTPADDING", (0, 0), (-1, -1), 8),
-            ("TOPPADDING", (0, 1), (-1, -1), 5),
-            ("BOTTOMPADDING", (0, 1), (-1, -1), 5),
-            *[("BACKGROUND", (0, i), (-1, i), CREAM_ROW) for i in range(2, len(rows), 2)],
-            ("LINEBELOW", (0, 0), (-1, -1), 0.4, RULE),
-            ("BOX", (0, 0), (-1, -1), 0.7, EMERALD),
-            ("ALIGN", (1, 0), (-1, -1), "CENTER"),
-            ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+            ("TOPPADDING", (0, 0), (-1, 0), 4),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
+            ("TOPPADDING", (0, 1), (-1, 1), 4),
+            ("BOTTOMPADDING", (0, 1), (-1, 1), 4),
+            ("LEFTPADDING", (0, 0), (-1, -1), 4),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+            ("ALIGN", (0, 1), (-1, 1), "CENTER"),
+            ("BOX", (0, 0), (-1, -1), 0.6, EMERALD),
         ]),
     )
-    story.append(tbl)
 
-    doc.build(story, onFirstPage=on_page, onLaterPages=on_page)
+    bot_chart_card = Table(
+        [
+            [Paragraph("Normalized vs. 0.50 Benchmark", S["sec"])],
+            [bars_img],
+        ],
+        colWidths=[right_w],
+        style=TableStyle([
+            ("BACKGROUND", (0, 0), (-1, 0), COPPER),
+            ("TOPPADDING", (0, 0), (-1, 0), 4),
+            ("BOTTOMPADDING", (0, 0), (-1, 0), 4),
+            ("TOPPADDING", (0, 1), (-1, 1), 4),
+            ("BOTTOMPADDING", (0, 1), (-1, 1), 4),
+            ("LEFTPADDING", (0, 0), (-1, -1), 4),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+            ("ALIGN", (0, 1), (-1, 1), "CENTER"),
+            ("BOX", (0, 0), (-1, -1), 0.6, COPPER),
+        ]),
+    )
+
+    right_stack = Table(
+        [
+            [top_chart_card],
+            [Spacer(1, 6)],
+            [bot_chart_card],
+        ],
+        colWidths=[right_w],
+        style=TableStyle([
+            ("LEFTPADDING", (0, 0), (-1, -1), 0),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+            ("TOPPADDING", (0, 0), (-1, -1), 0),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
+        ]),
+    )
+
+    board = Table(
+        [[left_stack, Spacer(gap_w, 1), right_stack]],
+        colWidths=[left_w, gap_w, right_w],
+        style=TableStyle([
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+            ("LEFTPADDING", (0, 0), (-1, -1), 0),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+            ("TOPPADDING", (0, 0), (-1, -1), 0),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 0),
+        ]),
+    )
+
+    doc.build([board], onFirstPage=draw_bg, onLaterPages=draw_bg)
     return buffer.getvalue()
 
 
