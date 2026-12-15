@@ -27,8 +27,8 @@ REVENUE_SHARING_CAP = 21_580_000      # per-school cap (College Sports Commissio
 FOOTBALL_SHARE = 0.75                 # football's share of the cap (writeup: 70-75%)
 
 STARTERS = {"QB": 1, "RB": 1, "WR": 3}               # starters per team
-SLOT_SHARE = {"QB": 0.08, "RB": 0.03, "WR": 0.045}    # share of football pool PER starter
-PAY_EXPONENT = 1.6                      # higher = stars paid more than proportionally
+SLOT_SHARE = {"QB": 0.048, "RB": 0.015, "WR": 0.018}    # share of football pool PER starter
+PAY_EXPONENT = 1.55                      # higher = stars paid more than proportionally
 
 # ── Internals ─────────────────────────────────
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
