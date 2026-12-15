@@ -209,9 +209,9 @@ def render_results():
     <div style="font-size:28px; font-weight:800; color:{color};
                 letter-spacing:-0.02em; margin-bottom:6px;">
         ${estimated:,.0f}
-    <div style="font-size:13px; color:#8b7f72; margin-bottom:12px;">
+    <div style="font-size:13px; color:#8b7f72; margin-bottom:12px; text-transform:none;">
         Range: {range_display}
-    <div style="font-size:13px; color:#4a4035; line-height:1.6;">
+    <div style="font-size:13px; color:#4a4035; line-height:1.6; text-transform:none;">
         {nil_rec.get('description', '')}
 """, unsafe_allow_html=True)
         else:
@@ -219,7 +219,7 @@ def render_results():
 <div class="nil-card" style="border-color:#fecaca;">
     <div style="font-size:14px; font-weight:700; color:#dc2626; margin-bottom:8px;">
         No Recommended NIL Allocation
-    <div style="font-size:13px; color:#4a4035; line-height:1.6;">
+    <div style="font-size:13px; color:#4a4035; line-height:1.6; text-transform:none;">
         {nil_rec.get('description', '')}
 """, unsafe_allow_html=True)
 
